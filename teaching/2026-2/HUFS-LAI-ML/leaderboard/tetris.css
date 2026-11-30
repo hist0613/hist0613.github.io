@@ -144,6 +144,11 @@
 .tb-chip b { font-weight: 700; margin-right: 3px; }
 .tb-chip b.W { color: #035384; } .tb-chip b.L { color: #b91c1c; } .tb-chip b.D { color: #6b7280; }
 .tb-chip span { color: #9ca3af; margin-left: 3px; }
+.tb-chip i { font-style: normal; color: #6b7280; margin-left: 2px; }
+.tb-chip-group + .tb-chip-group { margin-top: 10px; }
+.tb-chip-title { font-size: 12px; font-weight: 700; color: #374151; margin: 0 0 6px 2px; }
+summary.tb-chip-title { cursor: pointer; list-style: revert; }
+details.tb-chip-group:not([open]) summary.tb-chip-title { margin-bottom: 0; }
 
 .tb-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; color: #6b7280; margin: 10px 0 0; align-items: center; }
 .tb-legend .tb-lv { display: inline-block; width: 12px; height: 12px; vertical-align: -2px; margin-right: 4px; }
