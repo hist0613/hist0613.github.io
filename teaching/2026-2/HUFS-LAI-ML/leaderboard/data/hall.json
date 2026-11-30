@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-11-30",
+  "top": [
+   {
+    "rank": 1,
+    "nickname": "GTO",
+    "elo": 1410,
+    "levels_cleared": 5
+   },
+   {
+    "rank": 2,
+    "nickname": "hs",
+    "elo": 1289,
+    "levels_cleared": 3
+   },
+   {
+    "rank": 3,
+    "nickname": "Nashiiii",
+    "elo": 458,
+    "levels_cleared": 0
+   }
+  ]
+ },
+ {
   "date": "2026-11-29",
   "top": [
    {
