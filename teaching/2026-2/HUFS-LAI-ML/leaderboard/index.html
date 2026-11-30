@@ -192,8 +192,11 @@
           const tr = btn.closest("tr"), next = tr.nextElementSibling;
           if (next && next.classList.contains("games")) { next.remove(); btn.setAttribute("aria-expanded", "false"); return; }
           const s = B.students[+btn.dataset.i];
-          const chips = s.games.map(g => `<button class="tb-chip" data-game="${esc(g.id)}"><b class="${g.result}">${WORD[g.result]}</b>vs ${esc(g.opp)}<span>${mmss(g.sec)}</span></button>`).join("");
-          tr.insertAdjacentHTML("afterend", `<tr class="games"><td colspan="6"><div class="tb-chips">${chips || "경기 없음"}</div></td></tr>`);
+          const chip = g => `<button class="tb-chip" data-game="${esc(g.id)}"><b class="${g.result}">${WORD[g.result]}</b>vs ${esc(g.opp)}${g.of ? ` <i>${esc(g.of)}승</i>` : ""}<span>${mmss(g.sec)}</span></button>`;
+          const group = (title, list) => list.length ? `<div class="tb-chip-group"><div class="tb-chip-title">${title}</div><div class="tb-chips">${list.map(chip).join("")}</div></div>` : "";
+          const pv = s.games.filter(g => g.kind === "pvp"), lv = s.games.filter(g => g.kind === "level");
+          const body = group("학생 대결", pv) + group("레벨 대결 (레벨마다 한 판)", lv);
+          tr.insertAdjacentHTML("afterend", `<tr class="games"><td colspan="6">${body || "경기 없음"}</td></tr>`);
           btn.setAttribute("aria-expanded", "true");
         });
       }
