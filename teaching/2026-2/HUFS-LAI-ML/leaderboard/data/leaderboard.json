@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-01 00:07",
+ "updated": "2026-12-01 00:41",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -29,8 +29,8 @@
    "student_id": "202401274",
    "nickname": "GTO",
    "elo": 1410,
-   "wins": 32,
-   "losses": 24,
+   "wins": 6,
+   "losses": 0,
    "draws": 0,
    "levels": {
     "level1": {
@@ -339,8 +339,8 @@
    "student_id": "202303594",
    "nickname": "hs",
    "elo": 1289,
-   "wins": 27,
-   "losses": 29,
+   "wins": 4,
+   "losses": 2,
    "draws": 0,
    "levels": {
     "level1": {
@@ -650,7 +650,7 @@
    "nickname": "Nashiiii",
    "elo": 458,
    "wins": 2,
-   "losses": 54,
+   "losses": 4,
    "draws": 0,
    "levels": {
     "level1": {
@@ -960,7 +960,7 @@
    "nickname": "Prof. Choi",
    "elo": 177,
    "wins": 0,
-   "losses": 56,
+   "losses": 6,
    "draws": 0,
    "levels": {
     "level1": {
