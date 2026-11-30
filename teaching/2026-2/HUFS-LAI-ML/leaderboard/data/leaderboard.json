@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-01 00:41",
+ "updated": "2026-12-01 08:47",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -141,36 +141,58 @@
      "at": "2026-12-01 00:07:19"
     },
     {
-     "id": "level_9124622f1cd7_level10_s1005",
-     "opp": "level10",
+     "id": "level_9124622f1cd7_level1_s1005",
+     "opp": "level1",
      "kind": "level",
-     "result": "L",
-     "sec": 110.3,
-     "at": "2026-12-01 00:03:53"
+     "result": "W",
+     "sec": 42.5,
+     "at": "2026-12-01 00:01:36",
+     "of": "5/5"
     },
     {
-     "id": "level_9124622f1cd7_level10_s1003",
-     "opp": "level10",
+     "id": "level_9124622f1cd7_level2_s1005",
+     "opp": "level2",
      "kind": "level",
-     "result": "L",
-     "sec": 119.8,
-     "at": "2026-12-01 00:03:47"
+     "result": "W",
+     "sec": 40.9,
+     "at": "2026-12-01 00:01:47",
+     "of": "5/5"
     },
     {
-     "id": "level_9124622f1cd7_level9_s1002",
-     "opp": "level9",
+     "id": "level_9124622f1cd7_level3_s1005",
+     "opp": "level3",
      "kind": "level",
-     "result": "L",
-     "sec": 154.2,
-     "at": "2026-12-01 00:03:42"
+     "result": "W",
+     "sec": 40.7,
+     "at": "2026-12-01 00:01:50",
+     "of": "4/5"
     },
     {
-     "id": "level_9124622f1cd7_level10_s1004",
-     "opp": "level10",
+     "id": "level_9124622f1cd7_level4_s1005",
+     "opp": "level4",
      "kind": "level",
-     "result": "L",
-     "sec": 60.0,
-     "at": "2026-12-01 00:03:39"
+     "result": "W",
+     "sec": 39.0,
+     "at": "2026-12-01 00:02:00",
+     "of": "5/5"
+    },
+    {
+     "id": "level_9124622f1cd7_level5_s1005",
+     "opp": "level5",
+     "kind": "level",
+     "result": "W",
+     "sec": 43.2,
+     "at": "2026-12-01 00:02:11",
+     "of": "5/5"
+    },
+    {
+     "id": "level_9124622f1cd7_level6_s1001",
+     "opp": "level6",
+     "kind": "level",
+     "result": "W",
+     "sec": 31.4,
+     "at": "2026-12-01 00:02:15",
+     "of": "2/5"
     },
     {
      "id": "level_9124622f1cd7_level7_s1004",
@@ -178,23 +200,8 @@
      "kind": "level",
      "result": "L",
      "sec": 191.6,
-     "at": "2026-12-01 00:03:32"
-    },
-    {
-     "id": "level_9124622f1cd7_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 64.9,
-     "at": "2026-12-01 00:03:27"
-    },
-    {
-     "id": "level_9124622f1cd7_level10_s1001",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 92.9,
-     "at": "2026-12-01 00:03:26"
+     "at": "2026-12-01 00:03:32",
+     "of": "0/5"
     },
     {
      "id": "level_9124622f1cd7_level8_s1004",
@@ -202,135 +209,26 @@
      "kind": "level",
      "result": "L",
      "sec": 126.5,
-     "at": "2026-12-01 00:03:25"
+     "at": "2026-12-01 00:03:25",
+     "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level9_s1004",
+     "id": "level_9124622f1cd7_level9_s1002",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 86.8,
-     "at": "2026-12-01 00:03:25"
+     "sec": 154.2,
+     "at": "2026-12-01 00:03:42",
+     "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level9_s1005",
-     "opp": "level9",
+     "id": "level_9124622f1cd7_level10_s1003",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 69.1,
-     "at": "2026-12-01 00:03:24"
-    },
-    {
-     "id": "level_9124622f1cd7_level9_s1001",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 96.6,
-     "at": "2026-12-01 00:03:17"
-    },
-    {
-     "id": "level_9124622f1cd7_level8_s1001",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 113.8,
-     "at": "2026-12-01 00:03:10"
-    },
-    {
-     "id": "level_9124622f1cd7_level9_s1003",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 34.0,
-     "at": "2026-12-01 00:03:02"
-    },
-    {
-     "id": "level_9124622f1cd7_level8_s1005",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 48.0,
-     "at": "2026-12-01 00:02:56"
-    },
-    {
-     "id": "level_9124622f1cd7_level7_s1001",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 97.5,
-     "at": "2026-12-01 00:02:51"
-    },
-    {
-     "id": "level_9124622f1cd7_level8_s1003",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 45.4,
-     "at": "2026-12-01 00:02:49"
-    },
-    {
-     "id": "level_9124622f1cd7_level7_s1003",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 72.7,
-     "at": "2026-12-01 00:02:42"
-    },
-    {
-     "id": "level_9124622f1cd7_level8_s1002",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 34.6,
-     "at": "2026-12-01 00:02:39"
-    },
-    {
-     "id": "level_9124622f1cd7_level6_s1003",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 75.5,
-     "at": "2026-12-01 00:02:38"
-    },
-    {
-     "id": "level_9124622f1cd7_level6_s1005",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 63.7,
-     "at": "2026-12-01 00:02:35"
-    },
-    {
-     "id": "level_9124622f1cd7_level7_s1005",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 29.1,
-     "at": "2026-12-01 00:02:30"
-    },
-    {
-     "id": "level_9124622f1cd7_level7_s1002",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 31.3,
-     "at": "2026-12-01 00:02:24"
-    },
-    {
-     "id": "level_9124622f1cd7_level6_s1004",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 43.4,
-     "at": "2026-12-01 00:02:24"
-    },
-    {
-     "id": "level_9124622f1cd7_level6_s1002",
-     "opp": "level6",
-     "kind": "level",
-     "result": "W",
-     "sec": 35.5,
-     "at": "2026-12-01 00:02:18"
+     "sec": 119.8,
+     "at": "2026-12-01 00:03:47",
+     "of": "0/5"
     }
    ],
    "rank": 1
@@ -451,92 +349,58 @@
      "at": "2026-12-01 00:07:19"
     },
     {
-     "id": "level_d1d3f313a945_level10_s1005",
-     "opp": "level10",
+     "id": "level_d1d3f313a945_level1_s1002",
+     "opp": "level1",
      "kind": "level",
      "result": "W",
-     "sec": 96.9,
-     "at": "2026-12-01 00:06:34"
+     "sec": 44.0,
+     "at": "2026-12-01 00:03:35",
+     "of": "4/5"
     },
     {
-     "id": "level_d1d3f313a945_level10_s1002",
-     "opp": "level10",
+     "id": "level_d1d3f313a945_level2_s1004",
+     "opp": "level2",
      "kind": "level",
-     "result": "L",
-     "sec": 97.1,
-     "at": "2026-12-01 00:06:30"
+     "result": "W",
+     "sec": 34.0,
+     "at": "2026-12-01 00:03:49",
+     "of": "3/5"
     },
     {
-     "id": "level_d1d3f313a945_level10_s1003",
-     "opp": "level10",
+     "id": "level_d1d3f313a945_level3_s1004",
+     "opp": "level3",
      "kind": "level",
-     "result": "L",
-     "sec": 59.0,
-     "at": "2026-12-01 00:06:19"
+     "result": "W",
+     "sec": 33.2,
+     "at": "2026-12-01 00:04:00",
+     "of": "4/5"
     },
     {
-     "id": "level_d1d3f313a945_level10_s1004",
-     "opp": "level10",
+     "id": "level_d1d3f313a945_level4_s1004",
+     "opp": "level4",
      "kind": "level",
-     "result": "L",
-     "sec": 48.9,
-     "at": "2026-12-01 00:06:17"
+     "result": "W",
+     "sec": 46.0,
+     "at": "2026-12-01 00:04:09",
+     "of": "4/5"
     },
     {
-     "id": "level_d1d3f313a945_level9_s1004",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 51.2,
-     "at": "2026-12-01 00:06:08"
-    },
-    {
-     "id": "level_d1d3f313a945_level9_s1002",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 90.0,
-     "at": "2026-12-01 00:06:07"
-    },
-    {
-     "id": "level_d1d3f313a945_level9_s1003",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 52.1,
-     "at": "2026-12-01 00:06:05"
-    },
-    {
-     "id": "level_d1d3f313a945_level10_s1001",
-     "opp": "level10",
+     "id": "level_d1d3f313a945_level5_s1004",
+     "opp": "level5",
      "kind": "level",
      "result": "W",
      "sec": 53.7,
-     "at": "2026-12-01 00:06:03"
+     "at": "2026-12-01 00:04:23",
+     "of": "3/5"
     },
     {
-     "id": "level_d1d3f313a945_level8_s1004",
-     "opp": "level8",
+     "id": "level_d1d3f313a945_level6_s1001",
+     "opp": "level6",
      "kind": "level",
-     "result": "L",
-     "sec": 131.8,
-     "at": "2026-12-01 00:06:00"
-    },
-    {
-     "id": "level_d1d3f313a945_level8_s1001",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 139.9,
-     "at": "2026-12-01 00:05:59"
-    },
-    {
-     "id": "level_d1d3f313a945_level9_s1005",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 31.4,
-     "at": "2026-12-01 00:05:58"
+     "result": "W",
+     "sec": 30.9,
+     "at": "2026-12-01 00:04:26",
+     "of": "3/5"
     },
     {
      "id": "level_d1d3f313a945_level7_s1003",
@@ -544,103 +408,35 @@
      "kind": "level",
      "result": "L",
      "sec": 153.4,
-     "at": "2026-12-01 00:05:55"
+     "at": "2026-12-01 00:05:55",
+     "of": "0/5"
     },
     {
-     "id": "level_d1d3f313a945_level8_s1003",
+     "id": "level_d1d3f313a945_level8_s1001",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 105.9,
-     "at": "2026-12-01 00:05:43"
+     "sec": 139.9,
+     "at": "2026-12-01 00:05:59",
+     "of": "0/5"
     },
     {
-     "id": "level_d1d3f313a945_level9_s1001",
+     "id": "level_d1d3f313a945_level9_s1002",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 61.5,
-     "at": "2026-12-01 00:05:41"
+     "sec": 90.0,
+     "at": "2026-12-01 00:06:07",
+     "of": "0/5"
     },
     {
-     "id": "level_d1d3f313a945_level7_s1004",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 115.2,
-     "at": "2026-12-01 00:05:40"
-    },
-    {
-     "id": "level_d1d3f313a945_level8_s1005",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 57.8,
-     "at": "2026-12-01 00:05:35"
-    },
-    {
-     "id": "level_d1d3f313a945_level7_s1005",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 72.7,
-     "at": "2026-12-01 00:05:16"
-    },
-    {
-     "id": "level_d1d3f313a945_level8_s1002",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 42.0,
-     "at": "2026-12-01 00:05:06"
-    },
-    {
-     "id": "level_d1d3f313a945_level7_s1002",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 73.5,
-     "at": "2026-12-01 00:05:03"
-    },
-    {
-     "id": "level_d1d3f313a945_level7_s1001",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 51.2,
-     "at": "2026-12-01 00:04:47"
-    },
-    {
-     "id": "level_d1d3f313a945_level6_s1004",
-     "opp": "level6",
+     "id": "level_d1d3f313a945_level10_s1001",
+     "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 59.5,
-     "at": "2026-12-01 00:04:44"
-    },
-    {
-     "id": "level_d1d3f313a945_level6_s1003",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 58.5,
-     "at": "2026-12-01 00:04:43"
-    },
-    {
-     "id": "level_d1d3f313a945_level6_s1005",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 49.1,
-     "at": "2026-12-01 00:04:42"
-    },
-    {
-     "id": "level_d1d3f313a945_level5_s1003",
-     "opp": "level5",
-     "kind": "level",
-     "result": "L",
-     "sec": 129.6,
-     "at": "2026-12-01 00:04:38"
+     "sec": 53.7,
+     "at": "2026-12-01 00:06:03",
+     "of": "2/5"
     }
    ],
    "rank": 2
@@ -745,59 +541,11 @@
      "at": "2026-12-01 00:07:25"
     },
     {
-     "id": "level_2d7608b1cf12_level10_s1005",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 17.7,
-     "at": "2026-12-01 00:07:18"
-    },
-    {
      "id": "pvp_2d7608b1cf12_2f924cc178da_s2440213",
      "opp": "Prof. Choi",
      "kind": "pvp",
      "result": "W",
      "sec": 8.3,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "level_2d7608b1cf12_level9_s1003",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 29.6,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "level_2d7608b1cf12_level9_s1005",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 25.0,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "level_2d7608b1cf12_level10_s1003",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 21.8,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "level_2d7608b1cf12_level10_s1001",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 39.0,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "level_2d7608b1cf12_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 28.4,
      "at": "2026-12-01 00:07:17"
     },
     {
@@ -809,116 +557,49 @@
      "at": "2026-12-01 00:07:16"
     },
     {
-     "id": "level_2d7608b1cf12_level10_s1004",
-     "opp": "level10",
+     "id": "level_2d7608b1cf12_level1_s1001",
+     "opp": "level1",
      "kind": "level",
      "result": "L",
-     "sec": 12.1,
-     "at": "2026-12-01 00:07:15"
+     "sec": 41.2,
+     "at": "2026-12-01 00:06:14",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level9_s1002",
-     "opp": "level9",
+     "id": "level_2d7608b1cf12_level2_s1003",
+     "opp": "level2",
      "kind": "level",
      "result": "L",
-     "sec": 28.6,
-     "at": "2026-12-01 00:07:14"
+     "sec": 28.7,
+     "at": "2026-12-01 00:06:25",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level9_s1004",
-     "opp": "level9",
+     "id": "level_2d7608b1cf12_level3_s1002",
+     "opp": "level3",
      "kind": "level",
      "result": "L",
-     "sec": 20.8,
-     "at": "2026-12-01 00:07:12"
+     "sec": 35.1,
+     "at": "2026-12-01 00:06:30",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level9_s1001",
-     "opp": "level9",
+     "id": "level_2d7608b1cf12_level4_s1001",
+     "opp": "level4",
      "kind": "level",
      "result": "L",
-     "sec": 24.8,
-     "at": "2026-12-01 00:07:10"
+     "sec": 40.6,
+     "at": "2026-12-01 00:06:36",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level8_s1003",
-     "opp": "level8",
+     "id": "level_2d7608b1cf12_level5_s1001",
+     "opp": "level5",
      "kind": "level",
      "result": "L",
-     "sec": 33.8,
-     "at": "2026-12-01 00:07:09"
-    },
-    {
-     "id": "level_2d7608b1cf12_level8_s1001",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 33.5,
-     "at": "2026-12-01 00:07:07"
-    },
-    {
-     "id": "level_2d7608b1cf12_level8_s1004",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 21.2,
-     "at": "2026-12-01 00:07:03"
-    },
-    {
-     "id": "level_2d7608b1cf12_level7_s1005",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 29.0,
-     "at": "2026-12-01 00:07:03"
-    },
-    {
-     "id": "level_2d7608b1cf12_level8_s1002",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 18.0,
-     "at": "2026-12-01 00:07:00"
-    },
-    {
-     "id": "level_2d7608b1cf12_level8_s1005",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 14.5,
-     "at": "2026-12-01 00:07:00"
-    },
-    {
-     "id": "level_2d7608b1cf12_level7_s1003",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 32.0,
-     "at": "2026-12-01 00:06:57"
-    },
-    {
-     "id": "level_2d7608b1cf12_level7_s1004",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 20.4,
-     "at": "2026-12-01 00:06:56"
-    },
-    {
-     "id": "level_2d7608b1cf12_level7_s1002",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 23.6,
-     "at": "2026-12-01 00:06:52"
-    },
-    {
-     "id": "level_2d7608b1cf12_level6_s1005",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 22.7,
-     "at": "2026-12-01 00:06:51"
+     "sec": 28.3,
+     "at": "2026-12-01 00:06:37",
+     "of": "0/5"
     },
     {
      "id": "level_2d7608b1cf12_level6_s1002",
@@ -926,31 +607,44 @@
      "kind": "level",
      "result": "L",
      "sec": 25.8,
-     "at": "2026-12-01 00:06:50"
+     "at": "2026-12-01 00:06:50",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level7_s1001",
+     "id": "level_2d7608b1cf12_level7_s1003",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 20.6,
-     "at": "2026-12-01 00:06:50"
+     "sec": 32.0,
+     "at": "2026-12-01 00:06:57",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level6_s1003",
-     "opp": "level6",
+     "id": "level_2d7608b1cf12_level8_s1003",
+     "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 21.1,
-     "at": "2026-12-01 00:06:48"
+     "sec": 33.8,
+     "at": "2026-12-01 00:07:09",
+     "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level6_s1004",
-     "opp": "level6",
+     "id": "level_2d7608b1cf12_level9_s1003",
+     "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 15.7,
-     "at": "2026-12-01 00:06:46"
+     "sec": 29.6,
+     "at": "2026-12-01 00:07:17",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2d7608b1cf12_level10_s1001",
+     "opp": "level10",
+     "kind": "level",
+     "result": "L",
+     "sec": 39.0,
+     "at": "2026-12-01 00:07:17",
+     "of": "0/5"
     }
    ],
    "rank": 3
@@ -1071,180 +765,40 @@
      "at": "2026-12-01 00:07:16"
     },
     {
-     "id": "level_2f924cc178da_level9_s1003",
-     "opp": "level9",
+     "id": "level_2f924cc178da_level1_s1002",
+     "opp": "level1",
      "kind": "level",
      "result": "L",
-     "sec": 6.9,
-     "at": "2026-11-23 23:53:06"
+     "sec": 17.8,
+     "at": "2026-11-23 23:53:01",
+     "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level10_s1003",
-     "opp": "level10",
+     "id": "level_2f924cc178da_level2_s1002",
+     "opp": "level2",
      "kind": "level",
      "result": "L",
-     "sec": 6.2,
-     "at": "2026-11-23 23:53:06"
+     "sec": 19.8,
+     "at": "2026-11-23 23:53:01",
+     "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level10_s1004",
-     "opp": "level10",
+     "id": "level_2f924cc178da_level3_s1002",
+     "opp": "level3",
      "kind": "level",
      "result": "L",
-     "sec": 7.0,
-     "at": "2026-11-23 23:53:06"
+     "sec": 19.8,
+     "at": "2026-11-23 23:53:01",
+     "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level9_s1004",
-     "opp": "level9",
+     "id": "level_2f924cc178da_level4_s1002",
+     "opp": "level4",
      "kind": "level",
      "result": "L",
-     "sec": 7.8,
-     "at": "2026-11-23 23:53:06"
-    },
-    {
-     "id": "level_2f924cc178da_level9_s1005",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 7.8,
-     "at": "2026-11-23 23:53:06"
-    },
-    {
-     "id": "level_2f924cc178da_level10_s1005",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 13.0,
-     "at": "2026-11-23 23:53:06"
-    },
-    {
-     "id": "level_2f924cc178da_level7_s1005",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 9.8,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level8_s1004",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 7.8,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level8_s1005",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.6,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level9_s1001",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 5.8,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level10_s1001",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.2,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level9_s1002",
-     "opp": "level9",
-     "kind": "level",
-     "result": "L",
-     "sec": 5.5,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level8_s1002",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 11.8,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 5.5,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level7_s1002",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 18.4,
-     "at": "2026-11-23 23:53:05"
-    },
-    {
-     "id": "level_2f924cc178da_level8_s1001",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 5.3,
-     "at": "2026-11-23 23:53:04"
-    },
-    {
-     "id": "level_2f924cc178da_level7_s1004",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 7.5,
-     "at": "2026-11-23 23:53:04"
-    },
-    {
-     "id": "level_2f924cc178da_level8_s1003",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.4,
-     "at": "2026-11-23 23:53:04"
-    },
-    {
-     "id": "level_2f924cc178da_level7_s1001",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.8,
-     "at": "2026-11-23 23:53:03"
-    },
-    {
-     "id": "level_2f924cc178da_level6_s1004",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 7.1,
-     "at": "2026-11-23 23:53:03"
-    },
-    {
-     "id": "level_2f924cc178da_level6_s1003",
-     "opp": "level6",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.9,
-     "at": "2026-11-23 23:53:03"
-    },
-    {
-     "id": "level_2f924cc178da_level7_s1003",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 6.9,
-     "at": "2026-11-23 23:53:03"
+     "sec": 19.8,
+     "at": "2026-11-23 23:53:01",
+     "of": "0/5"
     },
     {
      "id": "level_2f924cc178da_level5_s1002",
@@ -1252,15 +806,53 @@
      "kind": "level",
      "result": "L",
      "sec": 19.0,
-     "at": "2026-11-23 23:53:02"
+     "at": "2026-11-23 23:53:02",
+     "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level6_s1005",
+     "id": "level_2f924cc178da_level6_s1004",
      "opp": "level6",
      "kind": "level",
      "result": "L",
-     "sec": 4.6,
-     "at": "2026-11-23 23:53:02"
+     "sec": 7.1,
+     "at": "2026-11-23 23:53:03",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2f924cc178da_level7_s1002",
+     "opp": "level7",
+     "kind": "level",
+     "result": "L",
+     "sec": 18.4,
+     "at": "2026-11-23 23:53:05",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2f924cc178da_level8_s1002",
+     "opp": "level8",
+     "kind": "level",
+     "result": "L",
+     "sec": 11.8,
+     "at": "2026-11-23 23:53:05",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2f924cc178da_level9_s1004",
+     "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 7.8,
+     "at": "2026-11-23 23:53:06",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2f924cc178da_level10_s1005",
+     "opp": "level10",
+     "kind": "level",
+     "result": "L",
+     "sec": 13.0,
+     "at": "2026-11-23 23:53:06",
+     "of": "0/5"
     }
    ],
    "rank": 4
