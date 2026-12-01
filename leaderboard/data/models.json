@@ -2,12 +2,68 @@
  "_about": "Models approved for evaluation that do not have results yet. The daily job queues every benchmark for them in each listed setting. Add a model here through a PR.",
  "models": [
   {
+   "id": "AIML-TUDA/LlavaGuard-v1.2-0.5B-OV-hf",
+   "added": "2026-11-30",
+   "source": "https://news.hada.io/topic?id=38078",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "lmms-lab/llava-onevision-qwen2-0.5b-ov"
+   ],
+   "method": "LlavaGuard-DS 데이터셋으로 학습 (세부 방법은 카드에 없음)"
+  },
+  {
+   "id": "AIML-TUDA/QwenGuard-v1.2-3B",
+   "added": "2026-11-30",
+   "source": "https://news.hada.io/topic?id=38078",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen2.5-VL-3B-Instruct"
+   ],
+   "method": "LlavaGuard-DS 데이터셋으로 학습 (세부 방법은 카드에 없음)"
+  },
+  {
+   "id": "alesha-pro/I-Deleted-Linux-ZeroApp-2B",
+   "added": "2026-12-01",
+   "source": "new https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "openbmb/MiniCPM5-2B"
+   ],
+   "method": "SFT + GRPO(QEMU 검증 보상) + arcade SFT"
+  },
+  {
    "id": "alexliap/typakos-140M-it",
    "added": "2026-11-01",
    "source": "https://huggingface.co/spaces/AxiomicLabs/Open_SLM_Leaderboard",
    "settings": [
     "think-off"
    ]
+  },
+  {
+   "id": "AminiTech/Soma-1X-lite",
+   "added": "2026-11-30",
+   "source": "trending https://huggingface.co/AminiTech/Soma-1X-lite",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-2B"
+   ],
+   "method": "SFT 후 GRPO 기반 RLVR"
   },
   {
    "id": "ATH-MaaS/OvisOCR3",
@@ -263,6 +319,20 @@
     "ibm-granite/granite-4.1-8b-base"
    ],
    "method": "SFT 와 RL 을 반복 (LLMON 형식 학습)"
+  },
+  {
+   "id": "ibm-granite/granite-vision-5.0-4b",
+   "added": "2026-12-01",
+   "source": "trending https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "official",
+   "parents": [
+    "ibm-granite/granite-4.1-3b",
+    "google/siglip2-so400m-patch16-384"
+   ],
+   "method": "정렬 사전학습 + LoRA SFT + GRPO(LoRA 어댑터 병합)"
   },
   {
    "id": "Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B",
@@ -536,6 +606,54 @@
    "method": "학습 없이 weight editing (layer 15·19 down_proj)"
   },
   {
+   "id": "mlabonne/Daredevil-8B",
+   "added": "2026-12-01",
+   "source": "https://huggingface.co/blog/mlabonne/abliteration",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "merge",
+   "parents": [
+    "NousResearch/Meta-Llama-3-8B",
+    "nbeerbower/llama-3-stella-8B",
+    "Hastagaras/llama-3-8b-okay",
+    "nbeerbower/llama-3-gutenberg-8B",
+    "openchat/openchat-3.6-8b-20240522",
+    "Kukedlc/NeuralLLaMa-3-8b-DT-v0.1",
+    "cstr/llama3-8b-spaetzle-v20",
+    "mlabonne/ChimeraLlama-3-8B-v3",
+    "flammenai/Mahou-1.1-llama3-8B",
+    "KingNish/KingNish-Llama3-8b"
+   ],
+   "method": "DARE-TIES (LazyMergekit, density 0.55~0.6)"
+  },
+  {
+   "id": "mlabonne/Daredevil-8B-abliterated",
+   "added": "2026-12-01",
+   "source": "https://huggingface.co/blog/mlabonne/abliteration",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "other",
+   "parents": [
+    "mlabonne/Daredevil-8B"
+   ],
+   "method": "Abliteration (refusal direction 제거, failspy 노트북)"
+  },
+  {
+   "id": "mlabonne/NeuralDaredevil-8B-abliterated",
+   "added": "2026-11-30",
+   "source": "https://huggingface.co/blog/mlabonne/abliteration",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "mlabonne/Daredevil-8B-abliterated"
+   ],
+   "method": "DPO (orpo-dpo-mix-40k, 1 epoch)"
+  },
+  {
    "id": "moganai/MoganOCR-TR",
    "added": "2026-11-12",
    "source": "new https://huggingface.co/moganai/MoganOCR-TR",
@@ -565,6 +683,21 @@
    "settings": [
     "think-off"
    ]
+  },
+  {
+   "id": "occ-ai/OCC-4B",
+   "added": "2026-12-01",
+   "source": "trending https://huggingface.co/occ-ai/OCC-4B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-4B"
+   ],
+   "method": "Agentic fine-tuning (instruct/thinking 모드, 함수 호출 지원)"
   },
   {
    "id": "OmniJev/OneJev1.6-0.8B",
@@ -622,6 +755,19 @@
     "Qwen/Qwen3.5-0.8B"
    ],
    "method": "SFT, multi-teacher on-policy distillation, RL 2 라운드"
+  },
+  {
+   "id": "Qwen/Qwen2-VL-2B-Instruct",
+   "added": "2026-11-30",
+   "source": "https://news.hada.io/topic?id=38078",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "official",
+   "parents": [
+    "Qwen/Qwen2-VL-2B"
+   ],
+   "method": "instruction tuning (세부 방법은 카드에 없음)"
   },
   {
    "id": "Qwen/Qwen2.5-7B-Instruct",
@@ -899,6 +1045,21 @@
     "ibm-granite/granite-4.2-8b"
    ],
    "method": "Full-parameter SFT on reasoning traces → GRPO/DAPO RL → length-aware RL"
+  },
+  {
+   "id": "xeditai/laiaric-open",
+   "added": "2026-11-30",
+   "source": "https://github.com/raycollabs/laiaric",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "numind/NuExtract3"
+   ],
+   "method": "QLoRA 4-bit (r=16, alpha=32, 2 epochs)"
   },
   {
    "id": "xiaomi-research/Xiaomi-OCR-0",
