@@ -51,15 +51,60 @@
     }
   }
 
+  // model 파일은 한 번만 받는다 (2026-12-01 user "플레이를 할 때마다 모델을 다시 다운로드"):
+  // 같은 페이지에서는 만든 session 을 다시 쓰고, 브라우저 Cache Storage 에 파일을 남겨 다음 방문에도 쓴다.
+  // 주소에 commit sha 가 들어 있어 내용이 바뀌지 않는다. 최근 MAX_CACHED 개만 남긴다.
+  const MAX_CACHED = 5, CACHE = "tetris-models-v1", LRU_KEY = "tetris-models-lru";
+  const sessions = new Map();
+  async function modelBytes(url, onStatus) {
+    let cache = null;
+    try { cache = await caches.open(CACHE); } catch (e) { cache = null; }
+    let res = cache ? await cache.match(url).catch(() => null) : null;
+    if (!res) {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error(`model 을 받지 못함 (${r.status})`);
+      const total = +r.headers.get("content-length") || 0, reader = r.body.getReader(), parts = [];
+      let got = 0;
+      for (;;) {
+        const {done, value} = await reader.read(); if (done) break;
+        parts.push(value); got += value.length;
+        onStatus(`model 을 받는 중… ${(got / 1e6).toFixed(0)}${total ? ` / ${(total / 1e6).toFixed(0)}` : ""} MB (처음 한 번만)`);
+      }
+      const blob = new Blob(parts);
+      if (cache) {
+        try {
+          await cache.put(url, new Response(blob));
+          let lru = []; try { lru = JSON.parse(localStorage.getItem(LRU_KEY) || "[]"); } catch (e) { lru = []; }
+          lru = [url, ...lru.filter(u => u !== url)];
+          for (const old of lru.slice(MAX_CACHED)) await cache.delete(old).catch(() => {});
+          try { localStorage.setItem(LRU_KEY, JSON.stringify(lru.slice(0, MAX_CACHED))); } catch (e) {}
+        } catch (e) { /* 저장 공간이 모자라면 남기지 않고 그냥 쓴다 */ }
+      }
+      return new Uint8Array(await blob.arrayBuffer());
+    }
+    try {
+      let lru = JSON.parse(localStorage.getItem(LRU_KEY) || "[]");
+      localStorage.setItem(LRU_KEY, JSON.stringify([url, ...lru.filter(u => u !== url)].slice(0, MAX_CACHED)));
+    } catch (e) {}
+    return new Uint8Array(await res.arrayBuffer());
+  }
+
   // 학생 model: 화면(자기 판이 왼쪽)을 넣고 결과가 나올 때까지 NOOP
   class OnnxOpponent {
     static async create(url, onStatus) {
       onStatus("onnxruntime-web 을 불러오는 중…");
       const ort = await loadOrt();
-      onStatus("model 을 받는 중…");
-      const sess = await ort.InferenceSession.create(url, {executionProviders: ["wasm"]});
-      if (!sess.outputNames.includes("action_logits")) throw new Error("출력에 action_logits 가 없음");
-      return new OnnxOpponent(ort, sess);
+      if (!sessions.has(url)) {
+        const p = (async () => {
+          onStatus("model 을 불러오는 중…");
+          const sess = await ort.InferenceSession.create(await modelBytes(url, onStatus), {executionProviders: ["wasm"]});
+          if (!sess.outputNames.includes("action_logits")) throw new Error("출력에 action_logits 가 없음");
+          return sess;
+        })();
+        sessions.set(url, p);
+        p.catch(() => sessions.delete(url));
+      }
+      return new OnnxOpponent(ort, await sessions.get(url));
     }
     constructor(ort, sess) {
       this.ort = ort; this.sess = sess; this.input = sess.inputNames[0];
