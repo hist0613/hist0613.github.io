@@ -149,13 +149,14 @@
         `<button role="tab" class="tb-tab" data-date="${esc(d)}" aria-selected="${d === B.date}">${dateKo(d)}${k === 0 ? `<span class="tb-new">최신</span>` : ""}</button>`).join("");
       const on = document.querySelector(".tb-tab[aria-selected=true]"); if (on) on.scrollIntoView({block: "nearest", inline: "nearest"});
 
-      // 그날의 시상대: 2·1·3 순서
-      const top = r => st.find(s => s.rank === r);
+      // 그날의 시상대: 2·1·3 자리. 자리는 순서(위에서 몇 번째)로, 단상 숫자는 실제 순위로 (공동 순위면 같은 숫자).
+      // 2026-12-05: 공동 1위 둘이면 rank 2 가 없어 2번 자리가 비던 것을 고침
+      const top = p => st[p - 1];
       const CROWN = `<svg class="pd-crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L4 4 L9 9 L12 2 L15 9 L20 4 L22 14 Z"/></svg>`;
-      const slot = r => { const s = top(r); return `<div class="pd-col p${r}">
-          <div class="pd-who">${s ? `${r === 1 ? CROWN : ""}<div class="pd-avatar"><span>${esc([...s.nickname][0] || "?")}</span></div>
+      const slot = p => { const s = top(p); return `<div class="pd-col p${p}">
+          <div class="pd-who">${s ? `${s.rank === 1 ? CROWN : ""}<div class="pd-avatar"><span>${esc([...s.nickname][0] || "?")}</span></div>
             <b>${esc(s.nickname)}</b><span class="pd-elo">Elo ${s.elo}</span>` : ""}</div>
-          <div class="pd-block"><span>${r}</span></div></div>`; };
+          <div class="pd-block"><span>${s ? s.rank : p}</span></div></div>`; };
       document.getElementById("podium").innerHTML = st.length ? `<h2 class="tb-h">명예의 전당<small>${dateKo(B.date)}</small></h2>
           <div class="pd-stage">${slot(2)}${slot(1)}${slot(3)}</div>` : "";
       document.getElementById("podium").hidden = !st.length;

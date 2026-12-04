@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-05 00:09",
+ "updated": "2026-12-05 00:45",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -23,13 +23,13 @@
   "slides_url": "https://drive.google.com/file/d/1SIvN81CnWC6S_OlHGLiTpP0jFifiJgQE/view?usp=sharing",
   "notice": "level agent 와 채점 기준은 업데이트될 수 있습니다."
  },
- "total_games": 1122,
+ "total_games": 1127,
  "students": [
   {
    "student_id": "202401193",
    "nickname": "RR",
-   "elo": 2241,
-   "wins": 17,
+   "elo": 2419,
+   "wins": 26,
    "losses": 1,
    "draws": 0,
    "levels": {
@@ -69,12 +69,12 @@
      "cleared": true
     },
     "level8": {
-     "wins": 2,
+     "wins": 3,
      "games": 5,
      "cleared": false
     },
     "level9": {
-     "wins": 1,
+     "wins": 3,
      "games": 5,
      "cleared": false
     },
@@ -90,8 +90,80 @@
    "model_id": "79026f5736b8",
    "link": "https://huggingface.co/riverstill05/tetris-battle-cnn/tree/79026f5736b8425c2c99d31da542a11dd95abe58",
    "onnx_url": "https://huggingface.co/riverstill05/tetris-battle-cnn/resolve/79026f5736b8425c2c99d31da542a11dd95abe58/model.onnx",
-   "ms_per_decision": 0.7,
+   "ms_per_decision": 0.8,
    "games": [
+    {
+     "id": "pvp_79026f5736b8_9124622f1cd7_s2429364",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 39.9,
+     "at": "2026-12-05 00:44:39"
+    },
+    {
+     "id": "pvp_79026f5736b8_839a8b8157d6_s2614126",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 47.2,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_79026f5736b8_a975091cee01_s2662094",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 18.9,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_79026f5736b8_8a72ae1143d2_s2617205",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.1,
+     "at": "2026-12-05 00:44:32"
+    },
+    {
+     "id": "pvp_2f924cc178da_79026f5736b8_s2422535",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.8,
+     "at": "2026-12-05 00:44:28"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_79026f5736b8_s2495363",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.6,
+     "at": "2026-12-05 00:44:22"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_79026f5736b8_s2570937",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 40.4,
+     "at": "2026-12-05 00:44:20"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_79026f5736b8_s2989356",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 17.8,
+     "at": "2026-12-05 00:44:00"
+    },
+    {
+     "id": "pvp_196fce131588_79026f5736b8_s2975852",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 48.9,
+     "at": "2026-12-05 00:43:53"
+    },
     {
      "id": "pvp_79026f5736b8_a975091cee01_s2425389",
      "opp": "ISB",
@@ -181,62 +253,6 @@
      "at": "2026-12-05 00:09:18"
     },
     {
-     "id": "pvp_2f924cc178da_79026f5736b8_s2828415",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 6.2,
-     "at": "2026-12-05 00:09:17"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_79026f5736b8_s2090531",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 22.2,
-     "at": "2026-12-05 00:09:17"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_79026f5736b8_s2429262",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.0,
-     "at": "2026-12-05 00:09:16"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_79026f5736b8_s2423250",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 27.9,
-     "at": "2026-12-05 00:09:14"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_79026f5736b8_s2767502",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 22.8,
-     "at": "2026-12-05 00:09:12"
-    },
-    {
-     "id": "pvp_196fce131588_79026f5736b8_s2006995",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 171.1,
-     "at": "2026-12-05 00:09:01"
-    },
-    {
-     "id": "pvp_196fce131588_79026f5736b8_s2750670",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 24.8,
-     "at": "2026-12-05 00:08:43"
-    },
-    {
      "id": "level_79026f5736b8_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -295,35 +311,35 @@
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 16.3,
-     "at": "2026-12-05 00:02:07",
+     "sec": 50.9,
+     "at": "2026-12-05 00:30:46",
      "of": "5/5"
     },
     {
-     "id": "level_79026f5736b8_level8_s1003",
+     "id": "level_79026f5736b8_level8_s1002",
      "opp": "level8",
      "kind": "level",
      "result": "W",
-     "sec": 205.4,
-     "at": "2026-12-05 00:03:09",
-     "of": "2/5"
+     "sec": 51.0,
+     "at": "2026-12-05 00:31:01",
+     "of": "3/5"
     },
     {
      "id": "level_79026f5736b8_level9_s1005",
      "opp": "level9",
      "kind": "level",
      "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-05 00:05:05",
-     "of": "1/5"
+     "sec": 166.5,
+     "at": "2026-12-05 00:32:55",
+     "of": "3/5"
     },
     {
-     "id": "level_79026f5736b8_level10_s1001",
+     "id": "level_79026f5736b8_level10_s1005",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 31.8,
-     "at": "2026-12-05 00:03:55",
+     "sec": 24.8,
+     "at": "2026-12-05 00:32:40",
      "of": "5/5"
     }
    ],
@@ -332,9 +348,9 @@
   {
    "student_id": "202400837",
    "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
-   "elo": 2241,
-   "wins": 17,
-   "losses": 1,
+   "elo": 2253,
+   "wins": 25,
+   "losses": 2,
    "draws": 0,
    "levels": {
     "level1": {
@@ -368,7 +384,7 @@
      "cleared": true
     },
     "level7": {
-     "wins": 5,
+     "wins": 4,
      "games": 5,
      "cleared": true
     },
@@ -394,8 +410,80 @@
    "model_id": "196fce131588",
    "link": "https://huggingface.co/NoaHimesaka1873/LegalGenderRecognitionWithoutForcedMedicalProcedures/tree/196fce13158848e788b4226d8aa7cea4d18c0e59",
    "onnx_url": "https://huggingface.co/NoaHimesaka1873/LegalGenderRecognitionWithoutForcedMedicalProcedures/resolve/196fce13158848e788b4226d8aa7cea4d18c0e59/model.onnx",
-   "ms_per_decision": 2.2,
+   "ms_per_decision": 2.0,
    "games": [
+    {
+     "id": "pvp_196fce131588_9124622f1cd7_s2863889",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 18.0,
+     "at": "2026-12-05 00:43:56"
+    },
+    {
+     "id": "pvp_196fce131588_a975091cee01_s2437033",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 33.0,
+     "at": "2026-12-05 00:43:55"
+    },
+    {
+     "id": "pvp_196fce131588_8a72ae1143d2_s2418828",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 16.4,
+     "at": "2026-12-05 00:43:54"
+    },
+    {
+     "id": "pvp_196fce131588_79026f5736b8_s2975852",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 48.9,
+     "at": "2026-12-05 00:43:53"
+    },
+    {
+     "id": "pvp_196fce131588_2a1f655e4f0c_s2072878",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 17.9,
+     "at": "2026-12-05 00:43:51"
+    },
+    {
+     "id": "pvp_196fce131588_839a8b8157d6_s2324228",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 14.1,
+     "at": "2026-12-05 00:43:51"
+    },
+    {
+     "id": "pvp_196fce131588_2d7608b1cf12_s2898011",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 12.0,
+     "at": "2026-12-05 00:43:50"
+    },
+    {
+     "id": "pvp_196fce131588_1ce11fe9572f_s2282961",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 12.2,
+     "at": "2026-12-05 00:43:50"
+    },
+    {
+     "id": "pvp_196fce131588_2f924cc178da_s2112148",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 7.9,
+     "at": "2026-12-05 00:43:48"
+    },
     {
      "id": "pvp_196fce131588_a975091cee01_s2679579",
      "opp": "ISB",
@@ -485,62 +573,6 @@
      "at": "2026-12-05 00:08:43"
     },
     {
-     "id": "pvp_196fce131588_2f924cc178da_s2193818",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 5.5,
-     "at": "2026-12-05 00:08:40"
-    },
-    {
-     "id": "pvp_196fce131588_2f924cc178da_s2973255",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.3,
-     "at": "2026-12-05 00:08:40"
-    },
-    {
-     "id": "pvp_196fce131588_2d7608b1cf12_s2634714",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 13.4,
-     "at": "2026-12-05 00:08:39"
-    },
-    {
-     "id": "pvp_196fce131588_2d7608b1cf12_s2352159",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.0,
-     "at": "2026-12-05 00:08:39"
-    },
-    {
-     "id": "pvp_196fce131588_2a1f655e4f0c_s2673349",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 34.4,
-     "at": "2026-12-05 00:08:36"
-    },
-    {
-     "id": "pvp_196fce131588_1ce11fe9572f_s2156816",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 31.6,
-     "at": "2026-12-05 00:08:35"
-    },
-    {
-     "id": "pvp_196fce131588_1ce11fe9572f_s2890865",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 11.6,
-     "at": "2026-12-05 00:08:26"
-    },
-    {
      "id": "level_196fce131588_level1_s1003",
      "opp": "level1",
      "kind": "level",
@@ -599,46 +631,46 @@
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 15.7,
-     "at": "2026-12-05 00:04:37",
-     "of": "5/5"
+     "sec": 11.8,
+     "at": "2026-12-05 00:33:28",
+     "of": "4/5"
     },
     {
-     "id": "level_196fce131588_level8_s1005",
+     "id": "level_196fce131588_level8_s1002",
      "opp": "level8",
      "kind": "level",
      "result": "W",
      "sec": 300.0,
-     "at": "2026-12-05 00:08:00",
+     "at": "2026-12-05 00:35:03",
      "of": "2/5"
     },
     {
-     "id": "level_196fce131588_level9_s1002",
+     "id": "level_196fce131588_level9_s1003",
      "opp": "level9",
      "kind": "level",
      "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-05 00:08:22",
+     "sec": 296.5,
+     "at": "2026-12-05 00:36:16",
      "of": "1/5"
     },
     {
-     "id": "level_196fce131588_level10_s1003",
+     "id": "level_196fce131588_level10_s1005",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 20.5,
-     "at": "2026-12-05 00:08:23",
+     "sec": 25.0,
+     "at": "2026-12-05 00:36:05",
      "of": "5/5"
     }
    ],
-   "rank": 1
+   "rank": 2
   },
   {
    "student_id": "202202956",
    "nickname": "ISB",
-   "elo": 1915,
-   "wins": 14,
-   "losses": 4,
+   "elo": 2048,
+   "wins": 21,
+   "losses": 6,
    "draws": 0,
    "levels": {
     "level1": {
@@ -672,12 +704,12 @@
      "cleared": true
     },
     "level7": {
-     "wins": 3,
+     "wins": 4,
      "games": 5,
-     "cleared": false
+     "cleared": true
     },
     "level8": {
-     "wins": 0,
+     "wins": 1,
      "games": 5,
      "cleared": false
     },
@@ -687,19 +719,91 @@
      "cleared": false
     },
     "level10": {
-     "wins": 3,
+     "wins": 4,
      "games": 5,
-     "cleared": false
+     "cleared": true
     }
    },
-   "levels_cleared": 6,
+   "levels_cleared": 8,
    "submissions": 1,
    "model": "hf:imsb1124/Tetris_model",
    "model_id": "a975091cee01",
    "link": "https://huggingface.co/imsb1124/Tetris_model/tree/a975091cee0190c9667517a2063cb45b474e32a9",
    "onnx_url": "https://huggingface.co/imsb1124/Tetris_model/resolve/a975091cee0190c9667517a2063cb45b474e32a9/model.onnx",
-   "ms_per_decision": 1.5,
+   "ms_per_decision": 1.6,
    "games": [
+    {
+     "id": "pvp_9124622f1cd7_a975091cee01_s2366811",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 19.6,
+     "at": "2026-12-05 00:44:44"
+    },
+    {
+     "id": "pvp_8a72ae1143d2_a975091cee01_s2570978",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 8.3,
+     "at": "2026-12-05 00:44:40"
+    },
+    {
+     "id": "pvp_839a8b8157d6_a975091cee01_s2928762",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 50.6,
+     "at": "2026-12-05 00:44:39"
+    },
+    {
+     "id": "pvp_79026f5736b8_a975091cee01_s2662094",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 18.9,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_2f924cc178da_a975091cee01_s2300160",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 7.3,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_a975091cee01_s2708551",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 11.6,
+     "at": "2026-12-05 00:44:27"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_a975091cee01_s2211496",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 23.1,
+     "at": "2026-12-05 00:44:22"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_a975091cee01_s2344533",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 25.9,
+     "at": "2026-12-05 00:44:09"
+    },
+    {
+     "id": "pvp_196fce131588_a975091cee01_s2437033",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.0,
+     "at": "2026-12-05 00:43:55"
+    },
     {
      "id": "pvp_79026f5736b8_a975091cee01_s2425389",
      "opp": "RR",
@@ -789,62 +893,6 @@
      "at": "2026-12-03 23:02:10"
     },
     {
-     "id": "pvp_839a8b8157d6_a975091cee01_s2549428",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 31.6,
-     "at": "2026-12-03 23:02:10"
-    },
-    {
-     "id": "pvp_2f924cc178da_a975091cee01_s2731682",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 7.6,
-     "at": "2026-12-03 23:02:03"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_a975091cee01_s2712560",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 11.0,
-     "at": "2026-12-03 23:02:02"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_a975091cee01_s2654068",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 20.7,
-     "at": "2026-12-03 23:02:02"
-    },
-    {
-     "id": "pvp_2f924cc178da_a975091cee01_s2323733",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 6.7,
-     "at": "2026-12-03 23:02:02"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_a975091cee01_s2606542",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 31.8,
-     "at": "2026-12-03 23:01:59"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_a975091cee01_s2963789",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 25.5,
-     "at": "2026-12-03 23:01:55"
-    },
-    {
      "id": "level_a975091cee01_level1_s1003",
      "opp": "level1",
      "kind": "level",
@@ -899,40 +947,40 @@
      "of": "5/5"
     },
     {
-     "id": "level_a975091cee01_level7_s1004",
+     "id": "level_a975091cee01_level7_s1003",
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 67.6,
-     "at": "2026-12-03 22:57:17",
-     "of": "3/5"
+     "sec": 22.8,
+     "at": "2026-12-05 00:26:59",
+     "of": "4/5"
     },
     {
      "id": "level_a975091cee01_level8_s1004",
      "opp": "level8",
      "kind": "level",
-     "result": "L",
-     "sec": 219.8,
-     "at": "2026-12-03 22:58:41",
-     "of": "0/5"
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-05 00:28:43",
+     "of": "1/5"
     },
     {
-     "id": "level_a975091cee01_level9_s1002",
+     "id": "level_a975091cee01_level9_s1001",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 277.6,
-     "at": "2026-12-03 22:59:22",
+     "sec": 213.7,
+     "at": "2026-12-05 00:28:49",
      "of": "0/5"
     },
     {
-     "id": "level_a975091cee01_level10_s1003",
+     "id": "level_a975091cee01_level10_s1005",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 46.2,
-     "at": "2026-12-03 22:59:17",
-     "of": "3/5"
+     "sec": 20.6,
+     "at": "2026-12-05 00:28:58",
+     "of": "4/5"
     }
    ],
    "rank": 3
@@ -940,9 +988,9 @@
   {
    "student_id": "202504095",
    "nickname": "azallis",
-   "elo": 1562,
-   "wins": 12,
-   "losses": 6,
+   "elo": 1601,
+   "wins": 18,
+   "losses": 9,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1002,8 +1050,80 @@
    "model_id": "2a1f655e4f0c",
    "link": "https://huggingface.co/azallis/tetris-battle/tree/2a1f655e4f0c33f143bca4ef1d2efbcd3e545da6",
    "onnx_url": "https://huggingface.co/azallis/tetris-battle/resolve/2a1f655e4f0c33f143bca4ef1d2efbcd3e545da6/model.onnx",
-   "ms_per_decision": 10.5,
+   "ms_per_decision": 10.0,
    "games": [
+    {
+     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2700862",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 38.0,
+     "at": "2026-12-05 00:44:29"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_a975091cee01_s2211496",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 23.1,
+     "at": "2026-12-05 00:44:22"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_79026f5736b8_s2570937",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 40.4,
+     "at": "2026-12-05 00:44:20"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_839a8b8157d6_s2417785",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 40.1,
+     "at": "2026-12-05 00:44:20"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_2a1f655e4f0c_s2017888",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 67.8,
+     "at": "2026-12-05 00:44:17"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_8a72ae1143d2_s2654560",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.5,
+     "at": "2026-12-05 00:44:15"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2510925",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.4,
+     "at": "2026-12-05 00:44:11"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2543082",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.9,
+     "at": "2026-12-05 00:44:11"
+    },
+    {
+     "id": "pvp_196fce131588_2a1f655e4f0c_s2072878",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 17.9,
+     "at": "2026-12-05 00:43:51"
+    },
     {
      "id": "pvp_2a1f655e4f0c_79026f5736b8_s2320958",
      "opp": "RR",
@@ -1093,62 +1213,6 @@
      "at": "2026-12-02 23:25:52"
     },
     {
-     "id": "pvp_2a1f655e4f0c_839a8b8157d6_s2359568",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 37.0,
-     "at": "2026-12-02 23:25:41"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2376322",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 35.3,
-     "at": "2026-12-02 00:10:04"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2993043",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 30.9,
-     "at": "2026-12-02 00:10:02"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2007102",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.4,
-     "at": "2026-12-02 00:09:52"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2729462",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.6,
-     "at": "2026-12-02 00:09:51"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2035322",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 7.2,
-     "at": "2026-12-02 00:09:51"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2176864",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 17.7,
-     "at": "2026-12-02 00:09:50"
-    },
-    {
      "id": "level_2a1f655e4f0c_level1_s1001",
      "opp": "level1",
      "kind": "level",
@@ -1207,35 +1271,35 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 153.0,
-     "at": "2026-12-02 00:08:10",
+     "sec": 154.2,
+     "at": "2026-12-05 00:18:39",
      "of": "0/5"
     },
     {
-     "id": "level_2a1f655e4f0c_level8_s1005",
+     "id": "level_2a1f655e4f0c_level8_s1002",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 205.3,
-     "at": "2026-12-02 00:09:20",
+     "sec": 103.5,
+     "at": "2026-12-05 00:18:32",
      "of": "0/5"
     },
     {
-     "id": "level_2a1f655e4f0c_level9_s1003",
+     "id": "level_2a1f655e4f0c_level9_s1004",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 127.2,
-     "at": "2026-12-02 00:09:32",
+     "sec": 103.5,
+     "at": "2026-12-05 00:19:16",
      "of": "0/5"
     },
     {
-     "id": "level_2a1f655e4f0c_level10_s1003",
+     "id": "level_2a1f655e4f0c_level10_s1004",
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 121.7,
-     "at": "2026-12-02 00:09:58",
+     "sec": 97.0,
+     "at": "2026-12-05 00:19:24",
      "of": "0/5"
     }
    ],
@@ -1244,9 +1308,9 @@
   {
    "student_id": "202401274",
    "nickname": "GTO",
-   "elo": 1507,
-   "wins": 10,
-   "losses": 8,
+   "elo": 1601,
+   "wins": 15,
+   "losses": 12,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1295,7 +1359,7 @@
      "cleared": false
     },
     "level10": {
-     "wins": 0,
+     "wins": 3,
      "games": 5,
      "cleared": false
     }
@@ -1306,8 +1370,80 @@
    "model_id": "9124622f1cd7",
    "link": "https://huggingface.co/GTOshark/tetris-battle-v1/tree/9124622f1cd78cfb5d8ef56fb6d5a4f39ad2c6e9",
    "onnx_url": "https://huggingface.co/GTOshark/tetris-battle-v1/resolve/9124622f1cd78cfb5d8ef56fb6d5a4f39ad2c6e9/model.onnx",
-   "ms_per_decision": 11.4,
+   "ms_per_decision": 10.8,
    "games": [
+    {
+     "id": "pvp_839a8b8157d6_9124622f1cd7_s2984328",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 108.5,
+     "at": "2026-12-05 00:44:56"
+    },
+    {
+     "id": "pvp_9124622f1cd7_a975091cee01_s2366811",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 19.6,
+     "at": "2026-12-05 00:44:44"
+    },
+    {
+     "id": "pvp_79026f5736b8_9124622f1cd7_s2429364",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 39.9,
+     "at": "2026-12-05 00:44:39"
+    },
+    {
+     "id": "pvp_8a72ae1143d2_9124622f1cd7_s2212037",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.7,
+     "at": "2026-12-05 00:44:38"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2297245",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 28.6,
+     "at": "2026-12-05 00:44:32"
+    },
+    {
+     "id": "pvp_2f924cc178da_9124622f1cd7_s2726319",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.5,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2700862",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 38.0,
+     "at": "2026-12-05 00:44:29"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_9124622f1cd7_s2872936",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 32.7,
+     "at": "2026-12-05 00:44:12"
+    },
+    {
+     "id": "pvp_196fce131588_9124622f1cd7_s2863889",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 18.0,
+     "at": "2026-12-05 00:43:56"
+    },
     {
      "id": "pvp_79026f5736b8_9124622f1cd7_s2648126",
      "opp": "RR",
@@ -1397,62 +1533,6 @@
      "at": "2026-12-02 23:26:17"
     },
     {
-     "id": "pvp_839a8b8157d6_9124622f1cd7_s2406412",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 32.0,
-     "at": "2026-12-02 23:26:16"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2376322",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 35.3,
-     "at": "2026-12-02 00:10:04"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_9124622f1cd7_s2993043",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 30.9,
-     "at": "2026-12-02 00:10:02"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2100312",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 19.3,
-     "at": "2026-12-01 00:07:26"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2910571",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.6,
-     "at": "2026-12-01 00:07:25"
-    },
-    {
-     "id": "pvp_2f924cc178da_9124622f1cd7_s2242540",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 7.2,
-     "at": "2026-12-01 00:07:20"
-    },
-    {
-     "id": "pvp_2f924cc178da_9124622f1cd7_s2478691",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 7.2,
-     "at": "2026-12-01 00:07:19"
-    },
-    {
      "id": "level_9124622f1cd7_level1_s1005",
      "opp": "level1",
      "kind": "level",
@@ -1511,36 +1591,36 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 191.6,
-     "at": "2026-12-01 00:03:32",
+     "sec": 102.2,
+     "at": "2026-12-05 00:11:55",
      "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level8_s1004",
+     "id": "level_9124622f1cd7_level8_s1005",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 126.5,
-     "at": "2026-12-01 00:03:25",
+     "sec": 180.2,
+     "at": "2026-12-05 00:13:19",
      "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level9_s1002",
+     "id": "level_9124622f1cd7_level9_s1003",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 154.2,
-     "at": "2026-12-01 00:03:42",
+     "sec": 135.2,
+     "at": "2026-12-05 00:13:31",
      "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level10_s1003",
+     "id": "level_9124622f1cd7_level10_s1002",
      "opp": "level10",
      "kind": "level",
-     "result": "L",
-     "sec": 119.8,
-     "at": "2026-12-01 00:03:47",
-     "of": "0/5"
+     "result": "W",
+     "sec": 51.1,
+     "at": "2026-12-05 00:13:31",
+     "of": "3/5"
     }
    ],
    "rank": 5
@@ -1548,9 +1628,9 @@
   {
    "student_id": "202303594",
    "nickname": "hs",
-   "elo": 1454,
-   "wins": 7,
-   "losses": 11,
+   "elo": 1430,
+   "wins": 11,
+   "losses": 16,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1599,7 +1679,7 @@
      "cleared": false
     },
     "level10": {
-     "wins": 2,
+     "wins": 1,
      "games": 5,
      "cleared": false
     }
@@ -1612,6 +1692,78 @@
    "onnx_url": "https://huggingface.co/hs111/tetris-battle/resolve/839a8b8157d66b3e90f4ae0dfd0238c9d94c874e/model.onnx",
    "ms_per_decision": 0.9,
    "games": [
+    {
+     "id": "pvp_839a8b8157d6_9124622f1cd7_s2984328",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 108.5,
+     "at": "2026-12-05 00:44:56"
+    },
+    {
+     "id": "pvp_839a8b8157d6_a975091cee01_s2928762",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 50.6,
+     "at": "2026-12-05 00:44:39"
+    },
+    {
+     "id": "pvp_79026f5736b8_839a8b8157d6_s2614126",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 47.2,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_839a8b8157d6_8a72ae1143d2_s2931862",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 8.3,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_2f924cc178da_839a8b8157d6_s2425142",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.6,
+     "at": "2026-12-05 00:44:28"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_839a8b8157d6_s2749312",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.4,
+     "at": "2026-12-05 00:44:25"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_839a8b8157d6_s2417785",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 40.1,
+     "at": "2026-12-05 00:44:20"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_839a8b8157d6_s2008546",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 39.0,
+     "at": "2026-12-05 00:44:06"
+    },
+    {
+     "id": "pvp_196fce131588_839a8b8157d6_s2324228",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 14.1,
+     "at": "2026-12-05 00:43:51"
+    },
     {
      "id": "pvp_79026f5736b8_839a8b8157d6_s2247261",
      "opp": "RR",
@@ -1701,62 +1853,6 @@
      "at": "2026-12-02 23:26:17"
     },
     {
-     "id": "pvp_839a8b8157d6_9124622f1cd7_s2406412",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 32.0,
-     "at": "2026-12-02 23:26:16"
-    },
-    {
-     "id": "pvp_2f924cc178da_839a8b8157d6_s2385746",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 5.5,
-     "at": "2026-12-02 23:26:00"
-    },
-    {
-     "id": "pvp_2f924cc178da_839a8b8157d6_s2738104",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 4.5,
-     "at": "2026-12-02 23:26:00"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_839a8b8157d6_s2015682",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.5,
-     "at": "2026-12-02 23:25:57"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_839a8b8157d6_s2030938",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 19.3,
-     "at": "2026-12-02 23:25:56"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_839a8b8157d6_s2741531",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 89.5,
-     "at": "2026-12-02 23:25:52"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_839a8b8157d6_s2359568",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 37.0,
-     "at": "2026-12-02 23:25:41"
-    },
-    {
      "id": "level_839a8b8157d6_level1_s1005",
      "opp": "level1",
      "kind": "level",
@@ -1815,8 +1911,8 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 100.6,
-     "at": "2026-12-02 23:19:18",
+     "sec": 183.6,
+     "at": "2026-12-05 00:19:52",
      "of": "0/5"
     },
     {
@@ -1824,27 +1920,27 @@
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 273.1,
-     "at": "2026-12-02 23:20:31",
+     "sec": 188.1,
+     "at": "2026-12-05 00:20:36",
      "of": "0/5"
     },
     {
-     "id": "level_839a8b8157d6_level9_s1005",
+     "id": "level_839a8b8157d6_level9_s1002",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 112.7,
-     "at": "2026-12-02 23:20:19",
+     "sec": 170.2,
+     "at": "2026-12-05 00:20:42",
      "of": "0/5"
     },
     {
-     "id": "level_839a8b8157d6_level10_s1003",
+     "id": "level_839a8b8157d6_level10_s1001",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 71.3,
-     "at": "2026-12-02 23:20:19",
-     "of": "2/5"
+     "sec": 89.5,
+     "at": "2026-12-05 00:20:45",
+     "of": "1/5"
     }
    ],
    "rank": 6
@@ -1852,9 +1948,9 @@
   {
    "student_id": "202503602",
    "nickname": "나는야테트리스꿈나무",
-   "elo": 1253,
-   "wins": 7,
-   "losses": 11,
+   "elo": 1224,
+   "wins": 10,
+   "losses": 17,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1903,7 +1999,7 @@
      "cleared": false
     },
     "level10": {
-     "wins": 1,
+     "wins": 0,
      "games": 5,
      "cleared": false
     }
@@ -1914,8 +2010,80 @@
    "model_id": "1ce11fe9572f",
    "link": "https://huggingface.co/HYUKKKK/tetris-battle/tree/1ce11fe9572f607f0c3992f0b66b76ecfed66cba",
    "onnx_url": "https://huggingface.co/HYUKKKK/tetris-battle/resolve/1ce11fe9572f607f0c3992f0b66b76ecfed66cba/model.onnx",
-   "ms_per_decision": 10.1,
+   "ms_per_decision": 10.2,
    "games": [
+    {
+     "id": "pvp_1ce11fe9572f_2a1f655e4f0c_s2017888",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 67.8,
+     "at": "2026-12-05 00:44:17"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_9124622f1cd7_s2872936",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 32.7,
+     "at": "2026-12-05 00:44:12"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_a975091cee01_s2344533",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 25.9,
+     "at": "2026-12-05 00:44:09"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_839a8b8157d6_s2008546",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 39.0,
+     "at": "2026-12-05 00:44:06"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_8a72ae1143d2_s2639647",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 11.6,
+     "at": "2026-12-05 00:44:03"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_79026f5736b8_s2989356",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 17.8,
+     "at": "2026-12-05 00:44:00"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_2d7608b1cf12_s2160348",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.4,
+     "at": "2026-12-05 00:43:59"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_2f924cc178da_s2770399",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 7.3,
+     "at": "2026-12-05 00:43:57"
+    },
+    {
+     "id": "pvp_196fce131588_1ce11fe9572f_s2282961",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 12.2,
+     "at": "2026-12-05 00:43:50"
+    },
     {
      "id": "pvp_1ce11fe9572f_79026f5736b8_s2423250",
      "opp": "RR",
@@ -2005,62 +2173,6 @@
      "at": "2026-12-04 23:12:49"
     },
     {
-     "id": "pvp_1ce11fe9572f_839a8b8157d6_s2411280",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 49.2,
-     "at": "2026-12-04 23:12:49"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_839a8b8157d6_s2434287",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 33.4,
-     "at": "2026-12-04 23:12:47"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_2d7608b1cf12_s2130279",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 26.1,
-     "at": "2026-12-04 23:12:42"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_2d7608b1cf12_s2169804",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 19.1,
-     "at": "2026-12-04 23:12:40"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_2f924cc178da_s2188287",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 6.2,
-     "at": "2026-12-04 23:12:38"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_2f924cc178da_s2048742",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 6.6,
-     "at": "2026-12-04 23:12:37"
-    },
-    {
-     "id": "pvp_1ce11fe9572f_2a1f655e4f0c_s2924607",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 24.6,
-     "at": "2026-12-04 23:12:33"
-    },
-    {
      "id": "level_1ce11fe9572f_level1_s1001",
      "opp": "level1",
      "kind": "level",
@@ -2119,36 +2231,36 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 92.4,
-     "at": "2026-12-04 23:11:22",
+     "sec": 52.9,
+     "at": "2026-12-05 00:29:17",
      "of": "0/5"
     },
     {
-     "id": "level_1ce11fe9572f_level8_s1004",
+     "id": "level_1ce11fe9572f_level8_s1005",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 114.6,
-     "at": "2026-12-04 23:12:01",
+     "sec": 104.7,
+     "at": "2026-12-05 00:30:10",
      "of": "0/5"
     },
     {
-     "id": "level_1ce11fe9572f_level9_s1001",
+     "id": "level_1ce11fe9572f_level9_s1004",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 86.8,
-     "at": "2026-12-04 23:12:02",
+     "sec": 92.7,
+     "at": "2026-12-05 00:30:36",
      "of": "0/5"
     },
     {
-     "id": "level_1ce11fe9572f_level10_s1001",
+     "id": "level_1ce11fe9572f_level10_s1005",
      "opp": "level10",
      "kind": "level",
-     "result": "W",
-     "sec": 71.7,
-     "at": "2026-12-04 23:12:18",
-     "of": "1/5"
+     "result": "L",
+     "sec": 56.6,
+     "at": "2026-12-05 00:30:34",
+     "of": "0/5"
     }
    ],
    "rank": 7
@@ -2156,9 +2268,9 @@
   {
    "student_id": "202201150",
    "nickname": "Nashiiii",
-   "elo": 513,
-   "wins": 4,
-   "losses": 14,
+   "elo": 523,
+   "wins": 6,
+   "losses": 21,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2218,8 +2330,80 @@
    "model_id": "2d7608b1cf12",
    "link": "https://huggingface.co/Nashiiii/tetris-battle-model/tree/2d7608b1cf12afae020f0be43fd94dd14defe4c9",
    "onnx_url": "https://huggingface.co/Nashiiii/tetris-battle-model/resolve/2d7608b1cf12afae020f0be43fd94dd14defe4c9/model.onnx",
-   "ms_per_decision": 14.5,
+   "ms_per_decision": 12.1,
    "games": [
+    {
+     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2297245",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 28.6,
+     "at": "2026-12-05 00:44:32"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_8a72ae1143d2_s2447685",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 24.3,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_a975091cee01_s2708551",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 11.6,
+     "at": "2026-12-05 00:44:27"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_839a8b8157d6_s2749312",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 13.4,
+     "at": "2026-12-05 00:44:25"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_79026f5736b8_s2495363",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 10.6,
+     "at": "2026-12-05 00:44:22"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_2f924cc178da_s2747421",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.2,
+     "at": "2026-12-05 00:44:21"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2543082",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 13.9,
+     "at": "2026-12-05 00:44:11"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_2d7608b1cf12_s2160348",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 13.4,
+     "at": "2026-12-05 00:43:59"
+    },
+    {
+     "id": "pvp_196fce131588_2d7608b1cf12_s2898011",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 12.0,
+     "at": "2026-12-05 00:43:50"
+    },
     {
      "id": "pvp_2d7608b1cf12_79026f5736b8_s2697908",
      "opp": "RR",
@@ -2309,62 +2493,6 @@
      "at": "2026-12-02 23:25:57"
     },
     {
-     "id": "pvp_2d7608b1cf12_839a8b8157d6_s2030938",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 19.3,
-     "at": "2026-12-02 23:25:56"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2729462",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 18.6,
-     "at": "2026-12-02 00:09:51"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2d7608b1cf12_s2176864",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.7,
-     "at": "2026-12-02 00:09:50"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2100312",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 19.3,
-     "at": "2026-12-01 00:07:26"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_9124622f1cd7_s2910571",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 16.6,
-     "at": "2026-12-01 00:07:25"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_2f924cc178da_s2440213",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 8.3,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_2f924cc178da_s2211284",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 4.8,
-     "at": "2026-12-01 00:07:16"
-    },
-    {
      "id": "level_2d7608b1cf12_level1_s1001",
      "opp": "level1",
      "kind": "level",
@@ -2419,21 +2547,21 @@
      "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level7_s1003",
+     "id": "level_2d7608b1cf12_level7_s1001",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 32.0,
-     "at": "2026-12-01 00:06:57",
+     "sec": 22.6,
+     "at": "2026-12-05 00:15:36",
      "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level8_s1003",
+     "id": "level_2d7608b1cf12_level8_s1001",
      "opp": "level8",
      "kind": "level",
      "result": "L",
      "sec": 33.8,
-     "at": "2026-12-01 00:07:09",
+     "at": "2026-12-05 00:15:51",
      "of": "0/5"
     },
     {
@@ -2441,17 +2569,17 @@
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 29.6,
-     "at": "2026-12-01 00:07:17",
+     "sec": 39.0,
+     "at": "2026-12-05 00:16:05",
      "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level10_s1001",
+     "id": "level_2d7608b1cf12_level10_s1002",
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 39.0,
-     "at": "2026-12-01 00:07:17",
+     "sec": 29.2,
+     "at": "2026-12-05 00:16:07",
      "of": "0/5"
     }
    ],
@@ -2460,9 +2588,9 @@
   {
    "student_id": "202302469",
    "nickname": "alistiar93",
-   "elo": 310,
-   "wins": 2,
-   "losses": 16,
+   "elo": 273,
+   "wins": 3,
+   "losses": 24,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2522,8 +2650,80 @@
    "model_id": "8a72ae1143d2",
    "link": "https://huggingface.co/alistair93/asd1/tree/8a72ae1143d204990b7c9244473bb32a1e56ac2c",
    "onnx_url": "https://huggingface.co/alistair93/asd1/resolve/8a72ae1143d204990b7c9244473bb32a1e56ac2c/model.onnx",
-   "ms_per_decision": 10.5,
+   "ms_per_decision": 10.4,
    "games": [
+    {
+     "id": "pvp_8a72ae1143d2_a975091cee01_s2570978",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 8.3,
+     "at": "2026-12-05 00:44:40"
+    },
+    {
+     "id": "pvp_8a72ae1143d2_9124622f1cd7_s2212037",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 10.7,
+     "at": "2026-12-05 00:44:38"
+    },
+    {
+     "id": "pvp_839a8b8157d6_8a72ae1143d2_s2931862",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 8.3,
+     "at": "2026-12-05 00:44:34"
+    },
+    {
+     "id": "pvp_79026f5736b8_8a72ae1143d2_s2617205",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 9.1,
+     "at": "2026-12-05 00:44:32"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_8a72ae1143d2_s2447685",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 24.3,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2f924cc178da_8a72ae1143d2_s2596505",
+     "opp": "Prof. Choi",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.5,
+     "at": "2026-12-05 00:44:29"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_8a72ae1143d2_s2654560",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 9.5,
+     "at": "2026-12-05 00:44:15"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_8a72ae1143d2_s2639647",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 11.6,
+     "at": "2026-12-05 00:44:03"
+    },
+    {
+     "id": "pvp_196fce131588_8a72ae1143d2_s2418828",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 16.4,
+     "at": "2026-12-05 00:43:54"
+    },
     {
      "id": "pvp_79026f5736b8_8a72ae1143d2_s2603221",
      "opp": "RR",
@@ -2613,62 +2813,6 @@
      "at": "2026-12-04 19:01:35"
     },
     {
-     "id": "pvp_839a8b8157d6_8a72ae1143d2_s2737464",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.6,
-     "at": "2026-12-04 19:01:34"
-    },
-    {
-     "id": "pvp_2f924cc178da_8a72ae1143d2_s2205182",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 8.6,
-     "at": "2026-12-04 19:01:31"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_8a72ae1143d2_s2130506",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.0,
-     "at": "2026-12-04 19:01:30"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_8a72ae1143d2_s2493619",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.2,
-     "at": "2026-12-04 19:01:30"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_8a72ae1143d2_s2205351",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 7.1,
-     "at": "2026-12-04 19:01:29"
-    },
-    {
-     "id": "pvp_2f924cc178da_8a72ae1143d2_s2120837",
-     "opp": "Prof. Choi",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 6.6,
-     "at": "2026-12-04 19:01:29"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_8a72ae1143d2_s2516829",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 5.5,
-     "at": "2026-12-04 19:01:27"
-    },
-    {
      "id": "level_8a72ae1143d2_level1_s1001",
      "opp": "level1",
      "kind": "level",
@@ -2727,8 +2871,8 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 31.4,
-     "at": "2026-12-04 19:01:11",
+     "sec": 32.5,
+     "at": "2026-12-05 00:33:01",
      "of": "0/5"
     },
     {
@@ -2736,8 +2880,8 @@
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 29.8,
-     "at": "2026-12-04 19:01:19",
+     "sec": 21.9,
+     "at": "2026-12-05 00:33:12",
      "of": "0/5"
     },
     {
@@ -2745,8 +2889,8 @@
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 31.3,
-     "at": "2026-12-04 19:01:26",
+     "sec": 23.9,
+     "at": "2026-12-05 00:33:23",
      "of": "0/5"
     },
     {
@@ -2754,8 +2898,8 @@
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 23.1,
-     "at": "2026-12-04 19:01:28",
+     "sec": 35.1,
+     "at": "2026-12-05 00:33:31",
      "of": "0/5"
     }
    ],
@@ -2764,9 +2908,9 @@
   {
    "student_id": "2025122",
    "nickname": "Prof. Choi",
-   "elo": 22,
+   "elo": -71,
    "wins": 0,
-   "losses": 18,
+   "losses": 27,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2829,6 +2973,78 @@
    "ms_per_decision": 0.2,
    "games": [
     {
+     "id": "pvp_2f924cc178da_9124622f1cd7_s2726319",
+     "opp": "GTO",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.5,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2f924cc178da_a975091cee01_s2300160",
+     "opp": "ISB",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 7.3,
+     "at": "2026-12-05 00:44:30"
+    },
+    {
+     "id": "pvp_2f924cc178da_8a72ae1143d2_s2596505",
+     "opp": "alistiar93",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.5,
+     "at": "2026-12-05 00:44:29"
+    },
+    {
+     "id": "pvp_2f924cc178da_79026f5736b8_s2422535",
+     "opp": "RR",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.8,
+     "at": "2026-12-05 00:44:28"
+    },
+    {
+     "id": "pvp_2f924cc178da_839a8b8157d6_s2425142",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.6,
+     "at": "2026-12-05 00:44:28"
+    },
+    {
+     "id": "pvp_2d7608b1cf12_2f924cc178da_s2747421",
+     "opp": "Nashiiii",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 9.2,
+     "at": "2026-12-05 00:44:21"
+    },
+    {
+     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2510925",
+     "opp": "azallis",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.4,
+     "at": "2026-12-05 00:44:11"
+    },
+    {
+     "id": "pvp_1ce11fe9572f_2f924cc178da_s2770399",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 7.3,
+     "at": "2026-12-05 00:43:57"
+    },
+    {
+     "id": "pvp_196fce131588_2f924cc178da_s2112148",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 7.9,
+     "at": "2026-12-05 00:43:48"
+    },
+    {
      "id": "pvp_2f924cc178da_79026f5736b8_s2998388",
      "opp": "RR",
      "kind": "pvp",
@@ -2917,62 +3133,6 @@
      "at": "2026-12-02 23:26:00"
     },
     {
-     "id": "pvp_2f924cc178da_839a8b8157d6_s2738104",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 4.5,
-     "at": "2026-12-02 23:26:00"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2007102",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 9.4,
-     "at": "2026-12-02 00:09:52"
-    },
-    {
-     "id": "pvp_2a1f655e4f0c_2f924cc178da_s2035322",
-     "opp": "azallis",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 7.2,
-     "at": "2026-12-02 00:09:51"
-    },
-    {
-     "id": "pvp_2f924cc178da_9124622f1cd7_s2242540",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 7.2,
-     "at": "2026-12-01 00:07:20"
-    },
-    {
-     "id": "pvp_2f924cc178da_9124622f1cd7_s2478691",
-     "opp": "GTO",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 7.2,
-     "at": "2026-12-01 00:07:19"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_2f924cc178da_s2440213",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.3,
-     "at": "2026-12-01 00:07:17"
-    },
-    {
-     "id": "pvp_2d7608b1cf12_2f924cc178da_s2211284",
-     "opp": "Nashiiii",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 4.8,
-     "at": "2026-12-01 00:07:16"
-    },
-    {
      "id": "level_2f924cc178da_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -3031,17 +3191,17 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 18.4,
-     "at": "2026-11-23 23:53:05",
+     "sec": 16.8,
+     "at": "2026-12-05 00:11:14",
      "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level8_s1002",
+     "id": "level_2f924cc178da_level8_s1004",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 11.8,
-     "at": "2026-11-23 23:53:05",
+     "sec": 7.8,
+     "at": "2026-12-05 00:11:15",
      "of": "0/5"
     },
     {
@@ -3050,7 +3210,7 @@
      "kind": "level",
      "result": "L",
      "sec": 7.8,
-     "at": "2026-11-23 23:53:06",
+     "at": "2026-12-05 00:11:17",
      "of": "0/5"
     },
     {
@@ -3059,7 +3219,7 @@
      "kind": "level",
      "result": "L",
      "sec": 13.0,
-     "at": "2026-11-23 23:53:06",
+     "at": "2026-12-05 00:11:18",
      "of": "0/5"
     }
    ],
@@ -3073,11 +3233,11 @@
   },
   {
    "name": "level2",
-   "elo": 1109
+   "elo": 1111
   },
   {
    "name": "level3",
-   "elo": 1202
+   "elo": 1208
   },
   {
    "name": "level4",
@@ -3085,45 +3245,45 @@
   },
   {
    "name": "level5",
-   "elo": 1075
+   "elo": 1076
   },
   {
    "name": "level6",
-   "elo": 1568
+   "elo": 1601
   },
   {
    "name": "level7",
-   "elo": 1961
+   "elo": 2082
   },
   {
    "name": "level8",
-   "elo": 2213
+   "elo": 2219
   },
   {
    "name": "level9",
-   "elo": 2394
+   "elo": 2406
   },
   {
    "name": "level10",
-   "elo": 1819
+   "elo": 1745
   }
  ],
  "featured": [
   {
-   "id": "pvp_196fce131588_79026f5736b8_s2006995",
+   "id": "pvp_196fce131588_79026f5736b8_s2975852",
    "label": "1위 vs 2위",
    "a": "#신체침해강요없는성별정정 🏳️‍⚧️",
    "b": "RR",
-   "winner": "#신체침해강요없는성별정정 🏳️‍⚧️",
-   "sec": 171.1
+   "winner": "RR",
+   "sec": 48.9
   },
   {
-   "id": "level_bbf85282d758_level10_s1001",
+   "id": "level_bbf85282d758_level10_s1005",
    "label": "level10 통과",
    "a": "RR",
    "b": "level10",
    "winner": "RR",
-   "sec": 31.8
+   "sec": 24.8
   },
   {
    "id": "pvp_1ce11fe9572f_839a8b8157d6_s2411280",
@@ -3134,12 +3294,20 @@
    "sec": 49.2
   },
   {
-   "id": "level_79026f5736b8_level8_s1001",
+   "id": "pvp_196fce131588_79026f5736b8_s2006995",
+   "label": "접전",
+   "a": "#신체침해강요없는성별정정 🏳️‍⚧️",
+   "b": "RR",
+   "winner": "#신체침해강요없는성별정정 🏳️‍⚧️",
+   "sec": 171.1
+  },
+  {
+   "id": "level_79026f5736b8_level8_s1004",
    "label": "1위 vs level8",
    "a": "RR",
    "b": "level8",
-   "winner": "level8",
-   "sec": 235.3
+   "winner": "RR",
+   "sec": 300.0
   }
  ],
  "date": "2026-12-04",
@@ -3150,20 +3318,20 @@
     {
      "rank": 1,
      "nickname": "RR",
-     "elo": 2241,
+     "elo": 2419,
      "levels_cleared": 8
     },
     {
-     "rank": 1,
+     "rank": 2,
      "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "elo": 2241,
+     "elo": 2253,
      "levels_cleared": 8
     },
     {
      "rank": 3,
      "nickname": "ISB",
-     "elo": 1915,
-     "levels_cleared": 6
+     "elo": 2048,
+     "levels_cleared": 8
     }
    ]
   },
