@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-05 00:45",
+ "updated": "2026-12-05 07:16",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -28,7 +28,7 @@
   {
    "student_id": "202401193",
    "nickname": "RR",
-   "elo": 2419,
+   "elo": 2390,
    "wins": 26,
    "losses": 1,
    "draws": 0,
@@ -74,14 +74,14 @@
      "cleared": false
     },
     "level9": {
-     "wins": 3,
-     "games": 5,
-     "cleared": false
-    },
-    "level10": {
      "wins": 5,
      "games": 5,
      "cleared": true
+    },
+    "level10": {
+     "wins": 3,
+     "games": 5,
+     "cleared": false
     }
    },
    "levels_cleared": 8,
@@ -307,12 +307,12 @@
      "of": "5/5"
     },
     {
-     "id": "level_79026f5736b8_level7_s1003",
+     "id": "level_79026f5736b8_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 50.9,
-     "at": "2026-12-05 00:30:46",
+     "sec": 24.8,
+     "at": "2026-12-05 00:32:40",
      "of": "5/5"
     },
     {
@@ -325,22 +325,22 @@
      "of": "3/5"
     },
     {
-     "id": "level_79026f5736b8_level9_s1005",
+     "id": "level_79026f5736b8_level9_s1003",
      "opp": "level9",
      "kind": "level",
      "result": "W",
-     "sec": 166.5,
-     "at": "2026-12-05 00:32:55",
-     "of": "3/5"
+     "sec": 50.9,
+     "at": "2026-12-05 00:30:46",
+     "of": "5/5"
     },
     {
      "id": "level_79026f5736b8_level10_s1005",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 24.8,
-     "at": "2026-12-05 00:32:40",
-     "of": "5/5"
+     "sec": 166.5,
+     "at": "2026-12-05 00:32:55",
+     "of": "3/5"
     }
    ],
    "rank": 1
@@ -348,7 +348,7 @@
   {
    "student_id": "202400837",
    "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
-   "elo": 2253,
+   "elo": 2228,
    "wins": 25,
    "losses": 2,
    "draws": 0,
@@ -384,7 +384,7 @@
      "cleared": true
     },
     "level7": {
-     "wins": 4,
+     "wins": 5,
      "games": 5,
      "cleared": true
     },
@@ -394,14 +394,14 @@
      "cleared": false
     },
     "level9": {
+     "wins": 4,
+     "games": 5,
+     "cleared": true
+    },
+    "level10": {
      "wins": 1,
      "games": 5,
      "cleared": false
-    },
-    "level10": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
     }
    },
    "levels_cleared": 8,
@@ -627,13 +627,13 @@
      "of": "5/5"
     },
     {
-     "id": "level_196fce131588_level7_s1003",
+     "id": "level_196fce131588_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 11.8,
-     "at": "2026-12-05 00:33:28",
-     "of": "4/5"
+     "sec": 25.0,
+     "at": "2026-12-05 00:36:05",
+     "of": "5/5"
     },
     {
      "id": "level_196fce131588_level8_s1002",
@@ -649,18 +649,18 @@
      "opp": "level9",
      "kind": "level",
      "result": "W",
-     "sec": 296.5,
-     "at": "2026-12-05 00:36:16",
-     "of": "1/5"
+     "sec": 11.8,
+     "at": "2026-12-05 00:33:28",
+     "of": "4/5"
     },
     {
-     "id": "level_196fce131588_level10_s1005",
+     "id": "level_196fce131588_level10_s1003",
      "opp": "level10",
      "kind": "level",
      "result": "W",
-     "sec": 25.0,
-     "at": "2026-12-05 00:36:05",
-     "of": "5/5"
+     "sec": 296.5,
+     "at": "2026-12-05 00:36:16",
+     "of": "1/5"
     }
    ],
    "rank": 2
@@ -668,7 +668,7 @@
   {
    "student_id": "202202956",
    "nickname": "ISB",
-   "elo": 2048,
+   "elo": 2030,
    "wins": 21,
    "losses": 6,
    "draws": 0,
@@ -714,14 +714,14 @@
      "cleared": false
     },
     "level9": {
-     "wins": 0,
-     "games": 5,
-     "cleared": false
-    },
-    "level10": {
      "wins": 4,
      "games": 5,
      "cleared": true
+    },
+    "level10": {
+     "wins": 0,
+     "games": 5,
+     "cleared": false
     }
    },
    "levels_cleared": 8,
@@ -947,12 +947,12 @@
      "of": "5/5"
     },
     {
-     "id": "level_a975091cee01_level7_s1003",
+     "id": "level_a975091cee01_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 22.8,
-     "at": "2026-12-05 00:26:59",
+     "sec": 20.6,
+     "at": "2026-12-05 00:28:58",
      "of": "4/5"
     },
     {
@@ -965,22 +965,22 @@
      "of": "1/5"
     },
     {
-     "id": "level_a975091cee01_level9_s1001",
+     "id": "level_a975091cee01_level9_s1003",
      "opp": "level9",
+     "kind": "level",
+     "result": "W",
+     "sec": 22.8,
+     "at": "2026-12-05 00:26:59",
+     "of": "4/5"
+    },
+    {
+     "id": "level_a975091cee01_level10_s1001",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 213.7,
      "at": "2026-12-05 00:28:49",
      "of": "0/5"
-    },
-    {
-     "id": "level_a975091cee01_level10_s1005",
-     "opp": "level10",
-     "kind": "level",
-     "result": "W",
-     "sec": 20.6,
-     "at": "2026-12-05 00:28:58",
-     "of": "4/5"
     }
    ],
    "rank": 3
@@ -1267,12 +1267,12 @@
      "of": "2/5"
     },
     {
-     "id": "level_2a1f655e4f0c_level7_s1005",
+     "id": "level_2a1f655e4f0c_level7_s1004",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 154.2,
-     "at": "2026-12-05 00:18:39",
+     "sec": 97.0,
+     "at": "2026-12-05 00:19:24",
      "of": "0/5"
     },
     {
@@ -1285,12 +1285,12 @@
      "of": "0/5"
     },
     {
-     "id": "level_2a1f655e4f0c_level9_s1004",
+     "id": "level_2a1f655e4f0c_level9_s1005",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 103.5,
-     "at": "2026-12-05 00:19:16",
+     "sec": 154.2,
+     "at": "2026-12-05 00:18:39",
      "of": "0/5"
     },
     {
@@ -1298,8 +1298,8 @@
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 97.0,
-     "at": "2026-12-05 00:19:24",
+     "sec": 103.5,
+     "at": "2026-12-05 00:19:16",
      "of": "0/5"
     }
    ],
@@ -1344,7 +1344,7 @@
      "cleared": false
     },
     "level7": {
-     "wins": 0,
+     "wins": 3,
      "games": 5,
      "cleared": false
     },
@@ -1359,7 +1359,7 @@
      "cleared": false
     },
     "level10": {
-     "wins": 3,
+     "wins": 0,
      "games": 5,
      "cleared": false
     }
@@ -1587,13 +1587,13 @@
      "of": "2/5"
     },
     {
-     "id": "level_9124622f1cd7_level7_s1004",
+     "id": "level_9124622f1cd7_level7_s1002",
      "opp": "level7",
      "kind": "level",
-     "result": "L",
-     "sec": 102.2,
-     "at": "2026-12-05 00:11:55",
-     "of": "0/5"
+     "result": "W",
+     "sec": 51.1,
+     "at": "2026-12-05 00:13:31",
+     "of": "3/5"
     },
     {
      "id": "level_9124622f1cd7_level8_s1005",
@@ -1605,22 +1605,22 @@
      "of": "0/5"
     },
     {
-     "id": "level_9124622f1cd7_level9_s1003",
+     "id": "level_9124622f1cd7_level9_s1004",
      "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 102.2,
+     "at": "2026-12-05 00:11:55",
+     "of": "0/5"
+    },
+    {
+     "id": "level_9124622f1cd7_level10_s1003",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 135.2,
      "at": "2026-12-05 00:13:31",
      "of": "0/5"
-    },
-    {
-     "id": "level_9124622f1cd7_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "W",
-     "sec": 51.1,
-     "at": "2026-12-05 00:13:31",
-     "of": "3/5"
     }
    ],
    "rank": 5
@@ -1664,7 +1664,7 @@
      "cleared": false
     },
     "level7": {
-     "wins": 0,
+     "wins": 1,
      "games": 5,
      "cleared": false
     },
@@ -1679,7 +1679,7 @@
      "cleared": false
     },
     "level10": {
-     "wins": 1,
+     "wins": 0,
      "games": 5,
      "cleared": false
     }
@@ -1910,10 +1910,10 @@
      "id": "level_839a8b8157d6_level7_s1001",
      "opp": "level7",
      "kind": "level",
-     "result": "L",
-     "sec": 183.6,
-     "at": "2026-12-05 00:19:52",
-     "of": "0/5"
+     "result": "W",
+     "sec": 89.5,
+     "at": "2026-12-05 00:20:45",
+     "of": "1/5"
     },
     {
      "id": "level_839a8b8157d6_level8_s1004",
@@ -1925,22 +1925,22 @@
      "of": "0/5"
     },
     {
-     "id": "level_839a8b8157d6_level9_s1002",
+     "id": "level_839a8b8157d6_level9_s1001",
      "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 183.6,
+     "at": "2026-12-05 00:19:52",
+     "of": "0/5"
+    },
+    {
+     "id": "level_839a8b8157d6_level10_s1002",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 170.2,
      "at": "2026-12-05 00:20:42",
      "of": "0/5"
-    },
-    {
-     "id": "level_839a8b8157d6_level10_s1001",
-     "opp": "level10",
-     "kind": "level",
-     "result": "W",
-     "sec": 89.5,
-     "at": "2026-12-05 00:20:45",
-     "of": "1/5"
     }
    ],
    "rank": 6
@@ -2227,12 +2227,12 @@
      "of": "0/5"
     },
     {
-     "id": "level_1ce11fe9572f_level7_s1003",
+     "id": "level_1ce11fe9572f_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 52.9,
-     "at": "2026-12-05 00:29:17",
+     "sec": 56.6,
+     "at": "2026-12-05 00:30:34",
      "of": "0/5"
     },
     {
@@ -2245,21 +2245,21 @@
      "of": "0/5"
     },
     {
-     "id": "level_1ce11fe9572f_level9_s1004",
+     "id": "level_1ce11fe9572f_level9_s1003",
      "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 52.9,
+     "at": "2026-12-05 00:29:17",
+     "of": "0/5"
+    },
+    {
+     "id": "level_1ce11fe9572f_level10_s1004",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 92.7,
      "at": "2026-12-05 00:30:36",
-     "of": "0/5"
-    },
-    {
-     "id": "level_1ce11fe9572f_level10_s1005",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 56.6,
-     "at": "2026-12-05 00:30:34",
      "of": "0/5"
     }
    ],
@@ -2547,12 +2547,12 @@
      "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level7_s1001",
+     "id": "level_2d7608b1cf12_level7_s1002",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 22.6,
-     "at": "2026-12-05 00:15:36",
+     "sec": 29.2,
+     "at": "2026-12-05 00:16:07",
      "of": "0/5"
     },
     {
@@ -2565,21 +2565,21 @@
      "of": "0/5"
     },
     {
-     "id": "level_2d7608b1cf12_level9_s1003",
+     "id": "level_2d7608b1cf12_level9_s1001",
      "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 22.6,
+     "at": "2026-12-05 00:15:36",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2d7608b1cf12_level10_s1003",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 39.0,
      "at": "2026-12-05 00:16:05",
-     "of": "0/5"
-    },
-    {
-     "id": "level_2d7608b1cf12_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 29.2,
-     "at": "2026-12-05 00:16:07",
      "of": "0/5"
     }
    ],
@@ -2871,8 +2871,8 @@
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 32.5,
-     "at": "2026-12-05 00:33:01",
+     "sec": 35.1,
+     "at": "2026-12-05 00:33:31",
      "of": "0/5"
     },
     {
@@ -2889,8 +2889,8 @@
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 23.9,
-     "at": "2026-12-05 00:33:23",
+     "sec": 32.5,
+     "at": "2026-12-05 00:33:01",
      "of": "0/5"
     },
     {
@@ -2898,8 +2898,8 @@
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 35.1,
-     "at": "2026-12-05 00:33:31",
+     "sec": 23.9,
+     "at": "2026-12-05 00:33:23",
      "of": "0/5"
     }
    ],
@@ -3187,12 +3187,12 @@
      "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level7_s1002",
+     "id": "level_2f924cc178da_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "L",
-     "sec": 16.8,
-     "at": "2026-12-05 00:11:14",
+     "sec": 13.0,
+     "at": "2026-12-05 00:11:18",
      "of": "0/5"
     },
     {
@@ -3205,21 +3205,21 @@
      "of": "0/5"
     },
     {
-     "id": "level_2f924cc178da_level9_s1004",
+     "id": "level_2f924cc178da_level9_s1002",
      "opp": "level9",
+     "kind": "level",
+     "result": "L",
+     "sec": 16.8,
+     "at": "2026-12-05 00:11:14",
+     "of": "0/5"
+    },
+    {
+     "id": "level_2f924cc178da_level10_s1004",
+     "opp": "level10",
      "kind": "level",
      "result": "L",
      "sec": 7.8,
      "at": "2026-12-05 00:11:17",
-     "of": "0/5"
-    },
-    {
-     "id": "level_2f924cc178da_level10_s1005",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 13.0,
-     "at": "2026-12-05 00:11:18",
      "of": "0/5"
     }
    ],
@@ -3249,23 +3249,23 @@
   },
   {
    "name": "level6",
-   "elo": 1601
+   "elo": 1599
   },
   {
    "name": "level7",
-   "elo": 2082
+   "elo": 1771
   },
   {
    "name": "level8",
-   "elo": 2219
+   "elo": 2230
   },
   {
    "name": "level9",
-   "elo": 2406
+   "elo": 2030
   },
   {
    "name": "level10",
-   "elo": 1745
+   "elo": 2339
   }
  ],
  "featured": [
@@ -3278,12 +3278,12 @@
    "sec": 48.9
   },
   {
-   "id": "level_bbf85282d758_level10_s1005",
-   "label": "level10 통과",
+   "id": "level_bbf85282d758_level9_s1003",
+   "label": "level9 통과",
    "a": "RR",
-   "b": "level10",
+   "b": "level9",
    "winner": "RR",
-   "sec": 24.8
+   "sec": 16.6
   },
   {
    "id": "pvp_1ce11fe9572f_839a8b8157d6_s2411280",
@@ -3318,19 +3318,19 @@
     {
      "rank": 1,
      "nickname": "RR",
-     "elo": 2419,
+     "elo": 2390,
      "levels_cleared": 8
     },
     {
      "rank": 2,
      "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "elo": 2253,
+     "elo": 2228,
      "levels_cleared": 8
     },
     {
      "rank": 3,
      "nickname": "ISB",
-     "elo": 2048,
+     "elo": 2030,
      "levels_cleared": 8
     }
    ]
