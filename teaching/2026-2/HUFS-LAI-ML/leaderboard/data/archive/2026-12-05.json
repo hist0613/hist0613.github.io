@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-06 00:23",
+ "updated": "2026-12-06 11:29",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -23,7 +23,7 @@
   "slides_url": "https://drive.google.com/file/d/1SIvN81CnWC6S_OlHGLiTpP0jFifiJgQE/view?usp=sharing",
   "notice": "level agent 와 채점 기준은 업데이트될 수 있습니다."
  },
- "total_games": 2001,
+ "total_games": 2182,
  "students": [
   {
    "student_id": "202400837",
