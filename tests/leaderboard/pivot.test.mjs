@@ -255,3 +255,46 @@ test('rows with under half of the checked benchmarks are ranked after the rest',
   assert.equal(P.belowCoverage({ n: 12, nOf: 24 }), false);
   assert.equal(P.belowCoverage({ n: 0, nOf: 0 }), false);
 });
+
+// 표준점수(z): benchmark 마다 기준 집단(체크한 benchmark 의 절반 이상을 푼 행)의 평균·표준편차로 z 를 내고, 행마다 z 평균을 50 + 10z 로 보인다
+const STD_META = {
+  benchmarks: ['X', 'Y', 'Z', 'W'].map((id) => ({ id, name: id, metric: 'exact_match', n_items: 10, tags: {}, subtasks: [] })),
+};
+const stdRow = (key, scores) => ({ key, meta: { image_input: true }, runs: Object.fromEntries(Object.entries(scores).map(([b, s]) => [b, { score: s }])) });
+const STD_ROWS = [
+  stdRow('r1', { X: 0.9, Y: 0.3, Z: 0.5, W: 0.2 }),
+  stdRow('r2', { X: 0.7, Y: 0.1, Z: 0.3, W: 0.4 }),
+  stdRow('r3', { X: 0.5, Y: 0.2, Z: 0.4, W: 0.3 }),
+  stdRow('few', { X: 0.6 }),  // 1/4 만 풀어 기준 집단에 못 든다
+];
+const ALL4 = new Set(['X', 'Y', 'Z', 'W']);
+
+test('standard score uses anchor rows only and averages z over a row\'s benchmarks', () => {
+  const { scores, stats } = P.standardScores(STD_ROWS, STD_ROWS, STD_META, ALL4);
+  // X 기준 집단 = r1 r2 r3 (few 제외): 평균 0.7, 모표준편차 sqrt(((.2)^2+0+(.2)^2)/3)
+  close(stats.get('X').mean, 0.7);
+  close(stats.get('X').sd, Math.sqrt(0.08 / 3));
+  // few 는 X 하나뿐: z = (0.6-0.7)/sd
+  const zFew = (0.6 - 0.7) / Math.sqrt(0.08 / 3);
+  close(scores.get('few').value, P.STANDARD.mean + P.STANDARD.sd * zFew);
+  assert.equal(scores.get('few').m, 1);
+  assert.equal(scores.get('few').n, 4);
+  // 기준 집단 행들의 표준점수 평균은 scale 평균(50)이다(같은 benchmark 를 다 풀었으므로)
+  const avg = ['r1', 'r2', 'r3'].reduce((a, k) => a + scores.get(k).value, 0) / 3;
+  close(avg, P.STANDARD.mean);
+});
+
+test('standard score floors tiny spreads so a near-constant benchmark does not dominate', () => {
+  const rows = [stdRow('a', { X: 0.50, Y: 0.9 }), stdRow('b', { X: 0.51, Y: 0.1 })];
+  const { stats, scores } = P.standardScores(rows, rows, { benchmarks: STD_META.benchmarks.slice(0, 2) }, new Set(['X', 'Y']));
+  close(stats.get('X').sd, P.STANDARD.minSd);
+  // X 차이 0.01 은 하한 0.05 로 나눠 z=±0.1, Y 는 z=±1
+  close(scores.get('a').value, P.STANDARD.mean + P.STANDARD.sd * ((-0.1 + 1) / 2));
+});
+
+test('benchmark with too few anchor rows gets no stats and is left out', () => {
+  const rows = [stdRow('a', { X: 0.5, Y: 0.9 }), stdRow('b', { X: 0.7 })];
+  const { stats, scores } = P.standardScores(rows, rows, { benchmarks: STD_META.benchmarks.slice(0, 2) }, new Set(['X', 'Y']));
+  assert.equal(stats.has('Y'), false);
+  assert.equal(scores.get('a').m, 1);
+});
