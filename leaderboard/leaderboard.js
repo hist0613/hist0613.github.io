@@ -853,7 +853,11 @@
       .sort((a, b) => b[1] - a[1]);
     const how = t('{mean} + {sd} × the mean z over {m} of {n} benchmarks. z = (score − mean of the reference models) ÷ their standard deviation. Reference models: rows that finished at least half of the checked benchmarks.',
       { mean: S.mean, sd: S.sd, m: row.stdM, n: row.stdN });
-    const list = zs.map(([name, z]) => `<dt>${esc(name)}</dt><dd>${z >= 0 ? '+' : '−'}${Math.abs(z).toFixed(2)}</dd>`).join('');
+    // benchmark 가 많으면 툴팁이 화면을 넘는다(2026-12-06). z 가 가장 높은 것·낮은 것 4개씩만 보이고 나머지는 개수만 적는다
+    const line = ([name, z]) => `<dt>${esc(name)}</dt><dd>${z >= 0 ? '+' : '−'}${Math.abs(z).toFixed(2)}</dd>`;
+    const K = 4;
+    const list = zs.length <= 2 * K + 1 ? zs.map(line).join('')
+      : zs.slice(0, K).map(line).join('') + `<dt>⋯</dt><dd>${esc(t('{n} more', { n: zs.length - 2 * K }))}</dd>` + zs.slice(-K).map(line).join('');
     return `<div class="tip-note">${esc(how)}</div>${list ? `<dl class="tip-grid">${list}</dl>` : ''}`;
   }
 
