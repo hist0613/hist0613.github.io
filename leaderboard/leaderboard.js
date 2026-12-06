@@ -87,13 +87,6 @@
       }
     }
     ROWS = [...byKey.values()];
-    // 표준점수 (IRT): 평가 쪽에서 문항 단위 2PL 로 적합해 둔 값(results.json 의 irt). 체크한 benchmark 와 상관없이 전체 benchmark 기준이다
-    for (const r of ROWS) {
-      const x = RES.irt?.rows?.[r.key];
-      r.irt = x ? x.score : null;
-      r.irtTheta = x ? x.theta : null;
-      r.irtN = x ? x.n : 0;
-    }
     // one color per model, stable across filters
     const ids = [...new Set(ROWS.map((r) => r.model))].sort();
     view.colorIdx = Object.fromEntries(ids.map((m, i) => [m, i]));
@@ -208,6 +201,15 @@
     // 표준점수: 기준 집단은 검색·필터와 상관없이 전체 행에서 고른다(보이는 행이 바뀌어도 값이 그대로이게)
     const st = P.standardScores(rows, ROWS, META, state.avgChecked, { cannot: state.cannot });
     view.stdStats = st.stats;
+    // 표준점수 (IRT): 평가 쪽에서 문항 단위 2PL 로 추정해 둔 값(results.json 의 irt). 체크한 benchmark 와 상관없이 전체 benchmark 기준이다.
+    // 이미지를 못 받는 모델의 이미지 칸은 Average 와 같은 선택(state.cannot)을 따른다: zero 는 그 문항을 모두 틀린 것으로 넣은 값, exclude 는 빈칸으로 둔 값
+    const ex = state.cannot === 'exclude';
+    for (const r of rows) {
+      const x = RES.irt?.rows?.[r.key];
+      r.irt = x ? (ex ? x.score_exclude : x.score) : null;
+      r.irtTheta = x ? (ex ? x.theta_exclude : x.theta) : null;
+      r.irtN = x ? (ex ? x.n_exclude : x.n) : 0;
+    }
     for (const r of rows) {
       const s = st.scores.get(r.key);
       r.std = s.value;
@@ -236,7 +238,7 @@
     if (va == null) return 1;
     if (vb == null) return -1;
     if (((state.sort.key === 'avg' || state.sort.key === 'std' || state.sort.key === 'irt') && state.mode === 'score') || state.sort.key === 'rank') {
-      // 표준점수 (IRT) 는 적합에 들어간 benchmark 수로 본다(이미지를 못 받는 모델의 이미지 칸은 적합에 없다)
+      // 표준점수 (IRT) 는 추정에 들어간 benchmark 수로 본다(이미지 칸을 빈칸으로 둘 때는 그 칸이 빠진다)
       const below = (r) => (state.sort.key === 'irt' ? r.irtN / META.benchmarks.length < P.STANDARD.anchorCoverage : P.belowCoverage(r));
       const la = below(a), lb = below(b);
       if (la !== lb) return la ? 1 : -1;
@@ -833,13 +835,13 @@
     return `<dl class="tip-grid">${items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
   }
 
-  // 표준점수 (IRT) 칸 툴팁: 계산법과 적합 정보
+  // 표준점수 (IRT) 칸 툴팁: 계산법과 추정 정보
   function irtDetail(row) {
     const f = RES.irt?.fit;
-    if (!f || row.irt == null) return `<div class="tip-note">${esc(t('Not in the IRT fit yet.'))}</div>`;
-    const how = t('{mean} + {sd} × z of the ability θ from a 2PL IRT fit on every item of every benchmark. z uses the reference models (rows that finished at least half of the benchmarks). Each benchmark weighs the same; the checked benchmarks do not change it.',
+    if (!f || row.irt == null) return `<div class="tip-note">${esc(t('Not in the IRT estimate yet.'))}</div>`;
+    const how = t('{mean} + {sd} × z of the ability θ estimated with 2PL IRT from every item of every benchmark. z uses the reference models (rows that finished at least half of the benchmarks). Each benchmark weighs the same; the checked benchmarks do not change it. For models without image input, image items count as wrong (or are left out, following the setting for the average).',
       { mean: f.config.scale_mean, sd: f.config.scale_sd });
-    const items = [['θ', row.irtTheta.toFixed(2)], [t('Benchmarks'), String(row.irtN)], [t('Fit'), `${f.name} · ${f.n_items.toLocaleString('en-US')} ${t('items')}`]];
+    const items = [['θ', row.irtTheta.toFixed(2)], [t('Benchmarks'), String(row.irtN)], [t('Estimated'), `${f.name} · ${f.n_items.toLocaleString('en-US')} ${t('items')}`]];
     return `<div class="tip-note">${esc(how)}</div><dl class="tip-grid">${items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
   }
 
