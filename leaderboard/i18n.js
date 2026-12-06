@@ -49,6 +49,7 @@
     'Choose the benchmarks in the average': '평균에 넣을 benchmark 고르기',
     'Avg rank': '평균 순위',
     'Std. score (z)': '표준점수 (z)',
+    '{n} more': '{n}개 더',
     'Std. score (IRT)': '표준점수 (IRT)',
     'Standard score (z)': '표준점수 (z)',
     'Standard score (IRT)': '표준점수 (IRT)',
