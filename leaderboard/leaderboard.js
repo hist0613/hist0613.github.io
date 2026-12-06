@@ -32,7 +32,7 @@
     cannot: 'zero',  // 모델이 받을 수 없는 benchmark: 0점으로 셈(zero) 또는 평균에서 뺌(exclude)
     openModels: new Set(),
     // 기본 정렬은 표준점수(2026-12-06 사용자: 기존 Average 는 두고 표준점수를 우선으로)
-    sort: { key: 'std', dir: -1 },
+    sort: { key: 'irt', dir: -1 },
     costBench: '__avg',
     costAxis: 'tokens',
   };
@@ -87,6 +87,13 @@
       }
     }
     ROWS = [...byKey.values()];
+    // 표준점수 (IRT): 평가 쪽에서 문항 단위 2PL 로 적합해 둔 값(results.json 의 irt). 체크한 benchmark 와 상관없이 전체 benchmark 기준이다
+    for (const r of ROWS) {
+      const x = RES.irt?.rows?.[r.key];
+      r.irt = x ? x.score : null;
+      r.irtTheta = x ? x.theta : null;
+      r.irtN = x ? x.n : 0;
+    }
     // one color per model, stable across filters
     const ids = [...new Set(ROWS.map((r) => r.model))].sort();
     view.colorIdx = Object.fromEntries(ids.map((m, i) => [m, i]));
@@ -152,7 +159,7 @@
   const showRank = () => state.mode === 'score' && !NARROW.matches;
   // 표준점수 열은 점수 화면에서만 보인다
   const showStd = () => state.mode === 'score';
-  const summaryCols = () => (showStd() ? 1 : 0) + 1 + (showRank() ? 1 : 0);
+  const summaryCols = () => (showStd() ? 2 : 0) + 1 + (showRank() ? 1 : 0);
 
   // Average 에 넣기로 체크한 benchmark
   const checkedBenchmarks = () => META.benchmarks.filter((b) => state.avgChecked.has(b.id));
@@ -215,6 +222,7 @@
     const k = state.sort.key;
     if (k === 'avg') return summaryValue(row);
     if (k === 'std') return row.std;
+    if (k === 'irt') return row.irt;
     if (k === 'rank') return row.avgRank;
     if (k === 'params') return row.meta.params_b ?? null;
     if (k === 'model') return row.model.toLowerCase();
@@ -227,8 +235,10 @@
     if (va == null && vb == null) return 0;
     if (va == null) return 1;
     if (vb == null) return -1;
-    if (((state.sort.key === 'avg' || state.sort.key === 'std') && state.mode === 'score') || state.sort.key === 'rank') {
-      const la = P.belowCoverage(a), lb = P.belowCoverage(b);
+    if (((state.sort.key === 'avg' || state.sort.key === 'std' || state.sort.key === 'irt') && state.mode === 'score') || state.sort.key === 'rank') {
+      // 표준점수 (IRT) 는 적합에 들어간 benchmark 수로 본다(이미지를 못 받는 모델의 이미지 칸은 적합에 없다)
+      const below = (r) => (state.sort.key === 'irt' ? r.irtN / META.benchmarks.length < P.STANDARD.anchorCoverage : P.belowCoverage(r));
+      const la = below(a), lb = below(b);
       if (la !== lb) return la ? 1 : -1;
     }
     if (typeof va === 'string') return state.sort.dir * va.localeCompare(vb);
@@ -309,8 +319,8 @@
   function render() {
     view.cols = columns();
     // 줄 구성을 바꿔 정렬하던 열이 없어지면 Average 순으로 돌아간다
-    if (!['avg', 'std', 'rank', 'params', 'model'].includes(state.sort.key) && !view.cols.some((c) => c.id === state.sort.key)) state.sort = { key: showStd() ? 'std' : 'avg', dir: -1 };
-    if (state.sort.key === 'std' && !showStd()) state.sort = { key: 'avg', dir: state.mode === 'score' ? -1 : 1 };
+    if (!['avg', 'std', 'irt', 'rank', 'params', 'model'].includes(state.sort.key) && !view.cols.some((c) => c.id === state.sort.key)) state.sort = { key: showStd() ? 'irt' : 'avg', dir: -1 };
+    if ((state.sort.key === 'std' || state.sort.key === 'irt') && !showStd()) state.sort = { key: 'avg', dir: state.mode === 'score' ? -1 : 1 };
     const rows = ROWS.filter(matches);
     rowSummary(rows);
 
@@ -338,6 +348,7 @@
     view.colStats = {};
     for (const c of view.cols) view.colStats[c.id] = describe(shown.map((r) => ({ value: cellValue(r, c), row: r })));
     view.colStats.__avg = describe(shown.map((r) => ({ value: summaryValue(r), row: r })));
+    view.colStats.__irt = describe(shown.map((r) => ({ value: r.irt, row: r })));
     view.colStats.__std = describe(shown.map((r) => ({ value: r.std, row: r })));
     view.colStats.__rank = describe(shown.map((r) => ({ value: r.avgRank, row: r })));
 
@@ -717,7 +728,8 @@
     }
     const pick = state.mode === 'score' ? `<button type="button" class="avg-pick" data-avg-panel aria-expanded="${view.avgPanel ? 'true' : 'false'}" title="${esc(t('Choose the benchmarks in the average'))}">${esc(t(state.avgChecked.size === 1 ? 'macro of {n} benchmark ▾' : 'macro of {n} benchmarks ▾', { n: state.avgChecked.size }))}</button>` : '';
     let last = '<tr>';
-    if (showStd()) last += `<th class="ch first c-std" data-sort="std" data-col="__std"><span class="ch-name">${t('Std. score')} ${sortArrow('std')}</span>${histogram(view.colStats.__std, true)}</th>`;
+    if (showStd()) last += `<th class="ch first c-irt" data-sort="irt" data-col="__irt"><span class="ch-name">${t('Std. score (IRT)')} ${sortArrow('irt')}</span>${histogram(view.colStats.__irt, true)}</th>`;
+    if (showStd()) last += `<th class="ch c-std" data-sort="std" data-col="__std"><span class="ch-name">${t('Std. score (z)')} ${sortArrow('std')}</span>${histogram(view.colStats.__std, true)}</th>`;
     last += `<th class="ch${showStd() ? '' : ' first'} c-avg" data-sort="avg" data-col="__avg"><span class="ch-name">${statLabel} ${sortArrow('avg')}</span>${histogram(view.colStats.__avg)}${pick}</th>`;
     if (showRank()) last += `<th class="ch" data-sort="rank" data-col="__rank"><span class="ch-name">${t('Avg rank')} ${sortArrow('rank')}</span><svg width="70" height="16"></svg></th>`;
     const measure = t({ score: 'Score', time: 'Time', tokens: 'Tokens / item' }[state.mode]);
@@ -757,7 +769,8 @@
         <td class="fz c-setting"><span class="badge ${esc(r.setting)}">${esc(SETTING_LABEL[r.setting] || r.setting)}</span>${r.greedy ? `<span class="dec" title="${esc(t('Greedy decoding (runs before 2026-11-05)'))}">greedy</span>`
           : ''}</td>
         <td class="fz fz-last c-params">${fmtParams(r.meta.params_b)}</td>
-        ${showStd() ? `<td class="v first stat" data-col="__std" style="${heat(r.std, view.colStats.__std)}">${fmtStd(r.std)}${r.std != null && r.stdM < r.stdN ? '*' : ''}</td>` : ''}
+        ${showStd() ? `<td class="v first stat" data-col="__irt" style="${heat(r.irt, view.colStats.__irt)}">${fmtStd(r.irt)}${r.irt != null && r.irtN < META.benchmarks.length ? '*' : ''}</td>` : ''}
+        ${showStd() ? `<td class="v stat" data-col="__std" style="${heat(r.std, view.colStats.__std)}">${fmtStd(r.std)}${r.std != null && r.stdM < r.stdN ? '*' : ''}</td>` : ''}
         <td class="v${showStd() ? '' : ' first'} stat" data-col="__avg" style="${heat(summary, view.colStats.__avg)}">${fmt(summary)}${partial ? '*' : ''}</td>`;
       if (showRank()) html += `<td class="v stat">${r.avgRank == null ? '–' : r.avgRank.toFixed(1)}</td>`;
       for (const c of view.cols) {
@@ -818,6 +831,16 @@
     const items = [[t('Benchmarks'), t('average of {n} of the {of} checked', { n: row.n, of: row.nOf })], [t('Missing'), missing.map((b) => b.name).join(', ')]]
       .filter(([, v]) => v);
     return `<dl class="tip-grid">${items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+  }
+
+  // 표준점수 (IRT) 칸 툴팁: 계산법과 적합 정보
+  function irtDetail(row) {
+    const f = RES.irt?.fit;
+    if (!f || row.irt == null) return `<div class="tip-note">${esc(t('Not in the IRT fit yet.'))}</div>`;
+    const how = t('{mean} + {sd} × z of the ability θ from a 2PL IRT fit on every item of every benchmark. z uses the reference models (rows that finished at least half of the benchmarks). Each benchmark weighs the same; the checked benchmarks do not change it.',
+      { mean: f.config.scale_mean, sd: f.config.scale_sd });
+    const items = [['θ', row.irtTheta.toFixed(2)], [t('Benchmarks'), String(row.irtN)], [t('Fit'), `${f.name} · ${f.n_items.toLocaleString('en-US')} ${t('items')}`]];
+    return `<div class="tip-note">${esc(how)}</div><dl class="tip-grid">${items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
   }
 
   // 표준점수 칸 툴팁: 계산법과, benchmark 별 z(원점수 − 기준 집단 평균) ÷ 표준편차
@@ -972,7 +995,8 @@
   function hideTip() { tip.hidden = true; }
 
   function colById(id) {
-    if (id === '__std') return { label: t('Standard score') };
+    if (id === '__std') return { label: t('Standard score (z)') };
+    if (id === '__irt') return { label: t('Standard score (IRT)') };
     if (id === '__avg') return { label: t({ score: 'Average score', time: 'Total eval time', tokens: 'Output tokens per item, generative benchmarks' }[state.mode]) };
     if (id === '__rank') return { label: t('Average rank (lower is better)') };
     const c = view.cols.find((c) => c.id === id) || view.cols.find((c) => c.node.key === id);
@@ -1015,6 +1039,7 @@
     const head = `<div class="tip-head"><b>${esc(row.model)}</b>${chips}</div><div class="tip-bench">${esc(c.label)}</div>`;
     const note = td.dataset.note ? `<div class="tip-note">${esc(td.dataset.note)}</div>` : '';
     if (td.dataset.tag) return `${head}<div class="tip-status"><span class="tip-tag">${esc(td.dataset.tag)}</span></div>${note}`;
+    if (td.dataset.col === '__irt') return `${head}<div class="tip-score">${fmtStd(row.irt)}</div>${irtDetail(row)}`;
     if (td.dataset.col === '__std') return `${head}<div class="tip-score">${fmtStd(row.std)}</div>${stdDetail(row)}`;
     if (td.dataset.col === '__avg') return `${head}<div class="tip-score">${fmt(summaryValue(row))}</div>${state.mode === 'score' ? avgDetail(row) : ''}`;
     if (!c.bench) return `${head}<div class="tip-score">${fmt(cellValue(row, c))}</div>${note}`;
@@ -1175,7 +1200,7 @@
   // ---------- interactions ----------
   $('#table').addEventListener('click', (e) => {
     const cell = e.target.closest('td[data-col]');
-    if (cell && cell.dataset.col !== '__avg' && cell.dataset.col !== '__std') {
+    if (cell && cell.dataset.col !== '__avg' && cell.dataset.col !== '__std' && cell.dataset.col !== '__irt') {
       const row = ROWS.find((r) => r.key === cell.closest('tr').dataset.row);
       const c = colById(cell.dataset.col);
       if (row && c?.bench && row.runs[c.bench.id]) { hideTip(); openSample(row, c.bench.id); return; }
@@ -1338,7 +1363,7 @@
     });
     $('#mode').addEventListener('change', (e) => {
       state.mode = e.target.value;
-      state.sort = state.mode === 'score' ? { key: 'std', dir: -1 } : { key: 'avg', dir: 1 };
+      state.sort = state.mode === 'score' ? { key: 'irt', dir: -1 } : { key: 'avg', dir: 1 };
       render();
     });
     $('#group-variants').addEventListener('change', (e) => { state.group = e.target.checked; render(); });
