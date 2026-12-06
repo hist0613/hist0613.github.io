@@ -222,5 +222,43 @@
   const MIN_COVERAGE = 0.5;
   const belowCoverage = (row) => row.nOf > 0 && row.n / row.nOf < MIN_COVERAGE;
 
-  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, NONE };
+  // 표준점수(z) 설정(2026-12-06). 나중에 척도·기준 집단·하한을 바꿀 때 여기만 고친다. 결과 데이터(results.json)에는 원점수만 있고
+  // 표준점수는 화면에서 매번 다시 계산하므로, 바꾸면 모든 행에 바로 반영된다.
+  // - mean, sd: 보이는 척도. 50 이 기준 집단 평균, 60 이 1 표준편차 위(수능 탐구 과목 척도)
+  // - minSd: benchmark 표준편차의 하한(점수 0~1 단위). 거의 모두 같은 점수인 benchmark 에서 작은 차이가 큰 z 로 부풀지 않게 한다
+  // - anchorCoverage: 기준 집단. 체크한 benchmark 중 이 비율 이상을 푼 행만 평균·표준편차 계산에 쓴다(belowCoverage 와 같은 기준)
+  // - minAnchor: 기준 집단이 이보다 적은 benchmark 는 표준점수에서 뺀다
+  const STANDARD = { mean: 50, sd: 10, minSd: 0.05, anchorCoverage: MIN_COVERAGE, minAnchor: 2 };
+
+  // 표준점수 열: rows 의 행마다 체크한 benchmark 별 z = (점수 − 기준 집단 평균) / 표준편차 를 평균해 STANDARD 척도로 낸다.
+  // anchorRows 는 기준 집단 후보(검색·필터와 상관없이 전체 행을 넘긴다). 값은 Average 와 같은 benchValue(이미지 칸 처리 포함)를 쓴다
+  function standardScores(rows, anchorRows, meta, checked, opts = {}) {
+    const bs = meta.benchmarks.filter((b) => checked.has(b.id));
+    const valuesOf = (row) => bs.map((b) => ({ b, ...benchValue(b, row, 'score', opts) })).filter((r) => !r.excluded);
+    const anchors = anchorRows.filter((row) => {
+      const vs = valuesOf(row);
+      return vs.length && vs.filter((r) => r.value != null).length / vs.length >= STANDARD.anchorCoverage;
+    });
+    const stats = new Map();
+    for (const b of bs) {
+      const xs = anchors.map((row) => benchValue(b, row, 'score', opts)).filter((r) => !r.excluded && r.value != null).map((r) => r.value);
+      if (xs.length < STANDARD.minAnchor) continue;
+      const mu = xs.reduce((a, x) => a + x, 0) / xs.length;
+      const sd = Math.sqrt(xs.reduce((a, x) => a + (x - mu) ** 2, 0) / xs.length);
+      stats.set(b.id, { mean: mu, sd: Math.max(sd, STANDARD.minSd), rawSd: sd, n: xs.length });
+    }
+    const scores = new Map();
+    for (const row of rows) {
+      const vs = valuesOf(row);
+      const zs = vs.filter((r) => r.value != null && stats.has(r.b.id)).map((r) => (r.value - stats.get(r.b.id).mean) / stats.get(r.b.id).sd);
+      scores.set(row.key, {
+        value: zs.length ? STANDARD.mean + STANDARD.sd * (zs.reduce((a, z) => a + z, 0) / zs.length) : null,
+        m: zs.length,
+        n: vs.filter((r) => stats.has(r.b.id)).length,
+      });
+    }
+    return { scores, stats };
+  }
+
+  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE };
 })();
