@@ -33,6 +33,8 @@
     openModels: new Set(),
     // 기본 정렬은 표준점수(2026-12-06 사용자: 기존 Average 는 두고 표준점수를 우선으로)
     sort: { key: 'irt', dir: -1 },
+    // 점수 화면의 요약 점수 열 하나에 보일 값: irt(표준점수 IRT), std(표준점수 z), avg(평균). 머리글에서 고른다(2026-12-06, 열 셋이 너무 넓어서)
+    summary: 'irt',
     costBench: '__avg',
     costAxis: 'tokens',
   };
@@ -152,7 +154,8 @@
   const showRank = () => state.mode === 'score' && !NARROW.matches;
   // 표준점수 열은 점수 화면에서만 보인다
   const showStd = () => state.mode === 'score';
-  const summaryCols = () => (showStd() ? 2 : 0) + 1 + (showRank() ? 1 : 0);
+  const summaryKey = () => (state.mode === 'score' ? state.summary : 'avg');
+  const summaryCols = () => 1 + (showRank() ? 1 : 0);
 
   // Average 에 넣기로 체크한 benchmark
   const checkedBenchmarks = () => META.benchmarks.filter((b) => state.avgChecked.has(b.id));
@@ -321,8 +324,9 @@
   function render() {
     view.cols = columns();
     // 줄 구성을 바꿔 정렬하던 열이 없어지면 Average 순으로 돌아간다
-    if (!['avg', 'std', 'irt', 'rank', 'params', 'model'].includes(state.sort.key) && !view.cols.some((c) => c.id === state.sort.key)) state.sort = { key: showStd() ? 'irt' : 'avg', dir: -1 };
-    if ((state.sort.key === 'std' || state.sort.key === 'irt') && !showStd()) state.sort = { key: 'avg', dir: state.mode === 'score' ? -1 : 1 };
+    if (!['avg', 'std', 'irt', 'rank', 'params', 'model'].includes(state.sort.key) && !view.cols.some((c) => c.id === state.sort.key)) state.sort = { key: summaryKey(), dir: state.mode === 'score' ? -1 : 1 };
+    // 요약 열은 하나만 보이므로, 보이지 않는 요약 값으로 정렬하던 것은 보이는 값으로 바꾼다
+    if (['avg', 'std', 'irt'].includes(state.sort.key) && state.sort.key !== summaryKey()) state.sort = { key: summaryKey(), dir: state.mode === 'score' ? -1 : 1 };
     const rows = ROWS.filter(matches);
     rowSummary(rows);
 
@@ -730,9 +734,12 @@
     }
     const pick = state.mode === 'score' ? `<button type="button" class="avg-pick" data-avg-panel aria-expanded="${view.avgPanel ? 'true' : 'false'}" title="${esc(t('Choose the benchmarks in the average'))}">${esc(t(state.avgChecked.size === 1 ? 'macro of {n} benchmark ▾' : 'macro of {n} benchmarks ▾', { n: state.avgChecked.size }))}</button>` : '';
     let last = '<tr>';
-    if (showStd()) last += `<th class="ch first c-irt" data-sort="irt" data-col="__irt"><span class="ch-name">${t('Std. score (IRT)')} ${sortArrow('irt')}</span>${histogram(view.colStats.__irt, true)}</th>`;
-    if (showStd()) last += `<th class="ch c-std" data-sort="std" data-col="__std"><span class="ch-name">${t('Std. score (z)')} ${sortArrow('std')}</span>${histogram(view.colStats.__std, true)}</th>`;
-    last += `<th class="ch${showStd() ? '' : ' first'} c-avg" data-sort="avg" data-col="__avg"><span class="ch-name">${statLabel} ${sortArrow('avg')}</span>${histogram(view.colStats.__avg)}${pick}</th>`;
+    const sk = summaryKey();
+    const sumLabel = { irt: t('Std. score (IRT)'), std: t('Std. score (z)'), avg: statLabel }[sk];
+    const sumHist = sk === 'avg' ? histogram(view.colStats.__avg) : histogram(view.colStats['__' + sk], true);
+    const sumPick = state.mode === 'score' ? `<select class="sum-pick" data-sum-pick title="${esc(t('Score shown in this column'))}">${[['irt', t('Std. score (IRT)')], ['std', t('Std. score (z)')], ['avg', t('Average')]]
+      .map(([v, l]) => `<option value="${v}"${v === sk ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` : `<span class="ch-name">${sumLabel}</span>`;
+    last += `<th class="ch first c-avg" data-sort="${sk}" data-col="__${sk}">${sumPick} ${sortArrow(sk)}${sumHist}${pick}</th>`;
     if (showRank()) last += `<th class="ch" data-sort="rank" data-col="__rank"><span class="ch-name">${t('Avg rank')} ${sortArrow('rank')}</span><svg width="70" height="16"></svg></th>`;
     const measure = t({ score: 'Score', time: 'Time', tokens: 'Tokens / item' }[state.mode]);
     for (const c of view.cols) {
@@ -746,6 +753,14 @@
       last += `<th class="ch${c.kind === 'leaf' && c.sub ? ' sub' : ' first'}" data-sort="${esc(c.id)}" data-col="${esc(c.id)}">${grp}<span class="ch-name">${esc(name)} ${sortArrow(c.id)}</span>${histogram(view.colStats[c.id])}</th>`;
     }
     return `<thead>${rows.map((r) => `<tr>${r}</tr>`).join('')}${last}</tr></thead>`;
+  }
+
+  // 요약 열 칸: 머리글에서 고른 값 하나(표준점수 IRT·z·평균)
+  function summaryCell(r, summary, partial) {
+    const sk = summaryKey();
+    if (sk === 'irt') return `<td class="v first stat" data-col="__irt" style="${heat(r.irt, view.colStats.__irt)}">${fmtStd(r.irt)}${r.irt != null && r.irtN < META.benchmarks.length ? '*' : ''}</td>`;
+    if (sk === 'std') return `<td class="v first stat" data-col="__std" style="${heat(r.std, view.colStats.__std)}">${fmtStd(r.std)}${r.std != null && r.stdM < r.stdN ? '*' : ''}</td>`;
+    return `<td class="v first stat" data-col="__avg" style="${heat(summary, view.colStats.__avg)}">${fmt(summary)}${partial ? '*' : ''}</td>`;
   }
 
   function renderBody() {
@@ -771,9 +786,7 @@
         <td class="fz c-setting"><span class="badge ${esc(r.setting)}">${esc(SETTING_LABEL[r.setting] || r.setting)}</span>${r.greedy ? `<span class="dec" title="${esc(t('Greedy decoding (runs before 2026-11-05)'))}">greedy</span>`
           : ''}</td>
         <td class="fz fz-last c-params">${fmtParams(r.meta.params_b)}</td>
-        ${showStd() ? `<td class="v first stat" data-col="__irt" style="${heat(r.irt, view.colStats.__irt)}">${fmtStd(r.irt)}${r.irt != null && r.irtN < META.benchmarks.length ? '*' : ''}</td>` : ''}
-        ${showStd() ? `<td class="v stat" data-col="__std" style="${heat(r.std, view.colStats.__std)}">${fmtStd(r.std)}${r.std != null && r.stdM < r.stdN ? '*' : ''}</td>` : ''}
-        <td class="v${showStd() ? '' : ' first'} stat" data-col="__avg" style="${heat(summary, view.colStats.__avg)}">${fmt(summary)}${partial ? '*' : ''}</td>`;
+        ${summaryCell(r, summary, partial)}`;
       if (showRank()) html += `<td class="v stat">${r.avgRank == null ? '–' : r.avgRank.toFixed(1)}</td>`;
       for (const c of view.cols) {
         const res = cellResult(r, c);
@@ -1252,7 +1265,7 @@
       if (line) openDetail(line.row);
       return;
     }
-    if (e.target.closest('a')) return;
+    if (e.target.closest('a') || e.target.closest('[data-sum-pick]')) return;
     const s = e.target.closest('[data-sort]');
     if (s) {
       const key = s.dataset.sort;
@@ -1281,6 +1294,13 @@
     state.avgChecked = new Set(META.benchmarks.filter((b) => v === 'all' || (v === 'text' && b.modality !== 'image')).map((b) => b.id));
     render();
   });
+  $('#table').addEventListener('change', (e) => {
+    if (!e.target.matches('[data-sum-pick]')) return;
+    state.summary = e.target.value;
+    state.sort = { key: state.summary, dir: -1 };
+    render();
+  });
+
   avgPop.addEventListener('change', (e) => {
     const cb = e.target.closest('[data-avg-bench]');
     if (cb) { cb.checked ? state.avgChecked.add(cb.dataset.avgBench) : state.avgChecked.delete(cb.dataset.avgBench); render(); return; }
@@ -1369,7 +1389,7 @@
     });
     $('#mode').addEventListener('change', (e) => {
       state.mode = e.target.value;
-      state.sort = state.mode === 'score' ? { key: 'irt', dir: -1 } : { key: 'avg', dir: 1 };
+      state.sort = state.mode === 'score' ? { key: state.summary, dir: -1 } : { key: 'avg', dir: 1 };
       render();
     });
     $('#group-variants').addEventListener('change', (e) => { state.group = e.target.checked; render(); });
