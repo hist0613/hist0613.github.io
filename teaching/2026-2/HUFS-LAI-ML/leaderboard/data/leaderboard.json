@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-10 00:06",
+ "updated": "2026-12-11 00:14",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -23,14 +23,14 @@
   "slides_url": "https://drive.google.com/file/d/1SIvN81CnWC6S_OlHGLiTpP0jFifiJgQE/view?usp=sharing",
   "notice": "level agent 와 채점 기준은 업데이트될 수 있습니다."
  },
- "total_games": 5618,
+ "total_games": 5975,
  "students": [
   {
    "student_id": "202400837",
    "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
-   "elo": 2690,
-   "wins": 65,
-   "losses": 1,
+   "elo": 2642,
+   "wins": 67,
+   "losses": 2,
    "draws": 0,
    "levels": {
     "level1": {
@@ -90,8 +90,56 @@
    "model_id": "c5d3bed72b0e",
    "link": "https://huggingface.co/NoaHimesaka1873/LegalGenderRecognitionWithoutForcedMedicalProcedures/tree/c5d3bed72b0e4bf617cd8f4b011f7e4da9e3c0d1",
    "onnx_url": "https://huggingface.co/NoaHimesaka1873/LegalGenderRecognitionWithoutForcedMedicalProcedures/resolve/c5d3bed72b0e4bf617cd8f4b011f7e4da9e3c0d1/model.onnx",
-   "ms_per_decision": 8.0,
+   "ms_per_decision": 8.1,
    "games": [
+    {
+     "id": "pvp_421b930f228c_c5d3bed72b0e_s2364102",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 14.8,
+     "at": "2026-12-11 00:12:53"
+    },
+    {
+     "id": "pvp_421b930f228c_c5d3bed72b0e_s2342490",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 18.6,
+     "at": "2026-12-11 00:12:48"
+    },
+    {
+     "id": "pvp_421b930f228c_c5d3bed72b0e_s2508745",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.9,
+     "at": "2026-12-11 00:12:43"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_c5d3bed72b0e_s2781304",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 234.7,
+     "at": "2026-12-10 19:20:36"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_c5d3bed72b0e_s2442044",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 158.2,
+     "at": "2026-12-10 19:20:31"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_c5d3bed72b0e_s2134405",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 121.0,
+     "at": "2026-12-10 19:19:56"
+    },
     {
      "id": "pvp_c5d3bed72b0e_eb131a745088_s2927679",
      "opp": "hs",
@@ -205,54 +253,6 @@
      "at": "2026-12-09 19:59:59"
     },
     {
-     "id": "pvp_c5d3bed72b0e_de3ad3c57701_s2784785",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 22.5,
-     "at": "2026-12-09 19:59:58"
-    },
-    {
-     "id": "pvp_c5d3bed72b0e_e51bfce5a81b_s2639289",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 12.8,
-     "at": "2026-12-09 19:59:56"
-    },
-    {
-     "id": "pvp_c5d3bed72b0e_de3ad3c57701_s2640785",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 15.7,
-     "at": "2026-12-09 19:59:55"
-    },
-    {
-     "id": "pvp_c5d3bed72b0e_de3ad3c57701_s2728704",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 14.0,
-     "at": "2026-12-09 19:59:51"
-    },
-    {
-     "id": "pvp_a9dbd0080dce_c5d3bed72b0e_s2843502",
-     "opp": "Peacesign",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 299.0,
-     "at": "2026-12-09 19:58:58"
-    },
-    {
-     "id": "pvp_a9dbd0080dce_c5d3bed72b0e_s2774542",
-     "opp": "Peacesign",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:58:55"
-    },
-    {
      "id": "level_c5d3bed72b0e_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -348,8 +348,8 @@
   {
    "student_id": "202401193",
    "nickname": "RR",
-   "elo": 2506,
-   "wins": 64,
+   "elo": 2520,
+   "wins": 67,
    "losses": 2,
    "draws": 0,
    "levels": {
@@ -412,6 +412,54 @@
    "onnx_url": "https://huggingface.co/riverstill05/tetris-battle-cnn/resolve/9256b0c07fd3b6c047a9cab10e5c995360fdbc7d/model.onnx",
    "ms_per_decision": 2.5,
    "games": [
+    {
+     "id": "pvp_421b930f228c_9256b0c07fd3_s2277536",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 46.0,
+     "at": "2026-12-11 00:10:25"
+    },
+    {
+     "id": "pvp_421b930f228c_9256b0c07fd3_s2183192",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 25.4,
+     "at": "2026-12-11 00:10:24"
+    },
+    {
+     "id": "pvp_421b930f228c_9256b0c07fd3_s2870813",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 11.4,
+     "at": "2026-12-11 00:10:20"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_b8d655fd41b3_s2144540",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 173.6,
+     "at": "2026-12-10 19:16:42"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_b8d655fd41b3_s2740973",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 151.3,
+     "at": "2026-12-10 19:16:27"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_b8d655fd41b3_s2571350",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 177.2,
+     "at": "2026-12-10 19:15:33"
+    },
     {
      "id": "pvp_9256b0c07fd3_c5d3bed72b0e_s2359592",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -509,30 +557,6 @@
      "at": "2026-12-09 19:54:07"
     },
     {
-     "id": "pvp_8a6a5bc7f173_9256b0c07fd3_s2170592",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 220.9,
-     "at": "2026-12-09 19:50:54"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_9256b0c07fd3_s2303579",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 68.0,
-     "at": "2026-12-09 19:50:43"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_9256b0c07fd3_s2544304",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 50.6,
-     "at": "2026-12-09 19:50:37"
-    },
-    {
      "id": "pvp_85b3bc19edb4_9256b0c07fd3_s2490721",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -547,30 +571,6 @@
      "result": "W",
      "sec": 15.6,
      "at": "2026-12-09 19:49:01"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_9256b0c07fd3_s2221200",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 17.2,
-     "at": "2026-12-09 19:48:59"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_9256b0c07fd3_s2934777",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.3,
-     "at": "2026-12-09 19:44:10"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_9256b0c07fd3_s2197421",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 15.2,
-     "at": "2026-12-09 19:44:05"
     },
     {
      "id": "level_9256b0c07fd3_level1_s1005",
@@ -668,8 +668,8 @@
   {
    "student_id": "202002112",
    "nickname": "Peacesign",
-   "elo": 2506,
-   "wins": 60,
+   "elo": 2520,
+   "wins": 63,
    "losses": 6,
    "draws": 0,
    "levels": {
@@ -732,6 +732,54 @@
    "onnx_url": "https://huggingface.co/Peacesign19/tetris-battle/resolve/a9dbd0080dcedc8eb3b125c9aa7fc5937143239d/model.onnx",
    "ms_per_decision": 0.9,
    "games": [
+    {
+     "id": "pvp_421b930f228c_a9dbd0080dce_s2168837",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:11:49"
+    },
+    {
+     "id": "pvp_421b930f228c_a9dbd0080dce_s2893957",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 36.1,
+     "at": "2026-12-11 00:11:29"
+    },
+    {
+     "id": "pvp_421b930f228c_a9dbd0080dce_s2879603",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 75.3,
+     "at": "2026-12-11 00:11:28"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_b8d655fd41b3_s2431420",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-10 19:19:36"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_b8d655fd41b3_s2035464",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 259.6,
+     "at": "2026-12-10 19:18:53"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_b8d655fd41b3_s2619841",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 217.2,
+     "at": "2026-12-10 19:18:31"
+    },
     {
      "id": "pvp_a9dbd0080dce_c5d3bed72b0e_s2843502",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -829,30 +877,6 @@
      "at": "2026-12-09 19:55:09"
     },
     {
-     "id": "pvp_8a6a5bc7f173_a9dbd0080dce_s2219396",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 174.3,
-     "at": "2026-12-09 19:51:51"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a9dbd0080dce_s2657152",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 71.1,
-     "at": "2026-12-09 19:51:35"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a9dbd0080dce_s2278996",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 75.0,
-     "at": "2026-12-09 19:51:34"
-    },
-    {
      "id": "pvp_85b3bc19edb4_a9dbd0080dce_s2194961",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -867,30 +891,6 @@
      "result": "W",
      "sec": 19.5,
      "at": "2026-12-09 19:49:31"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_a9dbd0080dce_s2982849",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 13.4,
-     "at": "2026-12-09 19:49:26"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a9dbd0080dce_s2747144",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 51.6,
-     "at": "2026-12-09 19:45:15"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a9dbd0080dce_s2774215",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.8,
-     "at": "2026-12-09 19:45:06"
     },
     {
      "id": "level_a9dbd0080dce_level1_s1003",
@@ -986,11 +986,331 @@
    "rank": 3
   },
   {
+   "student_id": "202401743",
+   "nickname": "TETRIS___________________",
+   "elo": 2250,
+   "wins": 59,
+   "losses": 10,
+   "draws": 0,
+   "levels": {
+    "level1": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level2": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level3": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level4": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level5": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level6": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level7": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level8": {
+     "wins": 4,
+     "games": 5,
+     "cleared": true
+    },
+    "level9": {
+     "wins": 3,
+     "games": 5,
+     "cleared": false
+    },
+    "level10": {
+     "wins": 2,
+     "games": 5,
+     "cleared": false
+    }
+   },
+   "levels_cleared": 8,
+   "submissions": 1,
+   "model": "hf:popododo1/tetris-battle",
+   "model_id": "b8d655fd41b3",
+   "link": "https://huggingface.co/popododo1/tetris-battle/tree/b8d655fd41b37548224904cca6b027acdf652530",
+   "onnx_url": "https://huggingface.co/popododo1/tetris-battle/resolve/b8d655fd41b37548224904cca6b027acdf652530/model.onnx",
+   "ms_per_decision": 12.9,
+   "games": [
+    {
+     "id": "pvp_421b930f228c_b8d655fd41b3_s2340937",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:13:16"
+    },
+    {
+     "id": "pvp_421b930f228c_b8d655fd41b3_s2935662",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 295.1,
+     "at": "2026-12-11 00:13:01"
+    },
+    {
+     "id": "pvp_421b930f228c_b8d655fd41b3_s2192259",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 212.8,
+     "at": "2026-12-11 00:12:37"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2931296",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 246.8,
+     "at": "2026-12-10 19:23:58"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2624092",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 164.0,
+     "at": "2026-12-10 19:23:32"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2716659",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 106.9,
+     "at": "2026-12-10 19:23:18"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2489151",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 300.0,
+     "at": "2026-12-10 19:23:13"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2189127",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 65.3,
+     "at": "2026-12-10 19:23:00"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2785300",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 268.5,
+     "at": "2026-12-10 19:22:47"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2495966",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 209.2,
+     "at": "2026-12-10 19:22:46"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2890800",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 37.1,
+     "at": "2026-12-10 19:22:29"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2428571",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 92.8,
+     "at": "2026-12-10 19:22:12"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2516961",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 105.7,
+     "at": "2026-12-10 19:21:28"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2635992",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 91.0,
+     "at": "2026-12-10 19:21:15"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_de3ad3c57701_s2555959",
+     "opp": "wow",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 110.5,
+     "at": "2026-12-10 19:21:02"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2011940",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 19.6,
+     "at": "2026-12-10 19:20:51"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_e51bfce5a81b_s2364577",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 35.7,
+     "at": "2026-12-10 19:20:42"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_c5d3bed72b0e_s2781304",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 234.7,
+     "at": "2026-12-10 19:20:36"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_c5d3bed72b0e_s2442044",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 158.2,
+     "at": "2026-12-10 19:20:31"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_e51bfce5a81b_s2825376",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 15.6,
+     "at": "2026-12-10 19:20:26"
+    },
+    {
+     "id": "level_b8d655fd41b3_level1_s1005",
+     "opp": "level1",
+     "kind": "level",
+     "result": "W",
+     "sec": 32.3,
+     "at": "2026-12-10 19:01:11",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level2_s1005",
+     "opp": "level2",
+     "kind": "level",
+     "result": "W",
+     "sec": 45.0,
+     "at": "2026-12-10 19:01:39",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level3_s1005",
+     "opp": "level3",
+     "kind": "level",
+     "result": "W",
+     "sec": 43.1,
+     "at": "2026-12-10 19:01:56",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level4_s1002",
+     "opp": "level4",
+     "kind": "level",
+     "result": "W",
+     "sec": 48.8,
+     "at": "2026-12-10 19:02:07",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level5_s1005",
+     "opp": "level5",
+     "kind": "level",
+     "result": "W",
+     "sec": 38.3,
+     "at": "2026-12-10 19:02:47",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level6_s1004",
+     "opp": "level6",
+     "kind": "level",
+     "result": "W",
+     "sec": 27.8,
+     "at": "2026-12-10 19:03:05",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level7_s1001",
+     "opp": "level7",
+     "kind": "level",
+     "result": "W",
+     "sec": 94.1,
+     "at": "2026-12-10 19:03:37",
+     "of": "5/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level8_s1005",
+     "opp": "level8",
+     "kind": "level",
+     "result": "W",
+     "sec": 258.7,
+     "at": "2026-12-10 19:08:18",
+     "of": "4/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level9_s1001",
+     "opp": "level9",
+     "kind": "level",
+     "result": "W",
+     "sec": 233.1,
+     "at": "2026-12-10 19:08:07",
+     "of": "3/5"
+    },
+    {
+     "id": "level_b8d655fd41b3_level10_s1005",
+     "opp": "level10",
+     "kind": "level",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-10 19:13:10",
+     "of": "2/5"
+    }
+   ],
+   "rank": 4
+  },
+  {
    "student_id": "202303594",
    "nickname": "hs",
-   "elo": 2082,
-   "wins": 55,
-   "losses": 11,
+   "elo": 2088,
+   "wins": 56,
+   "losses": 13,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1050,8 +1370,56 @@
    "model_id": "eb131a745088",
    "link": "https://huggingface.co/hs111/tetris-battle/tree/eb131a745088819d02f915acb44226a19211d7af",
    "onnx_url": "https://huggingface.co/hs111/tetris-battle/resolve/eb131a745088819d02f915acb44226a19211d7af/model.onnx",
-   "ms_per_decision": 8.0,
+   "ms_per_decision": 8.1,
    "games": [
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2635405",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 164.4,
+     "at": "2026-12-11 00:14:07"
+    },
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2442213",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 139.1,
+     "at": "2026-12-11 00:14:04"
+    },
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2800691",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 160.3,
+     "at": "2026-12-11 00:14:03"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2489151",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-10 19:23:13"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2785300",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 268.5,
+     "at": "2026-12-10 19:22:47"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_eb131a745088_s2495966",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 209.2,
+     "at": "2026-12-10 19:22:46"
+    },
     {
      "id": "pvp_c5d3bed72b0e_eb131a745088_s2927679",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -1149,30 +1517,6 @@
      "at": "2026-12-09 19:55:44"
     },
     {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2341428",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:53:47"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2747479",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:53:44"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2664460",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 296.0,
-     "at": "2026-12-09 19:53:43"
-    },
-    {
      "id": "pvp_85b3bc19edb4_eb131a745088_s2106730",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -1187,30 +1531,6 @@
      "result": "W",
      "sec": 20.1,
      "at": "2026-12-09 19:50:18"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_eb131a745088_s2054010",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 28.8,
-     "at": "2026-12-09 19:50:14"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_eb131a745088_s2922490",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 96.8,
-     "at": "2026-12-09 19:46:33"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_eb131a745088_s2047627",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 12.5,
-     "at": "2026-12-09 19:46:05"
     },
     {
      "id": "level_eb131a745088_level1_s1003",
@@ -1303,14 +1623,334 @@
      "of": "0/5"
     }
    ],
-   "rank": 4
+   "rank": 5
+  },
+  {
+   "student_id": "202101390",
+   "nickname": "나는 차은우보단 최승택이 잘생겼더라",
+   "elo": 2088,
+   "wins": 53,
+   "losses": 16,
+   "draws": 0,
+   "levels": {
+    "level1": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level2": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level3": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level4": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level5": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level6": {
+     "wins": 4,
+     "games": 5,
+     "cleared": true
+    },
+    "level7": {
+     "wins": 5,
+     "games": 5,
+     "cleared": true
+    },
+    "level8": {
+     "wins": 3,
+     "games": 5,
+     "cleared": false
+    },
+    "level9": {
+     "wins": 3,
+     "games": 5,
+     "cleared": false
+    },
+    "level10": {
+     "wins": 2,
+     "games": 5,
+     "cleared": false
+    }
+   },
+   "levels_cleared": 7,
+   "submissions": 4,
+   "model": "hf:Cherricco/tetris-battle-v2",
+   "model_id": "421b930f228c",
+   "link": "https://huggingface.co/Cherricco/tetris-battle-v2/tree/421b930f228cf10c229c53e134bcb485c18a2052",
+   "onnx_url": "https://huggingface.co/Cherricco/tetris-battle-v2/resolve/421b930f228cf10c229c53e134bcb485c18a2052/model.onnx",
+   "ms_per_decision": 2.1,
+   "games": [
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2260544",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 229.4,
+     "at": "2026-12-11 00:14:35"
+    },
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2483056",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 90.6,
+     "at": "2026-12-11 00:14:27"
+    },
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2885515",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 106.0,
+     "at": "2026-12-11 00:14:20"
+    },
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2416768",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 95.1,
+     "at": "2026-12-11 00:14:19"
+    },
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2036876",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 30.1,
+     "at": "2026-12-11 00:14:12"
+    },
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2478843",
+     "opp": "GAMECHANGER",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 66.5,
+     "at": "2026-12-11 00:14:07"
+    },
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2635405",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 164.4,
+     "at": "2026-12-11 00:14:07"
+    },
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2442213",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 139.1,
+     "at": "2026-12-11 00:14:04"
+    },
+    {
+     "id": "pvp_421b930f228c_eb131a745088_s2800691",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 160.3,
+     "at": "2026-12-11 00:14:03"
+    },
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2887413",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 92.6,
+     "at": "2026-12-11 00:13:48"
+    },
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2998755",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 28.2,
+     "at": "2026-12-11 00:13:28"
+    },
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2194920",
+     "opp": "wow",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 89.0,
+     "at": "2026-12-11 00:13:25"
+    },
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2109718",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 27.6,
+     "at": "2026-12-11 00:13:22"
+    },
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2467405",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 11.4,
+     "at": "2026-12-11 00:13:19"
+    },
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2663787",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 8.4,
+     "at": "2026-12-11 00:13:19"
+    },
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2403505",
+     "opp": "wow",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 47.7,
+     "at": "2026-12-11 00:13:16"
+    },
+    {
+     "id": "pvp_421b930f228c_b8d655fd41b3_s2340937",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 300.0,
+     "at": "2026-12-11 00:13:16"
+    },
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2320090",
+     "opp": "나는야테트리스꿈나무",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 15.2,
+     "at": "2026-12-11 00:13:15"
+    },
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2343608",
+     "opp": "wow",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 63.0,
+     "at": "2026-12-11 00:13:10"
+    },
+    {
+     "id": "pvp_421b930f228c_bfd90fa7341a_s2367344",
+     "opp": "0623",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 89.5,
+     "at": "2026-12-11 00:13:03"
+    },
+    {
+     "id": "level_421b930f228c_level1_s1001",
+     "opp": "level1",
+     "kind": "level",
+     "result": "W",
+     "sec": 53.7,
+     "at": "2026-12-11 00:03:48",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level2_s1001",
+     "opp": "level2",
+     "kind": "level",
+     "result": "W",
+     "sec": 55.5,
+     "at": "2026-12-11 00:03:53",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level3_s1001",
+     "opp": "level3",
+     "kind": "level",
+     "result": "W",
+     "sec": 51.7,
+     "at": "2026-12-11 00:03:57",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level4_s1004",
+     "opp": "level4",
+     "kind": "level",
+     "result": "W",
+     "sec": 60.8,
+     "at": "2026-12-11 00:04:08",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level5_s1002",
+     "opp": "level5",
+     "kind": "level",
+     "result": "W",
+     "sec": 54.9,
+     "at": "2026-12-11 00:04:12",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level6_s1001",
+     "opp": "level6",
+     "kind": "level",
+     "result": "W",
+     "sec": 25.1,
+     "at": "2026-12-11 00:04:18",
+     "of": "4/5"
+    },
+    {
+     "id": "level_421b930f228c_level7_s1001",
+     "opp": "level7",
+     "kind": "level",
+     "result": "W",
+     "sec": 98.3,
+     "at": "2026-12-11 00:04:36",
+     "of": "5/5"
+    },
+    {
+     "id": "level_421b930f228c_level8_s1004",
+     "opp": "level8",
+     "kind": "level",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:06:18",
+     "of": "3/5"
+    },
+    {
+     "id": "level_421b930f228c_level9_s1005",
+     "opp": "level9",
+     "kind": "level",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:08:40",
+     "of": "3/5"
+    },
+    {
+     "id": "level_421b930f228c_level10_s1005",
+     "opp": "level10",
+     "kind": "level",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:10:07",
+     "of": "2/5"
+    }
+   ],
+   "rank": 6
   },
   {
    "student_id": "202202956",
    "nickname": "ISB",
-   "elo": 2020,
+   "elo": 2012,
    "wins": 52,
-   "losses": 14,
+   "losses": 17,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1372,6 +2012,54 @@
    "onnx_url": "https://huggingface.co/imsb1124/Tetris_model/resolve/a975091cee0190c9667517a2063cb45b474e32a9/model.onnx",
    "ms_per_decision": 1.6,
    "games": [
+    {
+     "id": "pvp_421b930f228c_a975091cee01_s2723980",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 300.0,
+     "at": "2026-12-11 00:11:44"
+    },
+    {
+     "id": "pvp_421b930f228c_a975091cee01_s2243696",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 169.6,
+     "at": "2026-12-11 00:11:24"
+    },
+    {
+     "id": "pvp_421b930f228c_a975091cee01_s2781599",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 97.2,
+     "at": "2026-12-11 00:11:01"
+    },
+    {
+     "id": "pvp_a975091cee01_b8d655fd41b3_s2463040",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 243.2,
+     "at": "2026-12-10 19:18:22"
+    },
+    {
+     "id": "pvp_a975091cee01_b8d655fd41b3_s2919725",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 137.7,
+     "at": "2026-12-10 19:18:05"
+    },
+    {
+     "id": "pvp_a975091cee01_b8d655fd41b3_s2500162",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 55.2,
+     "at": "2026-12-10 19:17:34"
+    },
     {
      "id": "pvp_a975091cee01_c5d3bed72b0e_s2076273",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -1469,30 +2157,6 @@
      "at": "2026-12-09 19:55:02"
     },
     {
-     "id": "pvp_8a6a5bc7f173_a975091cee01_s2018656",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 239.1,
-     "at": "2026-12-09 19:51:41"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a975091cee01_s2651045",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 126.4,
-     "at": "2026-12-09 19:51:39"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a975091cee01_s2246304",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 212.0,
-     "at": "2026-12-09 19:51:27"
-    },
-    {
      "id": "pvp_85b3bc19edb4_a975091cee01_s2690221",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -1507,30 +2171,6 @@
      "result": "W",
      "sec": 26.0,
      "at": "2026-12-09 19:49:28"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_a975091cee01_s2271704",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 32.8,
-     "at": "2026-12-09 19:49:23"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a975091cee01_s2961177",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 74.9,
-     "at": "2026-12-09 19:45:12"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a975091cee01_s2627008",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 35.8,
-     "at": "2026-12-09 19:45:03"
     },
     {
      "id": "level_a975091cee01_level1_s1003",
@@ -1623,334 +2263,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 5
-  },
-  {
-   "student_id": "202101390",
-   "nickname": "나는 차은우보단 최승택이 잘생겼더라",
-   "elo": 1876,
-   "wins": 49,
-   "losses": 17,
-   "draws": 0,
-   "levels": {
-    "level1": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level2": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level3": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level4": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level5": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level6": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level7": {
-     "wins": 3,
-     "games": 5,
-     "cleared": false
-    },
-    "level8": {
-     "wins": 0,
-     "games": 5,
-     "cleared": false
-    },
-    "level9": {
-     "wins": 1,
-     "games": 5,
-     "cleared": false
-    },
-    "level10": {
-     "wins": 0,
-     "games": 5,
-     "cleared": false
-    }
-   },
-   "levels_cleared": 6,
-   "submissions": 3,
-   "model": "hf:Cherricco/tetris-battle-v2",
-   "model_id": "8a6a5bc7f173",
-   "link": "https://huggingface.co/Cherricco/tetris-battle-v2/tree/8a6a5bc7f1737cf96ced65b8f9d893ec73efb73b",
-   "onnx_url": "https://huggingface.co/Cherricco/tetris-battle-v2/resolve/8a6a5bc7f1737cf96ced65b8f9d893ec73efb73b/model.onnx",
-   "ms_per_decision": 2.0,
-   "games": [
-    {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2427386",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 237.8,
-     "at": "2026-12-09 19:54:20"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2308929",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:54:13"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2921778",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:54:10"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2239157",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 266.4,
-     "at": "2026-12-09 19:54:06"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2341428",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:53:47"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2747479",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:53:44"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_eb131a745088_s2664460",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 296.0,
-     "at": "2026-12-09 19:53:43"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2899250",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 48.5,
-     "at": "2026-12-09 19:53:25"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2066225",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 89.6,
-     "at": "2026-12-09 19:53:14"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2170383",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 101.0,
-     "at": "2026-12-09 19:52:53"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2337255",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 95.4,
-     "at": "2026-12-09 19:52:47"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2831220",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 179.6,
-     "at": "2026-12-09 19:52:44"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2667009",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 24.2,
-     "at": "2026-12-09 19:52:43"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_c5d3bed72b0e_s2902348",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 219.7,
-     "at": "2026-12-09 19:52:36"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2654068",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 23.4,
-     "at": "2026-12-09 19:52:26"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2015047",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.3,
-     "at": "2026-12-09 19:52:21"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2652795",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 54.5,
-     "at": "2026-12-09 19:52:20"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2597526",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.4,
-     "at": "2026-12-09 19:52:19"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2981632",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 39.6,
-     "at": "2026-12-09 19:52:15"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_c5d3bed72b0e_s2788677",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 76.6,
-     "at": "2026-12-09 19:52:07"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level1_s1005",
-     "opp": "level1",
-     "kind": "level",
-     "result": "W",
-     "sec": 111.6,
-     "at": "2026-12-09 19:16:09",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level2_s1004",
-     "opp": "level2",
-     "kind": "level",
-     "result": "W",
-     "sec": 45.1,
-     "at": "2026-12-09 19:16:15",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level3_s1004",
-     "opp": "level3",
-     "kind": "level",
-     "result": "W",
-     "sec": 40.7,
-     "at": "2026-12-09 19:16:25",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level4_s1004",
-     "opp": "level4",
-     "kind": "level",
-     "result": "W",
-     "sec": 42.6,
-     "at": "2026-12-09 19:16:40",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level5_s1004",
-     "opp": "level5",
-     "kind": "level",
-     "result": "W",
-     "sec": 38.9,
-     "at": "2026-12-09 19:16:52",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level6_s1002",
-     "opp": "level6",
-     "kind": "level",
-     "result": "W",
-     "sec": 71.7,
-     "at": "2026-12-09 19:17:11",
-     "of": "5/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level7_s1001",
-     "opp": "level7",
-     "kind": "level",
-     "result": "W",
-     "sec": 68.0,
-     "at": "2026-12-09 19:17:24",
-     "of": "3/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level8_s1005",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:21:04",
-     "of": "0/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level9_s1004",
-     "opp": "level9",
-     "kind": "level",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:22:39",
-     "of": "1/5"
-    },
-    {
-     "id": "level_8a6a5bc7f173_level10_s1004",
-     "opp": "level10",
-     "kind": "level",
-     "result": "L",
-     "sec": 300.0,
-     "at": "2026-12-09 19:24:14",
-     "of": "0/5"
-    }
-   ],
-   "rank": 6
+   "rank": 7
   },
   {
    "student_id": "202401274",
    "nickname": "GTO",
-   "elo": 1710,
-   "wins": 42,
-   "losses": 24,
+   "elo": 1725,
+   "wins": 43,
+   "losses": 26,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2013,6 +2333,54 @@
    "ms_per_decision": 1.3,
    "games": [
     {
+     "id": "pvp_421b930f228c_67a7b4ff6246_s2656150",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 158.4,
+     "at": "2026-12-11 00:10:28"
+    },
+    {
+     "id": "pvp_421b930f228c_67a7b4ff6246_s2389852",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 77.7,
+     "at": "2026-12-11 00:10:12"
+    },
+    {
+     "id": "pvp_421b930f228c_67a7b4ff6246_s2963602",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 99.0,
+     "at": "2026-12-11 00:10:11"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_b8d655fd41b3_s2781946",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 119.0,
+     "at": "2026-12-10 19:14:29"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_b8d655fd41b3_s2381931",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 109.3,
+     "at": "2026-12-10 19:14:11"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_b8d655fd41b3_s2931351",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 132.2,
+     "at": "2026-12-10 19:13:56"
+    },
+    {
      "id": "pvp_67a7b4ff6246_bfd90fa7341a_s2320437",
      "opp": "0623",
      "kind": "pvp",
@@ -2061,14 +2429,6 @@
      "at": "2026-12-09 19:48:45"
     },
     {
-     "id": "pvp_67a7b4ff6246_8a6a5bc7f173_s2437897",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 187.1,
-     "at": "2026-12-09 19:48:44"
-    },
-    {
      "id": "pvp_67a7b4ff6246_bfd90fa7341a_s2533707",
      "opp": "0623",
      "kind": "pvp",
@@ -2101,14 +2461,6 @@
      "at": "2026-12-09 19:48:38"
     },
     {
-     "id": "pvp_67a7b4ff6246_8a6a5bc7f173_s2284689",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 171.3,
-     "at": "2026-12-09 19:48:37"
-    },
-    {
      "id": "pvp_67a7b4ff6246_92ae29d50186_s2685077",
      "opp": "justink03",
      "kind": "pvp",
@@ -2133,44 +2485,12 @@
      "at": "2026-12-09 19:48:33"
     },
     {
-     "id": "pvp_67a7b4ff6246_8a6a5bc7f173_s2653328",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 56.0,
-     "at": "2026-12-09 19:48:33"
-    },
-    {
      "id": "pvp_67a7b4ff6246_85b3bc19edb4_s2385824",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
      "result": "W",
      "sec": 40.2,
      "at": "2026-12-09 19:48:25"
-    },
-    {
-     "id": "pvp_67a7b4ff6246_85b3bc19edb4_s2545408",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.9,
-     "at": "2026-12-09 19:48:20"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_67a7b4ff6246_s2292795",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 76.2,
-     "at": "2026-12-09 19:43:46"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_67a7b4ff6246_s2300184",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 29.3,
-     "at": "2026-12-09 19:43:34"
     },
     {
      "id": "level_67a7b4ff6246_level1_s1001",
@@ -2263,14 +2583,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 7
+   "rank": 8
   },
   {
    "student_id": "202200865",
    "nickname": "justink03",
-   "elo": 1710,
-   "wins": 43,
-   "losses": 23,
+   "elo": 1693,
+   "wins": 42,
+   "losses": 27,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2332,6 +2652,54 @@
    "onnx_url": "https://huggingface.co/Jangkyum/tetris-battle/resolve/92ae29d50186900a0406e0b5a180d68fefd414da/model.onnx",
    "ms_per_decision": 0.9,
    "games": [
+    {
+     "id": "pvp_421b930f228c_92ae29d50186_s2869340",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 193.2,
+     "at": "2026-12-11 00:10:48"
+    },
+    {
+     "id": "pvp_421b930f228c_92ae29d50186_s2801395",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 172.2,
+     "at": "2026-12-11 00:10:41"
+    },
+    {
+     "id": "pvp_421b930f228c_92ae29d50186_s2414559",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 32.6,
+     "at": "2026-12-11 00:10:28"
+    },
+    {
+     "id": "pvp_92ae29d50186_b8d655fd41b3_s2688507",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 174.2,
+     "at": "2026-12-10 19:17:19"
+    },
+    {
+     "id": "pvp_92ae29d50186_b8d655fd41b3_s2433823",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 98.6,
+     "at": "2026-12-10 19:16:38"
+    },
+    {
+     "id": "pvp_92ae29d50186_b8d655fd41b3_s2637612",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 94.2,
+     "at": "2026-12-10 19:16:32"
+    },
     {
      "id": "pvp_92ae29d50186_eb131a745088_s2550109",
      "opp": "hs",
@@ -2445,54 +2813,6 @@
      "at": "2026-12-09 19:55:34"
     },
     {
-     "id": "pvp_92ae29d50186_e51bfce5a81b_s2856548",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 13.3,
-     "at": "2026-12-09 19:55:34"
-    },
-    {
-     "id": "pvp_92ae29d50186_e51bfce5a81b_s2867257",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 7.1,
-     "at": "2026-12-09 19:55:32"
-    },
-    {
-     "id": "pvp_92ae29d50186_bfd90fa7341a_s2885399",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 81.9,
-     "at": "2026-12-09 19:55:32"
-    },
-    {
-     "id": "pvp_92ae29d50186_de3ad3c57701_s2253427",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.6,
-     "at": "2026-12-09 19:55:31"
-    },
-    {
-     "id": "pvp_92ae29d50186_de3ad3c57701_s2387888",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.6,
-     "at": "2026-12-09 19:55:30"
-    },
-    {
-     "id": "pvp_92ae29d50186_c5d3bed72b0e_s2122239",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.6,
-     "at": "2026-12-09 19:55:27"
-    },
-    {
      "id": "level_92ae29d50186_level1_s1005",
      "opp": "level1",
      "kind": "level",
@@ -2583,14 +2903,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 8
+   "rank": 9
   },
   {
    "student_id": "202500555",
    "nickname": "tksqhsxhqkrdl",
-   "elo": 1710,
-   "wins": 40,
-   "losses": 26,
+   "elo": 1661,
+   "wins": 37,
+   "losses": 32,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2652,6 +2972,54 @@
    "onnx_url": "https://huggingface.co/tksqhsxhqkrdl/tetris-battle/resolve/fd46655d9d3f8a4a8e893772eda9f9c59cb5d07c/model.onnx",
    "ms_per_decision": 0.3,
    "games": [
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2260544",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 229.4,
+     "at": "2026-12-11 00:14:35"
+    },
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2885515",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 106.0,
+     "at": "2026-12-11 00:14:20"
+    },
+    {
+     "id": "pvp_421b930f228c_fd46655d9d3f_s2416768",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 95.1,
+     "at": "2026-12-11 00:14:19"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2931296",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 246.8,
+     "at": "2026-12-10 19:23:58"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2624092",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 164.0,
+     "at": "2026-12-10 19:23:32"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_fd46655d9d3f_s2716659",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 106.9,
+     "at": "2026-12-10 19:23:18"
+    },
     {
      "id": "pvp_c5d3bed72b0e_fd46655d9d3f_s2390377",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -2749,30 +3117,6 @@
      "at": "2026-12-09 19:55:48"
     },
     {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2308929",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:54:13"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2921778",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-09 19:54:10"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_fd46655d9d3f_s2239157",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 266.4,
-     "at": "2026-12-09 19:54:06"
-    },
-    {
      "id": "pvp_85b3bc19edb4_fd46655d9d3f_s2301378",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -2787,30 +3131,6 @@
      "result": "W",
      "sec": 27.2,
      "at": "2026-12-09 19:50:30"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_fd46655d9d3f_s2821991",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 17.7,
-     "at": "2026-12-09 19:50:25"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_fd46655d9d3f_s2631745",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 68.6,
-     "at": "2026-12-09 19:46:55"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_fd46655d9d3f_s2857243",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 64.1,
-     "at": "2026-12-09 19:46:47"
     },
     {
      "id": "level_fd46655d9d3f_level1_s1005",
@@ -2903,14 +3223,14 @@
      "of": "2/5"
     }
    ],
-   "rank": 9
+   "rank": 10
   },
   {
    "student_id": "202500851",
    "nickname": "0623",
-   "elo": 1570,
+   "elo": 1569,
    "wins": 34,
-   "losses": 32,
+   "losses": 35,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2970,8 +3290,56 @@
    "model_id": "bfd90fa7341a",
    "link": "https://huggingface.co/dudgns06/hufs-tetris/tree/bfd90fa7341a8cfa43b6e254c3b7d2b065654e61",
    "onnx_url": "https://huggingface.co/dudgns06/hufs-tetris/resolve/bfd90fa7341a8cfa43b6e254c3b7d2b065654e61/model.onnx",
-   "ms_per_decision": 9.9,
+   "ms_per_decision": 10.0,
    "games": [
+    {
+     "id": "pvp_421b930f228c_bfd90fa7341a_s2367344",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 89.5,
+     "at": "2026-12-11 00:13:03"
+    },
+    {
+     "id": "pvp_421b930f228c_bfd90fa7341a_s2124066",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 65.9,
+     "at": "2026-12-11 00:12:37"
+    },
+    {
+     "id": "pvp_421b930f228c_bfd90fa7341a_s2812167",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 94.0,
+     "at": "2026-12-11 00:12:17"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_bfd90fa7341a_s2274313",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 69.6,
+     "at": "2026-12-10 19:19:22"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_bfd90fa7341a_s2455064",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 66.7,
+     "at": "2026-12-10 19:19:02"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_bfd90fa7341a_s2327099",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 58.2,
+     "at": "2026-12-10 19:18:49"
+    },
     {
      "id": "pvp_bfd90fa7341a_f2daf2113496_s2565156",
      "opp": "GAMECHANGER",
@@ -3085,54 +3453,6 @@
      "at": "2026-12-09 19:59:00"
     },
     {
-     "id": "pvp_bfd90fa7341a_e51bfce5a81b_s2575790",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 17.4,
-     "at": "2026-12-09 19:58:55"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_de3ad3c57701_s2258517",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 53.7,
-     "at": "2026-12-09 19:58:51"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_de3ad3c57701_s2246272",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 52.9,
-     "at": "2026-12-09 19:58:49"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_de3ad3c57701_s2966362",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 49.3,
-     "at": "2026-12-09 19:58:33"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_c5d3bed72b0e_s2520159",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 16.4,
-     "at": "2026-12-09 19:58:16"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_c5d3bed72b0e_s2580152",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.1,
-     "at": "2026-12-09 19:58:10"
-    },
-    {
      "id": "level_bfd90fa7341a_level1_s1001",
      "opp": "level1",
      "kind": "level",
@@ -3223,14 +3543,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 10
+   "rank": 11
   },
   {
    "student_id": "202201150",
    "nickname": "Nashiiii",
-   "elo": 1470,
+   "elo": 1469,
    "wins": 35,
-   "losses": 31,
+   "losses": 34,
    "draws": 0,
    "levels": {
     "level1": {
@@ -3292,6 +3612,54 @@
    "onnx_url": "https://huggingface.co/Nashiiii/tetris-battle-model/resolve/a8ebb1bbee15565976f6ce7366e4181f472d1296/model.onnx",
    "ms_per_decision": 10.5,
    "games": [
+    {
+     "id": "pvp_421b930f228c_a8ebb1bbee15_s2617709",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 133.1,
+     "at": "2026-12-11 00:11:18"
+    },
+    {
+     "id": "pvp_421b930f228c_a8ebb1bbee15_s2062771",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 93.3,
+     "at": "2026-12-11 00:11:09"
+    },
+    {
+     "id": "pvp_421b930f228c_a8ebb1bbee15_s2563583",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 75.9,
+     "at": "2026-12-11 00:11:01"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_b8d655fd41b3_s2746165",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 60.1,
+     "at": "2026-12-10 19:17:24"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_b8d655fd41b3_s2424558",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 51.6,
+     "at": "2026-12-10 19:17:16"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_b8d655fd41b3_s2953428",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.5,
+     "at": "2026-12-10 19:17:03"
+    },
     {
      "id": "pvp_a8ebb1bbee15_bfd90fa7341a_s2348422",
      "opp": "0623",
@@ -3389,30 +3757,6 @@
      "at": "2026-12-09 19:54:52"
     },
     {
-     "id": "pvp_8a6a5bc7f173_a8ebb1bbee15_s2134626",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 144.1,
-     "at": "2026-12-09 19:51:28"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a8ebb1bbee15_s2158262",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 123.7,
-     "at": "2026-12-09 19:51:25"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_a8ebb1bbee15_s2133860",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 96.9,
-     "at": "2026-12-09 19:51:15"
-    },
-    {
      "id": "pvp_85b3bc19edb4_a8ebb1bbee15_s2318778",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -3427,30 +3771,6 @@
      "result": "W",
      "sec": 30.6,
      "at": "2026-12-09 19:49:22"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_a8ebb1bbee15_s2868697",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 30.0,
-     "at": "2026-12-09 19:49:21"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a8ebb1bbee15_s2562931",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 68.2,
-     "at": "2026-12-09 19:45:01"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a8ebb1bbee15_s2327852",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 81.5,
-     "at": "2026-12-09 19:45:00"
     },
     {
      "id": "level_a8ebb1bbee15_level1_s1002",
@@ -3543,14 +3863,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 11
+   "rank": 12
   },
   {
    "student_id": "202203351",
    "nickname": "numpy(너무피곤하다는뜻)",
    "elo": 1456,
    "wins": 31,
-   "losses": 35,
+   "losses": 38,
    "draws": 0,
    "levels": {
     "level1": {
@@ -3610,8 +3930,56 @@
    "model_id": "4b5dd3ac1cf6",
    "link": "https://huggingface.co/schoolgirl/tetris/tree/4b5dd3ac1cf648d5a79bf4133cbf7f2653201ae6",
    "onnx_url": "https://huggingface.co/schoolgirl/tetris/resolve/4b5dd3ac1cf648d5a79bf4133cbf7f2653201ae6/model.onnx",
-   "ms_per_decision": 10.2,
+   "ms_per_decision": 10.3,
    "games": [
+    {
+     "id": "pvp_421b930f228c_4b5dd3ac1cf6_s2180532",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 83.2,
+     "at": "2026-12-11 00:09:56"
+    },
+    {
+     "id": "pvp_421b930f228c_4b5dd3ac1cf6_s2979605",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.4,
+     "at": "2026-12-11 00:09:40"
+    },
+    {
+     "id": "pvp_421b930f228c_4b5dd3ac1cf6_s2101360",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 34.0,
+     "at": "2026-12-11 00:09:30"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_b8d655fd41b3_s2859940",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 198.8,
+     "at": "2026-12-10 19:14:21"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_b8d655fd41b3_s2423255",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 43.4,
+     "at": "2026-12-10 19:12:53"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_b8d655fd41b3_s2027064",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 51.1,
+     "at": "2026-12-10 19:12:52"
+    },
     {
      "id": "pvp_4b5dd3ac1cf6_fd46655d9d3f_s2631745",
      "opp": "tksqhsxhqkrdl",
@@ -3725,54 +4093,6 @@
      "at": "2026-12-09 19:45:53"
     },
     {
-     "id": "pvp_4b5dd3ac1cf6_e51bfce5a81b_s2427610",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 15.0,
-     "at": "2026-12-09 19:45:48"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_e51bfce5a81b_s2697817",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 17.9,
-     "at": "2026-12-09 19:45:46"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_bfd90fa7341a_s2160754",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 84.0,
-     "at": "2026-12-09 19:45:42"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_e51bfce5a81b_s2329524",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 8.0,
-     "at": "2026-12-09 19:45:39"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_de3ad3c57701_s2187927",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 34.6,
-     "at": "2026-12-09 19:45:36"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_c5d3bed72b0e_s2648499",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.1,
-     "at": "2026-12-09 19:45:24"
-    },
-    {
      "id": "level_4b5dd3ac1cf6_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -3863,14 +4183,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 12
+   "rank": 13
   },
   {
    "student_id": "202503069",
    "nickname": "wow",
-   "elo": 1429,
+   "elo": 1428,
    "wins": 32,
-   "losses": 34,
+   "losses": 37,
    "draws": 0,
    "levels": {
     "level1": {
@@ -3930,8 +4250,56 @@
    "model_id": "de3ad3c57701",
    "link": "https://huggingface.co/iyawow/tetris-battle/tree/de3ad3c57701efd694744daa303a6a2072355dfa",
    "onnx_url": "https://huggingface.co/iyawow/tetris-battle/resolve/de3ad3c57701efd694744daa303a6a2072355dfa/model.onnx",
-   "ms_per_decision": 10.0,
+   "ms_per_decision": 10.1,
    "games": [
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2194920",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 89.0,
+     "at": "2026-12-11 00:13:25"
+    },
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2403505",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 47.7,
+     "at": "2026-12-11 00:13:16"
+    },
+    {
+     "id": "pvp_421b930f228c_de3ad3c57701_s2343608",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 63.0,
+     "at": "2026-12-11 00:13:10"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_de3ad3c57701_s2555959",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 110.5,
+     "at": "2026-12-10 19:21:02"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_de3ad3c57701_s2881452",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 85.9,
+     "at": "2026-12-10 19:20:16"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_de3ad3c57701_s2107965",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 38.9,
+     "at": "2026-12-10 19:20:14"
+    },
     {
      "id": "pvp_c5d3bed72b0e_de3ad3c57701_s2784785",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -4029,30 +4397,6 @@
      "at": "2026-12-09 19:55:30"
     },
     {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2831220",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 179.6,
-     "at": "2026-12-09 19:52:44"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2652795",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 54.5,
-     "at": "2026-12-09 19:52:20"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_de3ad3c57701_s2981632",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 39.6,
-     "at": "2026-12-09 19:52:15"
-    },
-    {
      "id": "pvp_85b3bc19edb4_de3ad3c57701_s2000626",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -4067,30 +4411,6 @@
      "result": "W",
      "sec": 52.4,
      "at": "2026-12-09 19:50:00"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_de3ad3c57701_s2940312",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 36.0,
-     "at": "2026-12-09 19:49:55"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_de3ad3c57701_s2061430",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 130.1,
-     "at": "2026-12-09 19:46:06"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_de3ad3c57701_s2640077",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 101.6,
-     "at": "2026-12-09 19:46:01"
     },
     {
      "id": "level_de3ad3c57701_level1_s1001",
@@ -4183,14 +4503,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 13
+   "rank": 14
   },
   {
    "student_id": "202501572",
    "nickname": "GAMECHANGER",
-   "elo": 1402,
+   "elo": 1401,
    "wins": 25,
-   "losses": 41,
+   "losses": 44,
    "draws": 0,
    "levels": {
     "level1": {
@@ -4250,8 +4570,56 @@
    "model_id": "f2daf2113496",
    "link": "https://huggingface.co/qrwdd/tetris-cnn/tree/f2daf2113496cdd969c24fcdb36c5a1572949427",
    "onnx_url": "https://huggingface.co/qrwdd/tetris-cnn/resolve/f2daf2113496cdd969c24fcdb36c5a1572949427/model.onnx",
-   "ms_per_decision": 9.9,
+   "ms_per_decision": 10.0,
    "games": [
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2483056",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 90.6,
+     "at": "2026-12-11 00:14:27"
+    },
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2036876",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 30.1,
+     "at": "2026-12-11 00:14:12"
+    },
+    {
+     "id": "pvp_421b930f228c_f2daf2113496_s2478843",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 66.5,
+     "at": "2026-12-11 00:14:07"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2189127",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 65.3,
+     "at": "2026-12-10 19:23:00"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2890800",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 37.1,
+     "at": "2026-12-10 19:22:29"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_f2daf2113496_s2428571",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 92.8,
+     "at": "2026-12-10 19:22:12"
+    },
     {
      "id": "pvp_c5d3bed72b0e_f2daf2113496_s2047083",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -4349,30 +4717,6 @@
      "at": "2026-12-09 19:55:45"
     },
     {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2427386",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 237.8,
-     "at": "2026-12-09 19:54:20"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2899250",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 48.5,
-     "at": "2026-12-09 19:53:25"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_f2daf2113496_s2066225",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 89.6,
-     "at": "2026-12-09 19:53:14"
-    },
-    {
      "id": "pvp_85b3bc19edb4_f2daf2113496_s2440184",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -4387,30 +4731,6 @@
      "result": "L",
      "sec": 36.5,
      "at": "2026-12-09 19:50:27"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_f2daf2113496_s2966912",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 30.9,
-     "at": "2026-12-09 19:50:24"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_f2daf2113496_s2090513",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 76.1,
-     "at": "2026-12-09 19:46:47"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_f2daf2113496_s2454921",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 101.9,
-     "at": "2026-12-09 19:46:41"
     },
     {
      "id": "level_f2daf2113496_level1_s1001",
@@ -4503,14 +4823,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 14
+   "rank": 15
   },
   {
    "student_id": "202503826",
    "nickname": "Kwon",
    "elo": 1322,
    "wins": 22,
-   "losses": 44,
+   "losses": 47,
    "draws": 0,
    "levels": {
     "level1": {
@@ -4570,8 +4890,56 @@
    "model_id": "ea43207aa4eb",
    "link": "https://huggingface.co/hw0163/my-tetris-v1/tree/ea43207aa4ebe6751b39ab5f2f902359c69c563f",
    "onnx_url": "https://huggingface.co/hw0163/my-tetris-v1/resolve/ea43207aa4ebe6751b39ab5f2f902359c69c563f/model.onnx",
-   "ms_per_decision": 13.2,
+   "ms_per_decision": 13.3,
    "games": [
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2887413",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 92.6,
+     "at": "2026-12-11 00:13:48"
+    },
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2998755",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 28.2,
+     "at": "2026-12-11 00:13:28"
+    },
+    {
+     "id": "pvp_421b930f228c_ea43207aa4eb_s2663787",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 8.4,
+     "at": "2026-12-11 00:13:19"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2516961",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 105.7,
+     "at": "2026-12-10 19:21:28"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2635992",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 91.0,
+     "at": "2026-12-10 19:21:15"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_ea43207aa4eb_s2011940",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 19.6,
+     "at": "2026-12-10 19:20:51"
+    },
     {
      "id": "pvp_c5d3bed72b0e_ea43207aa4eb_s2969023",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -4669,30 +5037,6 @@
      "at": "2026-12-09 19:55:37"
     },
     {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2170383",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 101.0,
-     "at": "2026-12-09 19:52:53"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2337255",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 95.4,
-     "at": "2026-12-09 19:52:47"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_ea43207aa4eb_s2667009",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 24.2,
-     "at": "2026-12-09 19:52:43"
-    },
-    {
      "id": "pvp_85b3bc19edb4_ea43207aa4eb_s2079513",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -4707,30 +5051,6 @@
      "result": "W",
      "sec": 29.1,
      "at": "2026-12-09 19:50:12"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_ea43207aa4eb_s2226089",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 24.0,
-     "at": "2026-12-09 19:50:10"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_ea43207aa4eb_s2160706",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 75.9,
-     "at": "2026-12-09 19:46:23"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_ea43207aa4eb_s2590202",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 20.0,
-     "at": "2026-12-09 19:45:55"
     },
     {
      "id": "level_ea43207aa4eb_level1_s1005",
@@ -4823,14 +5143,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 15
+   "rank": 16
   },
   {
    "student_id": "202504095",
    "nickname": "azallis",
    "elo": 1322,
    "wins": 24,
-   "losses": 42,
+   "losses": 45,
    "draws": 0,
    "levels": {
     "level1": {
@@ -4890,8 +5210,56 @@
    "model_id": "6713a384d7d0",
    "link": "https://huggingface.co/azallis/tetris-battle/tree/6713a384d7d053ac0ca9fdf210de726b41492436",
    "onnx_url": "https://huggingface.co/azallis/tetris-battle/resolve/6713a384d7d053ac0ca9fdf210de726b41492436/model.onnx",
-   "ms_per_decision": 10.4,
+   "ms_per_decision": 10.5,
    "games": [
+    {
+     "id": "pvp_421b930f228c_6713a384d7d0_s2525854",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 44.7,
+     "at": "2026-12-11 00:10:09"
+    },
+    {
+     "id": "pvp_421b930f228c_6713a384d7d0_s2088942",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 56.1,
+     "at": "2026-12-11 00:10:02"
+    },
+    {
+     "id": "pvp_421b930f228c_6713a384d7d0_s2988844",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 58.2,
+     "at": "2026-12-11 00:09:58"
+    },
+    {
+     "id": "pvp_6713a384d7d0_b8d655fd41b3_s2619362",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 102.7,
+     "at": "2026-12-10 19:13:53"
+    },
+    {
+     "id": "pvp_6713a384d7d0_b8d655fd41b3_s2720965",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 66.8,
+     "at": "2026-12-10 19:13:39"
+    },
+    {
+     "id": "pvp_6713a384d7d0_b8d655fd41b3_s2382428",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 31.0,
+     "at": "2026-12-10 19:13:18"
+    },
     {
      "id": "pvp_6713a384d7d0_bfd90fa7341a_s2784806",
      "opp": "0623",
@@ -4973,22 +5341,6 @@
      "at": "2026-12-09 19:47:54"
     },
     {
-     "id": "pvp_6713a384d7d0_8a6a5bc7f173_s2975361",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 104.6,
-     "at": "2026-12-09 19:47:49"
-    },
-    {
-     "id": "pvp_6713a384d7d0_8a6a5bc7f173_s2643284",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 87.6,
-     "at": "2026-12-09 19:47:46"
-    },
-    {
      "id": "pvp_6713a384d7d0_92ae29d50186_s2178487",
      "opp": "justink03",
      "kind": "pvp",
@@ -5005,14 +5357,6 @@
      "at": "2026-12-09 19:47:42"
     },
     {
-     "id": "pvp_6713a384d7d0_8a6a5bc7f173_s2193508",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 124.1,
-     "at": "2026-12-09 19:47:38"
-    },
-    {
      "id": "pvp_6713a384d7d0_85b3bc19edb4_s2958208",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -5027,30 +5371,6 @@
      "result": "L",
      "sec": 49.5,
      "at": "2026-12-09 19:47:25"
-    },
-    {
-     "id": "pvp_6713a384d7d0_85b3bc19edb4_s2225134",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 53.2,
-     "at": "2026-12-09 19:47:25"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_6713a384d7d0_s2935247",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 76.0,
-     "at": "2026-12-09 19:43:47"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_6713a384d7d0_s2468453",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 29.4,
-     "at": "2026-12-09 19:43:30"
     },
     {
      "id": "level_6713a384d7d0_level1_s1001",
@@ -5143,14 +5463,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 16
+   "rank": 17
   },
   {
    "student_id": "202500303",
    "nickname": "말차마시고싶다",
    "elo": 1244,
    "wins": 21,
-   "losses": 45,
+   "losses": 48,
    "draws": 0,
    "levels": {
     "level1": {
@@ -5210,8 +5530,56 @@
    "model_id": "16332edebb37",
    "link": "https://huggingface.co/emmashin/tetris_battle_ver1/tree/16332edebb3786d3f7a2210b877b91c59c1b4245",
    "onnx_url": "https://huggingface.co/emmashin/tetris_battle_ver1/resolve/16332edebb3786d3f7a2210b877b91c59c1b4245/model.onnx",
-   "ms_per_decision": 10.2,
+   "ms_per_decision": 10.3,
    "games": [
+    {
+     "id": "pvp_16332edebb37_421b930f228c_s2128992",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 20.7,
+     "at": "2026-12-11 00:09:04"
+    },
+    {
+     "id": "pvp_16332edebb37_421b930f228c_s2812501",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 14.7,
+     "at": "2026-12-11 00:08:58"
+    },
+    {
+     "id": "pvp_16332edebb37_421b930f228c_s2912252",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 36.1,
+     "at": "2026-12-11 00:08:54"
+    },
+    {
+     "id": "pvp_16332edebb37_b8d655fd41b3_s2220544",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 58.3,
+     "at": "2026-12-10 19:12:15"
+    },
+    {
+     "id": "pvp_16332edebb37_b8d655fd41b3_s2618656",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.2,
+     "at": "2026-12-10 19:12:14"
+    },
+    {
+     "id": "pvp_16332edebb37_b8d655fd41b3_s2314099",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 45.3,
+     "at": "2026-12-10 19:11:48"
+    },
     {
      "id": "pvp_16332edebb37_fd46655d9d3f_s2798235",
      "opp": "tksqhsxhqkrdl",
@@ -5325,54 +5693,6 @@
      "at": "2026-12-09 19:40:58"
     },
     {
-     "id": "pvp_16332edebb37_e51bfce5a81b_s2203982",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 12.1,
-     "at": "2026-12-09 19:40:54"
-    },
-    {
-     "id": "pvp_16332edebb37_de3ad3c57701_s2106488",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 28.6,
-     "at": "2026-12-09 19:40:53"
-    },
-    {
-     "id": "pvp_16332edebb37_e51bfce5a81b_s2051901",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 11.6,
-     "at": "2026-12-09 19:40:50"
-    },
-    {
-     "id": "pvp_16332edebb37_bfd90fa7341a_s2360404",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 78.3,
-     "at": "2026-12-09 19:40:48"
-    },
-    {
-     "id": "pvp_16332edebb37_de3ad3c57701_s2990920",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 15.1,
-     "at": "2026-12-09 19:40:45"
-    },
-    {
-     "id": "pvp_16332edebb37_c5d3bed72b0e_s2123534",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 23.9,
-     "at": "2026-12-09 19:40:44"
-    },
-    {
      "id": "level_16332edebb37_level1_s1004",
      "opp": "level1",
      "kind": "level",
@@ -5463,14 +5783,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 17
+   "rank": 18
   },
   {
    "student_id": "202503265",
    "nickname": "나는야 테트리스 장인이 될거야",
-   "elo": 1098,
+   "elo": 1099,
    "wins": 21,
-   "losses": 45,
+   "losses": 48,
    "draws": 0,
    "levels": {
     "level1": {
@@ -5532,6 +5852,54 @@
    "onnx_url": "https://huggingface.co/deok2/tetris-game/resolve/85b3bc19edb4ef2cf788256fee8c6259d149a923/model.onnx",
    "ms_per_decision": 10.3,
    "games": [
+    {
+     "id": "pvp_421b930f228c_85b3bc19edb4_s2932198",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 37.4,
+     "at": "2026-12-11 00:10:19"
+    },
+    {
+     "id": "pvp_421b930f228c_85b3bc19edb4_s2790548",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.8,
+     "at": "2026-12-11 00:10:17"
+    },
+    {
+     "id": "pvp_421b930f228c_85b3bc19edb4_s2882646",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 18.9,
+     "at": "2026-12-11 00:10:17"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_b8d655fd41b3_s2575605",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 29.5,
+     "at": "2026-12-10 19:14:25"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_b8d655fd41b3_s2218958",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 16.3,
+     "at": "2026-12-10 19:14:22"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_b8d655fd41b3_s2485583",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 40.6,
+     "at": "2026-12-10 19:14:14"
+    },
     {
      "id": "pvp_85b3bc19edb4_f2daf2113496_s2440184",
      "opp": "GAMECHANGER",
@@ -5645,54 +6013,6 @@
      "at": "2026-12-09 19:50:00"
     },
     {
-     "id": "pvp_85b3bc19edb4_de3ad3c57701_s2000626",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 50.7,
-     "at": "2026-12-09 19:50:00"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_de3ad3c57701_s2810890",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 52.4,
-     "at": "2026-12-09 19:50:00"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_de3ad3c57701_s2940312",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 36.0,
-     "at": "2026-12-09 19:49:55"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_e51bfce5a81b_s2984367",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 8.8,
-     "at": "2026-12-09 19:49:53"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_bfd90fa7341a_s2645525",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 61.6,
-     "at": "2026-12-09 19:49:50"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_c5d3bed72b0e_s2358341",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.1,
-     "at": "2026-12-09 19:49:42"
-    },
-    {
      "id": "level_85b3bc19edb4_level1_s1003",
      "opp": "level1",
      "kind": "level",
@@ -5783,14 +6103,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 18
+   "rank": 19
   },
   {
    "student_id": "202200498",
    "nickname": "koko",
    "elo": 1027,
    "wins": 17,
-   "losses": 49,
+   "losses": 52,
    "draws": 0,
    "levels": {
     "level1": {
@@ -5850,8 +6170,56 @@
    "model_id": "9ab708ae1140",
    "link": "https://huggingface.co/dkim717/tetris-baseline/tree/9ab708ae114099b6bdbbec5c0b65c9727a0ad78e",
    "onnx_url": "https://huggingface.co/dkim717/tetris-baseline/resolve/9ab708ae114099b6bdbbec5c0b65c9727a0ad78e/model.onnx",
-   "ms_per_decision": 10.0,
+   "ms_per_decision": 10.1,
    "games": [
+    {
+     "id": "pvp_421b930f228c_9ab708ae1140_s2346329",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 22.6,
+     "at": "2026-12-11 00:10:44"
+    },
+    {
+     "id": "pvp_421b930f228c_9ab708ae1140_s2010646",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 48.0,
+     "at": "2026-12-11 00:10:41"
+    },
+    {
+     "id": "pvp_421b930f228c_9ab708ae1140_s2155634",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.0,
+     "at": "2026-12-11 00:10:38"
+    },
+    {
+     "id": "pvp_9ab708ae1140_b8d655fd41b3_s2551249",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 28.1,
+     "at": "2026-12-10 19:16:55"
+    },
+    {
+     "id": "pvp_9ab708ae1140_b8d655fd41b3_s2867361",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 31.1,
+     "at": "2026-12-10 19:16:52"
+    },
+    {
+     "id": "pvp_9ab708ae1140_b8d655fd41b3_s2871982",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 34.0,
+     "at": "2026-12-10 19:16:48"
+    },
     {
      "id": "pvp_9ab708ae1140_fd46655d9d3f_s2295687",
      "opp": "tksqhsxhqkrdl",
@@ -5965,54 +6333,6 @@
      "at": "2026-12-09 19:56:52"
     },
     {
-     "id": "pvp_9ab708ae1140_de3ad3c57701_s2465647",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 49.4,
-     "at": "2026-12-09 19:56:49"
-    },
-    {
-     "id": "pvp_9ab708ae1140_e51bfce5a81b_s2826200",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.6,
-     "at": "2026-12-09 19:56:49"
-    },
-    {
-     "id": "pvp_9ab708ae1140_e51bfce5a81b_s2617519",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 20.9,
-     "at": "2026-12-09 19:56:42"
-    },
-    {
-     "id": "pvp_9ab708ae1140_de3ad3c57701_s2680358",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 31.6,
-     "at": "2026-12-09 19:56:41"
-    },
-    {
-     "id": "pvp_9ab708ae1140_c5d3bed72b0e_s2096442",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 18.5,
-     "at": "2026-12-09 19:56:35"
-    },
-    {
-     "id": "pvp_9ab708ae1140_bfd90fa7341a_s2465753",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 33.7,
-     "at": "2026-12-09 19:56:31"
-    },
-    {
      "id": "level_9ab708ae1140_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -6103,14 +6423,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 19
+   "rank": 20
   },
   {
    "student_id": "202503602",
    "nickname": "나는야테트리스꿈나무",
    "elo": 911,
    "wins": 13,
-   "losses": 53,
+   "losses": 56,
    "draws": 0,
    "levels": {
     "level1": {
@@ -6172,6 +6492,54 @@
    "onnx_url": "https://huggingface.co/HYUKKKK/tetris-battle/resolve/e51bfce5a81b1400cd01a9641736e1502730faf0/model.onnx",
    "ms_per_decision": 10.9,
    "games": [
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2109718",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 27.6,
+     "at": "2026-12-11 00:13:22"
+    },
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2467405",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 11.4,
+     "at": "2026-12-11 00:13:19"
+    },
+    {
+     "id": "pvp_421b930f228c_e51bfce5a81b_s2320090",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 15.2,
+     "at": "2026-12-11 00:13:15"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_e51bfce5a81b_s2364577",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 35.7,
+     "at": "2026-12-10 19:20:42"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_e51bfce5a81b_s2825376",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 15.6,
+     "at": "2026-12-10 19:20:26"
+    },
+    {
+     "id": "pvp_b8d655fd41b3_e51bfce5a81b_s2750312",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.2,
+     "at": "2026-12-10 19:20:19"
+    },
     {
      "id": "pvp_c5d3bed72b0e_e51bfce5a81b_s2392069",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -6269,30 +6637,6 @@
      "at": "2026-12-09 19:55:32"
     },
     {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2654068",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 23.4,
-     "at": "2026-12-09 19:52:26"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2015047",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 9.3,
-     "at": "2026-12-09 19:52:21"
-    },
-    {
-     "id": "pvp_8a6a5bc7f173_e51bfce5a81b_s2597526",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 16.4,
-     "at": "2026-12-09 19:52:19"
-    },
-    {
      "id": "pvp_85b3bc19edb4_e51bfce5a81b_s2219708",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -6307,30 +6651,6 @@
      "result": "L",
      "sec": 18.7,
      "at": "2026-12-09 19:50:00"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_e51bfce5a81b_s2984367",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.8,
-     "at": "2026-12-09 19:49:53"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_e51bfce5a81b_s2427610",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 15.0,
-     "at": "2026-12-09 19:45:48"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_e51bfce5a81b_s2697817",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.9,
-     "at": "2026-12-09 19:45:46"
     },
     {
      "id": "level_e51bfce5a81b_level1_s1004",
@@ -6423,14 +6743,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 20
+   "rank": 21
   },
   {
    "student_id": "202500639",
    "nickname": "mori",
    "elo": 725,
    "wins": 10,
-   "losses": 56,
+   "losses": 59,
    "draws": 0,
    "levels": {
     "level1": {
@@ -6490,8 +6810,56 @@
    "model_id": "462501368fdc",
    "link": "https://huggingface.co/cohashinsi/tetris-agent/tree/462501368fdc995617b89fd416063f7dfd2e8df5",
    "onnx_url": "https://huggingface.co/cohashinsi/tetris-agent/resolve/462501368fdc995617b89fd416063f7dfd2e8df5/model.onnx",
-   "ms_per_decision": 9.7,
+   "ms_per_decision": 9.8,
    "games": [
+    {
+     "id": "pvp_421b930f228c_462501368fdc_s2370597",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 20.4,
+     "at": "2026-12-11 00:09:20"
+    },
+    {
+     "id": "pvp_421b930f228c_462501368fdc_s2588530",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 13.1,
+     "at": "2026-12-11 00:09:15"
+    },
+    {
+     "id": "pvp_421b930f228c_462501368fdc_s2356769",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 15.5,
+     "at": "2026-12-11 00:09:11"
+    },
+    {
+     "id": "pvp_462501368fdc_b8d655fd41b3_s2326724",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 19.2,
+     "at": "2026-12-10 19:12:33"
+    },
+    {
+     "id": "pvp_462501368fdc_b8d655fd41b3_s2052304",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.4,
+     "at": "2026-12-10 19:12:28"
+    },
+    {
+     "id": "pvp_462501368fdc_b8d655fd41b3_s2591271",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 14.5,
+     "at": "2026-12-10 19:12:24"
+    },
     {
      "id": "pvp_462501368fdc_fd46655d9d3f_s2936664",
      "opp": "tksqhsxhqkrdl",
@@ -6605,54 +6973,6 @@
      "at": "2026-12-09 19:43:01"
     },
     {
-     "id": "pvp_462501368fdc_e51bfce5a81b_s2687917",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.4,
-     "at": "2026-12-09 19:43:00"
-    },
-    {
-     "id": "pvp_462501368fdc_de3ad3c57701_s2199065",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.6,
-     "at": "2026-12-09 19:42:57"
-    },
-    {
-     "id": "pvp_462501368fdc_e51bfce5a81b_s2540888",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.9,
-     "at": "2026-12-09 19:42:57"
-    },
-    {
-     "id": "pvp_462501368fdc_de3ad3c57701_s2539610",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 21.9,
-     "at": "2026-12-09 19:42:56"
-    },
-    {
-     "id": "pvp_462501368fdc_bfd90fa7341a_s2843951",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 34.0,
-     "at": "2026-12-09 19:42:53"
-    },
-    {
-     "id": "pvp_462501368fdc_c5d3bed72b0e_s2518516",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.1,
-     "at": "2026-12-09 19:42:52"
-    },
-    {
      "id": "level_462501368fdc_level1_s1002",
      "opp": "level1",
      "kind": "level",
@@ -6743,14 +7063,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 21
+   "rank": 22
   },
   {
    "student_id": "202302469",
    "nickname": "alistair93",
    "elo": 461,
    "wins": 4,
-   "losses": 62,
+   "losses": 65,
    "draws": 0,
    "levels": {
     "level1": {
@@ -6810,8 +7130,56 @@
    "model_id": "6376d45672c8",
    "link": "https://huggingface.co/alistair93/asd1/tree/6376d45672c8338ae7c6ac73837b8d54b9f60ac7",
    "onnx_url": "https://huggingface.co/alistair93/asd1/resolve/6376d45672c8338ae7c6ac73837b8d54b9f60ac7/model.onnx",
-   "ms_per_decision": 10.3,
+   "ms_per_decision": 10.4,
    "games": [
+    {
+     "id": "pvp_421b930f228c_6376d45672c8_s2439668",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 16.7,
+     "at": "2026-12-11 00:09:46"
+    },
+    {
+     "id": "pvp_421b930f228c_6376d45672c8_s2288214",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 19.7,
+     "at": "2026-12-11 00:09:42"
+    },
+    {
+     "id": "pvp_421b930f228c_6376d45672c8_s2523754",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 9.4,
+     "at": "2026-12-11 00:09:42"
+    },
+    {
+     "id": "pvp_6376d45672c8_b8d655fd41b3_s2070933",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 14.0,
+     "at": "2026-12-10 19:13:08"
+    },
+    {
+     "id": "pvp_6376d45672c8_b8d655fd41b3_s2256625",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.1,
+     "at": "2026-12-10 19:13:04"
+    },
+    {
+     "id": "pvp_6376d45672c8_b8d655fd41b3_s2555833",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 18.4,
+     "at": "2026-12-10 19:13:01"
+    },
     {
      "id": "pvp_6376d45672c8_c5d3bed72b0e_s2582949",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -6901,14 +7269,6 @@
      "at": "2026-12-09 19:46:55"
     },
     {
-     "id": "pvp_6376d45672c8_8a6a5bc7f173_s2000867",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 18.9,
-     "at": "2026-12-09 19:46:55"
-    },
-    {
      "id": "pvp_6376d45672c8_92ae29d50186_s2629068",
      "opp": "justink03",
      "kind": "pvp",
@@ -6925,52 +7285,12 @@
      "at": "2026-12-09 19:46:53"
     },
     {
-     "id": "pvp_6376d45672c8_8a6a5bc7f173_s2799880",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.4,
-     "at": "2026-12-09 19:46:51"
-    },
-    {
-     "id": "pvp_6376d45672c8_8a6a5bc7f173_s2100259",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 14.2,
-     "at": "2026-12-09 19:46:50"
-    },
-    {
      "id": "pvp_6376d45672c8_85b3bc19edb4_s2497862",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
      "result": "L",
      "sec": 11.3,
      "at": "2026-12-09 19:46:48"
-    },
-    {
-     "id": "pvp_6376d45672c8_85b3bc19edb4_s2025385",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.2,
-     "at": "2026-12-09 19:46:44"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_6376d45672c8_s2525642",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.2,
-     "at": "2026-12-09 19:43:23"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_6376d45672c8_s2685316",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 12.6,
-     "at": "2026-12-09 19:43:22"
     },
     {
      "id": "level_6376d45672c8_level1_s1004",
@@ -7063,14 +7383,14 @@
      "of": "0/5"
     }
    ],
-   "rank": 22
+   "rank": 23
   },
   {
    "student_id": "2025122",
    "nickname": "Prof. Choi",
    "elo": 74,
    "wins": 0,
-   "losses": 66,
+   "losses": 69,
    "draws": 0,
    "levels": {
     "level1": {
@@ -7132,6 +7452,54 @@
    "onnx_url": "https://huggingface.co/hist0613/w7-tetris-cellmlp/resolve/2f924cc178da0019187187abf36e734e0b4f348e/model.onnx",
    "ms_per_decision": 0.2,
    "games": [
+    {
+     "id": "pvp_2f924cc178da_421b930f228c_s2293311",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.0,
+     "at": "2026-12-11 00:09:06"
+    },
+    {
+     "id": "pvp_2f924cc178da_421b930f228c_s2088344",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.7,
+     "at": "2026-12-11 00:09:06"
+    },
+    {
+     "id": "pvp_2f924cc178da_421b930f228c_s2678637",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.7,
+     "at": "2026-12-11 00:09:05"
+    },
+    {
+     "id": "pvp_2f924cc178da_b8d655fd41b3_s2019031",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 8.0,
+     "at": "2026-12-10 19:12:18"
+    },
+    {
+     "id": "pvp_2f924cc178da_b8d655fd41b3_s2102423",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.3,
+     "at": "2026-12-10 19:12:17"
+    },
+    {
+     "id": "pvp_2f924cc178da_b8d655fd41b3_s2469413",
+     "opp": "TETRIS___________________",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.9,
+     "at": "2026-12-10 19:12:16"
+    },
     {
      "id": "pvp_2f924cc178da_c5d3bed72b0e_s2002044",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
@@ -7213,14 +7581,6 @@
      "at": "2026-12-09 19:41:45"
     },
     {
-     "id": "pvp_2f924cc178da_8a6a5bc7f173_s2375380",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.4,
-     "at": "2026-12-09 19:41:45"
-    },
-    {
      "id": "pvp_2f924cc178da_92ae29d50186_s2788284",
      "opp": "justink03",
      "kind": "pvp",
@@ -7237,22 +7597,6 @@
      "at": "2026-12-09 19:41:45"
     },
     {
-     "id": "pvp_2f924cc178da_8a6a5bc7f173_s2445868",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.0,
-     "at": "2026-12-09 19:41:44"
-    },
-    {
-     "id": "pvp_2f924cc178da_8a6a5bc7f173_s2462939",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.5,
-     "at": "2026-12-09 19:41:44"
-    },
-    {
      "id": "pvp_2f924cc178da_85b3bc19edb4_s2859050",
      "opp": "나는야 테트리스 장인이 될거야",
      "kind": "pvp",
@@ -7267,30 +7611,6 @@
      "result": "L",
      "sec": 5.6,
      "at": "2026-12-09 19:41:43"
-    },
-    {
-     "id": "pvp_2f924cc178da_85b3bc19edb4_s2021094",
-     "opp": "나는야 테트리스 장인이 될거야",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.8,
-     "at": "2026-12-09 19:41:42"
-    },
-    {
-     "id": "pvp_2f924cc178da_4b5dd3ac1cf6_s2806522",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 5.7,
-     "at": "2026-12-09 19:41:40"
-    },
-    {
-     "id": "pvp_2f924cc178da_4b5dd3ac1cf6_s2175132",
-     "opp": "numpy(너무피곤하다는뜻)",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 7.6,
-     "at": "2026-12-09 19:41:39"
     },
     {
      "id": "level_2f924cc178da_level1_s1002",
@@ -7383,7 +7703,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 23
+   "rank": 24
   }
  ],
  "levels": [
@@ -7409,23 +7729,23 @@
   },
   {
    "name": "level6",
-   "elo": 1453
+   "elo": 1464
   },
   {
    "name": "level7",
-   "elo": 1819
+   "elo": 1794
   },
   {
    "name": "level8",
-   "elo": 2103
+   "elo": 2057
   },
   {
    "name": "level9",
-   "elo": 2158
+   "elo": 2149
   },
   {
    "name": "level10",
-   "elo": 2296
+   "elo": 2268
   }
  ],
  "featured": [
@@ -7462,8 +7782,31 @@
    "sec": 300.0
   }
  ],
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "hall": [
+  {
+   "date": "2026-12-10",
+   "top": [
+    {
+     "rank": 1,
+     "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "elo": 2642,
+     "levels_cleared": 10
+    },
+    {
+     "rank": 2,
+     "nickname": "RR",
+     "elo": 2520,
+     "levels_cleared": 9
+    },
+    {
+     "rank": 3,
+     "nickname": "Peacesign",
+     "elo": 2520,
+     "levels_cleared": 10
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "top": [
@@ -7751,6 +8094,7 @@
   }
  ],
  "archive": [
+  "2026-12-10",
   "2026-12-09",
   "2026-12-08",
   "2026-12-07",
@@ -7768,8 +8112,8 @@
   "2026-11-23"
  ],
  "replay_dates": [
+  "2026-12-10",
   "2026-12-09",
-  "2026-12-08",
-  "2026-12-07"
+  "2026-12-08"
  ]
 }
