@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-13 00:15",
+ "updated": "2026-12-13 01:13",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -3866,326 +3866,6 @@
    "rank": 12
   },
   {
-   "student_id": "2025030602",
-   "nickname": "나는야테트리스꿈나무",
-   "elo": 1462,
-   "wins": 30,
-   "losses": 42,
-   "draws": 0,
-   "levels": {
-    "level1": {
-     "wins": 4,
-     "games": 5,
-     "cleared": true
-    },
-    "level2": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level3": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level4": {
-     "wins": 5,
-     "games": 5,
-     "cleared": true
-    },
-    "level5": {
-     "wins": 4,
-     "games": 5,
-     "cleared": true
-    },
-    "level6": {
-     "wins": 2,
-     "games": 5,
-     "cleared": false
-    },
-    "level7": {
-     "wins": 0,
-     "games": 5,
-     "cleared": false
-    },
-    "level8": {
-     "wins": 0,
-     "games": 5,
-     "cleared": false
-    },
-    "level9": {
-     "wins": 1,
-     "games": 5,
-     "cleared": false
-    },
-    "level10": {
-     "wins": 1,
-     "games": 5,
-     "cleared": false
-    }
-   },
-   "levels_cleared": 5,
-   "submissions": 1,
-   "model": "hf:HYUKKKK/tetris-battle",
-   "model_id": "bc669f41d721",
-   "link": "https://huggingface.co/HYUKKKK/tetris-battle/tree/bc669f41d7219a20308dfa4a59767a7edde0d58f",
-   "onnx_url": "https://huggingface.co/HYUKKKK/tetris-battle/resolve/bc669f41d7219a20308dfa4a59767a7edde0d58f/model.onnx",
-   "ms_per_decision": 10.8,
-   "games": [
-    {
-     "id": "pvp_bc669f41d721_bc669f41d721_s2268397",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 250.8,
-     "at": "2026-12-13 00:15:03"
-    },
-    {
-     "id": "pvp_bc669f41d721_bc669f41d721_s2964418",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 254.2,
-     "at": "2026-12-13 00:14:59"
-    },
-    {
-     "id": "pvp_bc669f41d721_bc669f41d721_s2883830",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 209.6,
-     "at": "2026-12-13 00:14:48"
-    },
-    {
-     "id": "pvp_2a4e7045c957_bc669f41d721_s2723296",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 175.3,
-     "at": "2026-12-13 00:10:44"
-    },
-    {
-     "id": "pvp_2a4e7045c957_bc669f41d721_s2149264",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 27.9,
-     "at": "2026-12-13 00:09:53"
-    },
-    {
-     "id": "pvp_2a4e7045c957_bc669f41d721_s2844630",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 76.5,
-     "at": "2026-12-13 00:09:44"
-    },
-    {
-     "id": "pvp_bc669f41d721_fd46655d9d3f_s2953555",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 165.6,
-     "at": "2026-12-12 19:17:25"
-    },
-    {
-     "id": "pvp_bc669f41d721_fd46655d9d3f_s2363063",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 44.3,
-     "at": "2026-12-12 19:17:09"
-    },
-    {
-     "id": "pvp_bc669f41d721_fd46655d9d3f_s2354236",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 116.8,
-     "at": "2026-12-12 19:17:08"
-    },
-    {
-     "id": "pvp_bc669f41d721_f2daf2113496_s2923092",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 54.4,
-     "at": "2026-12-12 19:17:03"
-    },
-    {
-     "id": "pvp_bc669f41d721_f2daf2113496_s2486926",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 83.2,
-     "at": "2026-12-12 19:16:59"
-    },
-    {
-     "id": "pvp_bc669f41d721_eb131a745088_s2925292",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 84.3,
-     "at": "2026-12-12 19:16:50"
-    },
-    {
-     "id": "pvp_bc669f41d721_f2daf2113496_s2378800",
-     "opp": "GAMECHANGER",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 48.0,
-     "at": "2026-12-12 19:16:42"
-    },
-    {
-     "id": "pvp_bc669f41d721_eb131a745088_s2910183",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 55.0,
-     "at": "2026-12-12 19:16:42"
-    },
-    {
-     "id": "pvp_bc669f41d721_eb131a745088_s2431960",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 36.8,
-     "at": "2026-12-12 19:16:29"
-    },
-    {
-     "id": "pvp_bc669f41d721_ea43207aa4eb_s2901964",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 60.8,
-     "at": "2026-12-12 19:16:23"
-    },
-    {
-     "id": "pvp_bc669f41d721_ea43207aa4eb_s2669101",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 47.6,
-     "at": "2026-12-12 19:16:23"
-    },
-    {
-     "id": "pvp_bc669f41d721_ea43207aa4eb_s2538310",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 38.0,
-     "at": "2026-12-12 19:16:21"
-    },
-    {
-     "id": "pvp_bc669f41d721_de3ad3c57701_s2401559",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 84.8,
-     "at": "2026-12-12 19:16:16"
-    },
-    {
-     "id": "pvp_bc669f41d721_de3ad3c57701_s2703258",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 62.2,
-     "at": "2026-12-12 19:16:05"
-    },
-    {
-     "id": "level_bc669f41d721_level1_s1001",
-     "opp": "level1",
-     "kind": "level",
-     "result": "W",
-     "sec": 69.3,
-     "at": "2026-12-12 19:02:41",
-     "of": "4/5"
-    },
-    {
-     "id": "level_bc669f41d721_level2_s1004",
-     "opp": "level2",
-     "kind": "level",
-     "result": "W",
-     "sec": 77.8,
-     "at": "2026-12-12 19:03:22",
-     "of": "5/5"
-    },
-    {
-     "id": "level_bc669f41d721_level3_s1005",
-     "opp": "level3",
-     "kind": "level",
-     "result": "W",
-     "sec": 77.1,
-     "at": "2026-12-12 19:03:52",
-     "of": "5/5"
-    },
-    {
-     "id": "level_bc669f41d721_level4_s1005",
-     "opp": "level4",
-     "kind": "level",
-     "result": "W",
-     "sec": 60.8,
-     "at": "2026-12-12 19:04:06",
-     "of": "5/5"
-    },
-    {
-     "id": "level_bc669f41d721_level5_s1001",
-     "opp": "level5",
-     "kind": "level",
-     "result": "W",
-     "sec": 70.9,
-     "at": "2026-12-12 19:04:20",
-     "of": "4/5"
-    },
-    {
-     "id": "level_bc669f41d721_level6_s1002",
-     "opp": "level6",
-     "kind": "level",
-     "result": "W",
-     "sec": 52.0,
-     "at": "2026-12-12 19:04:50",
-     "of": "2/5"
-    },
-    {
-     "id": "level_bc669f41d721_level7_s1002",
-     "opp": "level7",
-     "kind": "level",
-     "result": "L",
-     "sec": 80.5,
-     "at": "2026-12-12 19:05:18",
-     "of": "0/5"
-    },
-    {
-     "id": "level_bc669f41d721_level8_s1003",
-     "opp": "level8",
-     "kind": "level",
-     "result": "L",
-     "sec": 193.6,
-     "at": "2026-12-12 19:06:42",
-     "of": "0/5"
-    },
-    {
-     "id": "level_bc669f41d721_level9_s1003",
-     "opp": "level9",
-     "kind": "level",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-12 19:08:47",
-     "of": "1/5"
-    },
-    {
-     "id": "level_bc669f41d721_level10_s1002",
-     "opp": "level10",
-     "kind": "level",
-     "result": "W",
-     "sec": 300.0,
-     "at": "2026-12-12 19:09:57",
-     "of": "1/5"
-    }
-   ],
-   "rank": 12
-  },
-  {
    "student_id": "202201150",
    "nickname": "Nashiiii",
    "elo": 1449,
@@ -4503,7 +4183,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 14
+   "rank": 13
   },
   {
    "student_id": "202203351",
@@ -4823,7 +4503,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 15
+   "rank": 14
   },
   {
    "student_id": "202503069",
@@ -5143,7 +4823,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 16
+   "rank": 15
   },
   {
    "student_id": "202501572",
@@ -5463,7 +5143,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 17
+   "rank": 16
   },
   {
    "student_id": "202503826",
@@ -5783,7 +5463,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 18
+   "rank": 17
   },
   {
    "student_id": "202504095",
@@ -6103,7 +5783,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 19
+   "rank": 18
   },
   {
    "student_id": "202500303",
@@ -6423,7 +6103,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 20
+   "rank": 19
   },
   {
    "student_id": "202503265",
@@ -6743,7 +6423,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 21
+   "rank": 20
   },
   {
    "student_id": "202200498",
@@ -7063,7 +6743,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 22
+   "rank": 21
   },
   {
    "student_id": "202500639",
@@ -7383,7 +7063,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 23
+   "rank": 22
   },
   {
    "student_id": "202302469",
@@ -7703,7 +7383,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 24
+   "rank": 23
   },
   {
    "student_id": "2025122",
@@ -8023,7 +7703,7 @@
      "of": "0/5"
     }
    ],
-   "rank": 25
+   "rank": 24
   }
  ],
  "levels": [
