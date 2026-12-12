@@ -210,6 +210,47 @@
    ]
   },
   {
+   "id": "exla-ai/offstage-macos-agent-9b-mlx-8bit",
+   "added": "2026-12-11",
+   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Tongyi-MAI/MAI-Gym-9B"
+   ],
+   "method": "r=16 학습(frozen ViT), BF16 merge 후 8-bit MLX 양자화"
+  },
+  {
+   "id": "exla-ai/offstage-macos-cua-v2-8b-mlx-8bit",
+   "added": "2026-12-11",
+   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "mPLUG/GUI-Owl-1.5-8B-Instruct"
+   ],
+   "method": "LoRA SFT(r=16, alpha=32) 후 fuse, 8-bit MLX"
+  },
+  {
+   "id": "exla-ai/offstage-macos-ground-v2-4b-mlx-8bit",
+   "added": "2026-12-11",
+   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "mPLUG/GUI-Owl-1.5-4B-Instruct"
+   ],
+   "method": "LoRA SFT(r=16, alpha=32) 후 fuse, 8-bit MLX"
+  },
+  {
    "id": "google/gemma-3-12b-it",
    "added": "2026-11-01",
    "source": "https://openrouter.ai/google/gemma-3-12b-it",
@@ -644,6 +685,21 @@
    ],
    "kind": "official",
    "method": "9.8T tokens pretraining(synthetic 포함) + SFT + iterative DPO"
+  },
+  {
+   "id": "microsoft/Sico-GUI-4B",
+   "added": "2026-12-11",
+   "source": "trending https://huggingface.co/microsoft/Sico-GUI-4B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-4B"
+   ],
+   "method": "LoRA SFT(rank 16, α 32) 7라운드, Data–Model Co-Evolution"
   },
   {
    "id": "Mincofficial/Minico-M1-1105",
