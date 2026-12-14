@@ -210,47 +210,6 @@
    ]
   },
   {
-   "id": "exla-ai/offstage-macos-agent-9b-mlx-8bit",
-   "added": "2026-12-11",
-   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
-   "settings": [
-    "think-off",
-    "think-on"
-   ],
-   "think_end_token": "</think>",
-   "kind": "finetune",
-   "parents": [
-    "Tongyi-MAI/MAI-Gym-9B"
-   ],
-   "method": "r=16 학습(frozen ViT), BF16 merge 후 8-bit MLX 양자화"
-  },
-  {
-   "id": "exla-ai/offstage-macos-cua-v2-8b-mlx-8bit",
-   "added": "2026-12-11",
-   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
-   "settings": [
-    "think-off"
-   ],
-   "kind": "finetune",
-   "parents": [
-    "mPLUG/GUI-Owl-1.5-8B-Instruct"
-   ],
-   "method": "LoRA SFT(r=16, alpha=32) 후 fuse, 8-bit MLX"
-  },
-  {
-   "id": "exla-ai/offstage-macos-ground-v2-4b-mlx-8bit",
-   "added": "2026-12-11",
-   "source": "https://offstage.cloud/blog/open-weight-macos-cua-2026",
-   "settings": [
-    "think-off"
-   ],
-   "kind": "finetune",
-   "parents": [
-    "mPLUG/GUI-Owl-1.5-4B-Instruct"
-   ],
-   "method": "LoRA SFT(r=16, alpha=32) 후 fuse, 8-bit MLX"
-  },
-  {
    "id": "google/gemma-3-12b-it",
    "added": "2026-11-01",
    "source": "https://openrouter.ai/google/gemma-3-12b-it",
