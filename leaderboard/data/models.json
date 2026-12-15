@@ -646,6 +646,21 @@
    "method": "9.8T tokens pretraining(synthetic 포함) + SFT + iterative DPO"
   },
   {
+   "id": "microsoft/Sico-GUI-4B",
+   "added": "2026-12-11",
+   "source": "trending https://huggingface.co/microsoft/Sico-GUI-4B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-4B"
+   ],
+   "method": "LoRA SFT(rank 16, α 32) 7라운드, Data–Model Co-Evolution"
+  },
+  {
    "id": "Mincofficial/Minico-M1-1105",
    "added": "2026-11-07",
    "source": "new https://huggingface.co/Mincofficial/Minico-M1-1105",
