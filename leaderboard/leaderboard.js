@@ -1139,6 +1139,18 @@
     else hideTip();
   });
   $('#table').addEventListener('mouseleave', hideTip);
+  // 상단 누적 GPU 시간: 브라우저 기본 title 은 1초쯤 머물러야 떠서 안 뜨는 것처럼 보였다(2026-12-16). 표와 같은 tooltip 을 바로 띄운다
+  $('#status-line').addEventListener('mousemove', (e) => {
+    const g = e.target.closest('.gpu-hours');
+    if (g) showTip(esc(g.dataset.tip), e.clientX, e.clientY);
+    else hideTip();
+  });
+  $('#status-line').addEventListener('mouseleave', hideTip);
+  $('#status-line').addEventListener('focusin', (e) => {
+    const g = e.target.closest('.gpu-hours');
+    if (g) { const r = g.getBoundingClientRect(); showTip(esc(g.dataset.tip), r.left, r.bottom - 10); }
+  });
+  $('#status-line').addEventListener('focusout', hideTip);
 
   // ---------- sample panel ----------
   // 벤치마크 칸을 누르면 오른쪽 패널에 그 모델이 맞힌 문항 하나와 틀린 문항 하나를 보인다(2026-11-07).
@@ -1517,7 +1529,7 @@
     const gpuTip = t('Sum over the {n} runs shown here of eval time × number of GPUs. Retried attempts, weight downloads and runs without a recorded time are not counted, so the actual GPU time is higher.', { n: g.runs.toLocaleString('en-US') });
     // GPU 이름과 시간이 한 줄에 섞여 읽기 어려워(2026-12-16 사용자) GPU 마다 칩으로 나눈다: 이름은 옅게, 시간은 진하게
     const chips = g.byGpu.map(([k, h]) => `<span class="gpu-chip"><span class="gpu-name">${esc(k)}</span> <b>${esc(hours(h))} h</b></span>`).join('');
-    const gpuHtml = g.runs ? `<span class="gpu-line"><span class="gpu-hours" title="${esc(gpuTip)}">${esc(t('{h} GPU·hours of evaluation', { h: hours(g.total) }))}</span>${chips}</span>` : '';
+    const gpuHtml = g.runs ? `<span class="gpu-line"><span class="gpu-hours" tabindex="0" data-tip="${esc(gpuTip)}">${esc(t('{h} GPU·hours of evaluation', { h: hours(g.total) }))}</span>${chips}</span>` : '';
     $('#status-line').innerHTML = esc(text) + gpuHtml;
   }
 
