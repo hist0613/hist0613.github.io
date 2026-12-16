@@ -561,3 +561,6 @@ td.v[data-col]:not([data-col="__avg"]) { cursor: pointer; }
   .lb-sample { top: auto; left: 0; width: auto; height: 82vh; border-left: 0; border-top: 1px solid #e5e7eb; border-radius: 12px 12px 0 0;
     box-shadow: 0 -8px 24px rgba(0, 0, 0, .15); padding-bottom: env(safe-area-inset-bottom, 0px); }
 }
+
+/* 상단 누적 GPU 시간: 마우스를 올리면 계산 방식 */
+.gpu-hours { cursor: help; border-bottom: 1px dotted #9ca3af; }

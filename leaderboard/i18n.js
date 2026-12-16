@@ -280,6 +280,8 @@
 
     // 갱신 시각
     'Last updated {t} KST.': '마지막 갱신 {t} KST.',
+    '{h} GPU·hours of evaluation ({by}).': '평가에 든 GPU 시간 {h} GPU·시간({by}).',
+    'Sum over the {n} runs shown here of eval time × number of GPUs. Retried attempts, weight downloads and runs without a recorded time are not counted, so the actual GPU time is higher.': '여기 보이는 run {n}개의 평가 시간 × GPU 장수를 더한 값입니다. 다시 돌린 시도, weight 받기, 시간 기록이 없는 run 은 들어가지 않아 실제 GPU 시간은 이보다 많습니다.',
     ' Cells marked queued or running are still being evaluated.': ' 대기·평가 중으로 표시된 칸은 아직 평가하고 있습니다.',
     'Could not load leaderboard data: {msg}': 'leaderboard 데이터를 불러오지 못했습니다: {msg}',
 

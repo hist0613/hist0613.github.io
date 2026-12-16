@@ -1510,7 +1510,13 @@
   function statusLine() {
     if (!RES.generated_at || RES.sample) return;
     const at = new Date(RES.generated_at).toLocaleString('en-CA', { timeZone: 'Asia/Seoul', hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
-    $('#status-line').textContent = t('Last updated {t} KST.', { t: at.replace(',', '') }) + ((RES.in_progress || []).length ? t(' Cells marked queued or running are still being evaluated.') : '');
+    const text = t('Last updated {t} KST.', { t: at.replace(',', '') }) + ((RES.in_progress || []).length ? t(' Cells marked queued or running are still being evaluated.') : '');
+    // 누적 GPU 시간(2026-12-16 사용자: 이 leaderboard 를 만드는 데 든 누적 GPU hours)
+    const g = P.gpuHours(RES.runs);
+    const hours = (h) => Math.round(h).toLocaleString('en-US');
+    const gpuText = g.runs ? ' ' + t('{h} GPU·hours of evaluation ({by}).', { h: hours(g.total), by: g.byGpu.map(([k, h]) => `${k} ${hours(h)}`).join(' · ') }) : '';
+    const gpuTip = t('Sum over the {n} runs shown here of eval time × number of GPUs. Retried attempts, weight downloads and runs without a recorded time are not counted, so the actual GPU time is higher.', { n: g.runs.toLocaleString('en-US') });
+    $('#status-line').innerHTML = esc(text) + (gpuText ? `<span class="gpu-hours" title="${esc(gpuTip)}">${esc(gpuText)}</span>` : '');
   }
 
   // 언어 단추: index.html 문구는 i18n.js 가 바꾸고, JS 가 그린 것은 다시 그린다. 고른 언어는 다음 방문에도 쓴다
