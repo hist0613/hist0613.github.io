@@ -136,6 +136,11 @@
     'Weights in {prec}': '{prec} weight',
     'Greedy decoding (runs before 2026-11-05)': 'Greedy decoding (2026-11-05 이전 결과)',
     '{m} models, {r} rows shown': '모델 {m}개, 행 {r}개',
+    '{n} row': '{n}개 행',
+    '{n} rows': '{n}개 행',
+    'Click to show only the rows in this range': '누르면 이 구간의 행만 보입니다',
+    'Click to show all rows again': '누르면 모든 행을 다시 보입니다',
+    'Show all rows again': '모든 행 다시 보기',
     ' (settings grouped under each model; the top row is the best setting by the current sort)': ' (모델마다 설정을 묶었고, 맨 위 행이 지금 정렬 기준으로 가장 좋은 설정입니다)',
 
     // Average 패널

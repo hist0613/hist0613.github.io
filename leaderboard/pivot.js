@@ -260,5 +260,17 @@
     return { scores, stats };
   }
 
-  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE };
+  // 머리글 히스토그램의 구간(2026-12-16). 값 x(이미 화면 눈금으로 바꾼 값)가 [lo, hi] 를 bins 칸으로 나눈 몇 번째 칸인지.
+  // 끝값 hi 는 마지막 칸에 넣는다. 머리글을 누르면 그 칸의 모델만 거르는 데도 같은 규칙을 쓴다
+  const HIST_BINS = 14;
+  function binOf(x, lo, hi, bins = HIST_BINS) {
+    if (x == null || !(hi > lo)) return x == null ? -1 : 0;
+    return Math.max(0, Math.min(bins - 1, Math.floor(((x - lo) / (hi - lo)) * bins)));
+  }
+  function binEdges(i, lo, hi, bins = HIST_BINS) {
+    const w = (hi - lo) / bins;
+    return [lo + i * w, i === bins - 1 ? hi : lo + (i + 1) * w];
+  }
+
+  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE, HIST_BINS, binOf, binEdges };
 })();

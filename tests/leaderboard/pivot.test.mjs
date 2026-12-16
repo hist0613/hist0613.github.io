@@ -298,3 +298,15 @@ test('benchmark with too few anchor rows gets no stats and is left out', () => {
   assert.equal(stats.has('Y'), false);
   assert.equal(scores.get('a').m, 1);
 });
+
+test('histogram bins: edges and membership agree, top value goes to the last bin', () => {
+  assert.equal(P.binOf(0, 0, 1), 0);
+  assert.equal(P.binOf(1, 0, 1), P.HIST_BINS - 1);
+  assert.equal(P.binOf(0.5, 0, 1, 10), 5);
+  const [lo, hi] = P.binEdges(3, 0, 1, 10);
+  assert.ok(Math.abs(lo - 0.3) < 1e-12 && Math.abs(hi - 0.4) < 1e-12);
+  assert.deepEqual(P.binEdges(9, 0, 1, 10)[1], 1);
+  for (const x of [0.29999, 0.3, 0.35, 0.39999]) assert.equal(P.binOf(x, 0, 1, 10), x < 0.3 ? 2 : 3);
+  assert.equal(P.binOf(null, 0, 1), -1);
+  assert.equal(P.binOf(5, 5, 5), 0);
+});

@@ -37,6 +37,8 @@
     summary: 'irt',
     costBench: '__avg',
     costAxis: 'tokens',
+    // 머리글 히스토그램에서 누른 칸(2026-12-16): { col, bin, lo, hi, fit } (lo·hi 는 그 히스토그램의 눈금 끝). 그 칸의 모델만 보인다
+    bin: null,
   };
 
   let META, RES, ROWS, MODELS, SETTING_LABEL, SETTING_ORDER, CELLS;
@@ -303,21 +305,48 @@
   }
 
   // fit: 점수(0~1)가 아닌 값(표준점수)은 보이는 행의 최솟값~최댓값을 범위로 그린다
-  function histogram(st, fit = false) {
-    if (!st) return '<svg width="70" height="16"></svg>';
-    const bins = 14;
+  // 칸에 마우스를 올리면 그 막대가 밝아지고 구간과 모델 수가 뜬다. 누르면 그 구간의 모델만 보인다(2026-12-16, Hugging Face 데이터셋 뷰어처럼)
+  function histRange(st, fit) {
     const lo = state.mode !== 'score' || fit ? scale(st.min.value) : 0;
     const hi = state.mode !== 'score' || fit ? Math.max(scale(st.max.value), lo + 1e-9) : 1;
+    return [lo, hi];
+  }
+  function histogram(st, fit = false, col = '') {
+    if (!st) return '<svg width="70" height="16"></svg>';
+    const bins = P.HIST_BINS;
+    const [lo, hi] = state.bin?.col === col ? [state.bin.lo, state.bin.hi] : histRange(st, fit);
     const counts = new Array(bins).fill(0);
-    for (const x of st.nums) counts[Math.max(0, Math.min(bins - 1, Math.floor(((scale(x) - lo) / (hi - lo)) * bins)))]++;
+    for (const x of st.nums) counts[P.binOf(scale(x), lo, hi, bins)]++;
     const top = Math.max(...counts);
     const w = 70 / bins;
     const color = MODE_HEX[state.mode];
+    const picked = state.bin?.col === col ? state.bin.bin : -1;
     const bars = counts.map((c, i) => {
       const h = c ? Math.max(2, (c / top) * 15) : 0;
-      return `<rect x="${(i * w + 0.5).toFixed(2)}" y="${(16 - h).toFixed(2)}" width="${(w - 1).toFixed(2)}" height="${h.toFixed(2)}" fill="${color}" opacity=".75"/>`;
+      const x = (i * w).toFixed(2);
+      return `<g class="hbin${i === picked ? ' on' : ''}" data-bin="${i}" data-n="${c}"><rect class="hhit" x="${x}" y="0" width="${w.toFixed(2)}" height="16"/>` +
+        `<rect class="hbar" x="${(i * w + 0.5).toFixed(2)}" y="${(16 - h).toFixed(2)}" width="${(w - 1).toFixed(2)}" height="${h.toFixed(2)}" fill="${color}"/></g>`;
     }).join('');
-    return `<svg width="70" height="16" aria-hidden="true"><line x1="0" y1="15.5" x2="70" y2="15.5" stroke="#e5e7eb"/>${bars}</svg>`;
+    return `<svg class="hist" width="70" height="16" data-hist="${esc(col)}" data-lo="${lo}" data-hi="${hi}" data-fit="${fit ? 1 : 0}"><line x1="0" y1="15.5" x2="70" y2="15.5" stroke="#e5e7eb"/>${bars}</svg>`;
+  }
+  // 히스토그램 눈금(점수는 0~1, 시간·token 은 log10) 값을 화면 글자로
+  function fmtEdge(x, fit) {
+    if (fit) return fmtStd(x);
+    if (state.mode !== 'score') return fmt(10 ** x);
+    return fmtScore(x);
+  }
+  // 열의 값(머리글 히스토그램과 같은 값)
+  function colValue(r, id) {
+    if (id === '__irt') return r.irt;
+    if (id === '__std') return r.std;
+    if (id === '__avg') return summaryValue(r);
+    const c = view.cols.find((x) => x.id === id);
+    return c ? cellValue(r, c) : null;
+  }
+  function inPickedBin(r) {
+    const b = state.bin;
+    const v = colValue(r, b.col);
+    return v != null && P.binOf(scale(v), b.lo, b.hi) === b.bin;
   }
 
   // ---------- render ----------
@@ -347,9 +376,12 @@
     } else {
       rows.sort(compare).forEach((r, i) => lines.push({ row: r, rank: i + 1 }));
     }
+    // 고른 칸이 지금 화면에 없는 열이면(요약 값·화면 종류를 바꿈) 거르기를 푼다
+    if (state.bin && !['__irt', '__std', '__avg'].includes(state.bin.col) && !view.cols.some((c) => c.id === state.bin.col)) state.bin = null;
+    if (state.bin && ['__irt', '__std', '__avg'].includes(state.bin.col) && state.bin.col !== '__' + summaryKey()) state.bin = null;
     view.lines = lines;
 
-    // per-column stats over the rows that are visible
+    // per-column stats over the rows that are visible (히스토그램 칸으로 거르기 전: 머리글 히스토그램은 전체 분포를 그대로 보인다)
     const shown = lines.map((l) => l.row);
     view.colStats = {};
     for (const c of view.cols) view.colStats[c.id] = describe(shown.map((r) => ({ value: cellValue(r, c), row: r })));
@@ -358,9 +390,20 @@
     view.colStats.__std = describe(shown.map((r) => ({ value: r.std, row: r })));
     view.colStats.__rank = describe(shown.map((r) => ({ value: r.avgRank, row: r })));
 
+    if (state.bin) {
+      // 고른 칸에 드는 줄만 남긴다. 묶음을 펼친 아래 줄은 위 줄을 따른다
+      let keep = false;
+      view.lines = lines.filter((l) => (l.child ? keep : (keep = inPickedBin(l.row))));
+    }
     $('#table').innerHTML = renderHead() + renderBody();
-    $('#count').textContent = t('{m} models, {r} rows shown', { m: new Set(shown.map((r) => r.model)).size, r: shown.length }) +
+    const vis = view.lines.map((l) => l.row);
+    const countText = t('{m} models, {r} rows shown', { m: new Set(vis.map((r) => r.model)).size, r: vis.length }) +
       (state.group ? t(' (settings grouped under each model; the top row is the best setting by the current sort)') : '');
+    const binChip = state.bin ? (() => {
+      const [a, b] = P.binEdges(state.bin.bin, state.bin.lo, state.bin.hi);
+      return ` <button type="button" class="bin-chip" data-bin-clear title="${esc(t('Show all rows again'))}">${esc(colById(state.bin.col).label)}: ${esc(fmtEdge(a, state.bin.fit))} – ${esc(fmtEdge(b, state.bin.fit))} ✕</button>`;
+    })() : '';
+    $('#count').innerHTML = esc(countText) + binChip;
     placeFrozen();
     syncTopbar();
     updateNav();
@@ -736,7 +779,7 @@
     let last = '<tr>';
     const sk = summaryKey();
     const sumLabel = { irt: t('Std. score (IRT)'), std: t('Std. score (z)'), avg: statLabel }[sk];
-    const sumHist = sk === 'avg' ? histogram(view.colStats.__avg) : histogram(view.colStats['__' + sk], true);
+    const sumHist = sk === 'avg' ? histogram(view.colStats.__avg, false, '__avg') : histogram(view.colStats['__' + sk], true, '__' + sk);
     const sumPick = state.mode === 'score' ? `<select class="sum-pick" data-sum-pick title="${esc(t('Score shown in this column'))}">${[['irt', t('Std. score (IRT)')], ['std', t('Std. score (z)')], ['avg', t('Average')]]
       .map(([v, l]) => `<option value="${v}"${v === sk ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` : `<span class="ch-name">${sumLabel}</span>`;
     last += `<th class="ch first c-avg" data-sort="${sk}" data-col="__${sk}">${sumPick} ${sortArrow(sk)}${sumHist}${pick}</th>`;
@@ -750,7 +793,7 @@
       const name = c.kind === 'leaf' ? leafName()
         : c.kind === 'sum' ? (isBench ? t('Overall') : 'macro') : isBench ? measure : 'macro';
       const grp = c.sub?.group ? `<span class="ch-group">${esc(c.sub.group)}</span>` : '';
-      last += `<th class="ch${c.kind === 'leaf' && c.sub ? ' sub' : ' first'}" data-sort="${esc(c.id)}" data-col="${esc(c.id)}">${grp}<span class="ch-name">${esc(name)} ${sortArrow(c.id)}</span>${histogram(view.colStats[c.id])}</th>`;
+      last += `<th class="ch${c.kind === 'leaf' && c.sub ? ' sub' : ' first'}" data-sort="${esc(c.id)}" data-col="${esc(c.id)}">${grp}<span class="ch-name">${esc(name)} ${sortArrow(c.id)}</span>${histogram(view.colStats[c.id], false, c.id)}</th>`;
     }
     return `<thead>${rows.map((r) => `<tr>${r}</tr>`).join('')}${last}</tr></thead>`;
   }
@@ -1081,6 +1124,16 @@
   }
 
   $('#table').addEventListener('mousemove', (e) => {
+    const hb = e.target.closest('.hbin');
+    if (hb) {
+      const svg = hb.closest('svg');
+      const fit = svg.dataset.fit === '1';
+      const [a, b] = P.binEdges(Number(hb.dataset.bin), Number(svg.dataset.lo), Number(svg.dataset.hi));
+      const on = hb.classList.contains('on');
+      showTip(`<b>${esc(fmtEdge(a, fit))} – ${esc(fmtEdge(b, fit))}</b><br>${esc(t(Number(hb.dataset.n) === 1 ? '{n} row' : '{n} rows', { n: hb.dataset.n }))}` +
+        `<div class="tip-hint">${esc(t(on ? 'Click to show all rows again' : 'Click to show only the rows in this range'))}</div>`, e.clientX, e.clientY);
+      return;
+    }
     const th = e.target.closest('th[data-col]');
     const td = e.target.closest('td[data-col]');
     if (th) showTip(tipForHeader(th), e.clientX, e.clientY);
@@ -1218,6 +1271,17 @@
 
   // ---------- interactions ----------
   $('#table').addEventListener('click', (e) => {
+    const hb = e.target.closest('.hbin');
+    if (hb) {
+      const svg = hb.closest('svg');
+      const bin = Number(hb.dataset.bin);
+      const col = svg.dataset.hist;
+      state.bin = state.bin?.col === col && state.bin.bin === bin ? null
+        : { col, bin, lo: Number(svg.dataset.lo), hi: Number(svg.dataset.hi), fit: svg.dataset.fit === '1' };
+      hideTip();
+      render();
+      return;
+    }
     const cell = e.target.closest('td[data-col]');
     if (cell && cell.dataset.col !== '__avg' && cell.dataset.col !== '__std' && cell.dataset.col !== '__irt') {
       const row = ROWS.find((r) => r.key === cell.closest('tr').dataset.row);
@@ -1273,6 +1337,10 @@
       else state.sort = { key, dir: key === 'model' || key === 'rank' || (state.mode !== 'score' && key !== 'params') ? 1 : -1 };
       render();
     }
+  });
+
+  $('#count').addEventListener('click', (e) => {
+    if (e.target.closest('[data-bin-clear]')) { state.bin = null; render(); }
   });
 
   // 패널 밖을 누르거나 Esc 를 누르면 Average 패널을 닫는다
