@@ -79,7 +79,7 @@
 .lb-filters .lb-group > legend.lb-label { padding: 0 4px; margin: 0 0 0 -4px; font-weight: 600; color: #4b5563; }
 
 /* 검색 문법은 검색칸 바로 아래에 늘 보인다. 그만큼 생기는 두 줄 높이에 맞춰 옆 거르기들도 선택지를 두 줄로 나눈다(2026-12-16 사용자) */
-.lb-search-help { margin: 4px 0 0; }
+.lb-find .lb-search-help { margin: 4px 0 0; }
 /* 보기: 칸 값·행 묶기와 표 사용법을 한 줄에 */
 .lb-view { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 22px; margin: 12px 0 6px; }
 .lb-table-help { margin: 0 0 8px; flex: 1 1 280px; }
