@@ -310,3 +310,14 @@ test('histogram bins: edges and membership agree, top value goes to the last bin
   assert.equal(P.binOf(null, 0, 1), -1);
   assert.equal(P.binOf(5, 5, 5), 0);
 });
+
+test('commonSet: picks the most-finished prefix that maximizes size × complete rows', () => {
+  const done = (b, r) => r.has.includes(b);
+  const rows = [{ has: ['a', 'b', 'c'] }, { has: ['a', 'b', 'c'] }, { has: ['a', 'b'] }, { has: ['a'] }, { has: [] }];
+  // a 4행, b 3행, c 2행: a=1×4, ab=2×3, abc=3×2 → ab
+  assert.deepEqual(P.commonSet(['c', 'a', 'b'], rows, done), ['a', 'b']);
+  assert.deepEqual(P.commonSet(['a'], [], done), []);
+  // 어느 것도 80% 를 못 넘어도 비지 않는다
+  const sparse = [{ has: ['a', 'b'] }, { has: ['a', 'b'] }, { has: ['c'] }, { has: ['c'] }, { has: ['d'] }];
+  assert.ok(P.commonSet(['a', 'b', 'c', 'd'], sparse, done).length > 0);
+});
