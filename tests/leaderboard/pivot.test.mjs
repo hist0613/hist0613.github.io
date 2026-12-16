@@ -309,6 +309,8 @@ test('histogram bins: edges and membership agree, top value goes to the last bin
   for (const x of [0.29999, 0.3, 0.35, 0.39999]) assert.equal(P.binOf(x, 0, 1, 10), x < 0.3 ? 2 : 3);
   assert.equal(P.binOf(null, 0, 1), -1);
   assert.equal(P.binOf(5, 5, 5), 0);
+});
+
 test('commonSet: picks the most-finished prefix that maximizes size × complete rows', () => {
   const done = (b, r) => r.has.includes(b);
   const rows = [{ has: ['a', 'b', 'c'] }, { has: ['a', 'b', 'c'] }, { has: ['a', 'b'] }, { has: ['a'] }, { has: [] }];
