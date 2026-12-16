@@ -59,7 +59,7 @@
   margin-bottom: 4px;
   padding: 0;
 }
-.lb-search { flex: 1 1 300px; min-width: 240px; max-width: 460px; }
+.lb-search { flex: 1 1 300px; min-width: 240px; max-width: 560px; }
 .lb-toolbar { flex-direction: column; align-items: stretch; }
 .lb-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px 20px; }
 /* 모델 찾기 상자: 검색·Thinking·Decoding·크기를 한 상자에 모으고 넓은 화면에서는 한 줄로 둔다 */
@@ -67,15 +67,18 @@
 /* 제목은 상자 테두리 위에 얹어 줄을 따로 쓰지 않는다 */
 .lb-find-title { position: absolute; top: -9px; left: 10px; padding: 0 6px; background: #fff; font-size: 12px; font-weight: 600; color: #374151; line-height: 16px; }
 .lb-find .lb-group { padding-top: 0; }
+.lb-find > .lb-row { column-gap: 14px; }
 /* 거르기는 검색칸 오른쪽에서 두 줄로: Thinking 한 줄, Decoding·크기 한 줄 */
-.lb-filters { flex: 0 1 auto; display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: stretch; }
+.lb-filters { flex: 0 1 auto; display: flex; flex-wrap: wrap; gap: 10px 10px; align-items: stretch; }
 /* 묶음 안 선택지를 두 줄 격자로: Thinking 3열, Decoding 1열, 크기 2열 */
-.lb-filters .lb-group { display: grid; grid-auto-flow: row; gap: 4px 2px; align-content: start; }
+/* 좁은 폭(1,024px 안팎)에서도 검색 문법 설명이 한 줄에 들어가게 묶음 안 간격을 줄인다: 선택지 오른쪽 여백 대신 격자 열 간격 */
+.lb-filters .lb-group { display: grid; grid-auto-flow: row; gap: 4px 10px; align-content: start; }
+.lb-filters .lb-group label { margin-right: 0; }
 .lb-filters #settings-filter { grid-template-columns: repeat(3, auto); }
 .lb-filters #decoding-filter { grid-template-columns: auto; }
 .lb-filters #size-filter { grid-template-columns: repeat(2, auto); }
 /* 거르기 묶음마다 테두리를 둘러 영역을 나눈다. 이름(legend)은 테두리 위에 얹힌다(2026-12-16 사용자: 영역이 명확히 구분되게) */
-.lb-filters .lb-group { border: 1px solid #e5e7eb; border-radius: 6px; background: #fff; padding: 2px 10px 6px; }
+.lb-filters .lb-group { border: 1px solid #e5e7eb; border-radius: 6px; background: #fff; padding: 2px 9px 6px; }
 .lb-filters .lb-group > legend.lb-label { padding: 0 4px; margin: 0 0 0 -4px; font-weight: 600; color: #4b5563; }
 
 /* 검색 문법은 검색칸 바로 아래에 늘 보인다. 그만큼 생기는 두 줄 높이에 맞춰 옆 거르기들도 선택지를 두 줄로 나눈다(2026-12-16 사용자) */
