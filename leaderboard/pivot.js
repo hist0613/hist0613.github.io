@@ -288,5 +288,21 @@
     return order.slice(0, bestK).sort((a, b) => a.i - b.i).map((x) => x.it);
   }
 
-  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE, HIST_BINS, binOf, binEdges, commonSet };
+  // 이 leaderboard 를 만드는 데 든 GPU 시간(2026-12-16). 결과로 남은 run 의 평가 시간 × GPU 장수를 GPU 종류별로 더한다.
+  // 다시 돌린 시도·weight 받기·시간이 없는 run 은 들어가지 않는다
+  const gpuName = (g) => String(g || 'unknown').replace(/^NVIDIA\s+/, '').replace(/^GeForce\s+/, '').replace(/\s+Blackwell Server Edition$/, '');
+  function gpuHours(runs) {
+    const by = new Map();
+    let n = 0;
+    for (const r of runs || []) {
+      if (r.wall_seconds == null) continue;
+      const k = gpuName(r.gpu);
+      by.set(k, (by.get(k) || 0) + (r.wall_seconds * (r.n_gpus || 1)) / 3600);
+      n++;
+    }
+    const byGpu = [...by.entries()].sort((a, b) => b[1] - a[1]);
+    return { total: byGpu.reduce((a, [, h]) => a + h, 0), byGpu, runs: n };
+  }
+
+  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE, HIST_BINS, binOf, binEdges, commonSet, gpuHours };
 })();

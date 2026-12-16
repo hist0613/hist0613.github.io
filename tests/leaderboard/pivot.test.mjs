@@ -321,3 +321,14 @@ test('commonSet: picks the most-finished prefix that maximizes size × complete 
   const sparse = [{ has: ['a', 'b'] }, { has: ['a', 'b'] }, { has: ['c'] }, { has: ['c'] }, { has: ['d'] }];
   assert.ok(P.commonSet(['a', 'b', 'c', 'd'], sparse, done).length > 0);
 });
+
+test('gpuHours: eval time × GPUs by GPU type, short names, runs without time left out', () => {
+  const g = P.gpuHours([
+    { gpu: 'NVIDIA GeForce RTX 4090', wall_seconds: 3600, n_gpus: 2 },
+    { gpu: 'NVIDIA RTX PRO 6000 Blackwell Server Edition', wall_seconds: 1800 },
+    { gpu: 'NVIDIA GeForce RTX 4090', wall_seconds: null },
+  ]);
+  assert.equal(g.runs, 2);
+  assert.deepEqual(g.byGpu, [['RTX 4090', 2], ['RTX PRO 6000', 0.5]]);
+  assert.equal(g.total, 2.5);
+});
