@@ -68,8 +68,12 @@
 .lb-find-title { position: absolute; top: -9px; left: 10px; padding: 0 6px; background: #fff; font-size: 12px; font-weight: 600; color: #374151; line-height: 16px; }
 .lb-find .lb-group { padding-top: 0; }
 /* 거르기는 검색칸 오른쪽에서 두 줄로: Thinking 한 줄, Decoding·크기 한 줄 */
-.lb-filters { flex: 1 1 520px; display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.lb-filters { flex: 1 1 520px; display: flex; flex-wrap: wrap; gap: 10px 12px; align-content: flex-start; }
 .lb-filters #settings-filter { flex: 1 1 100%; }
+/* 거르기 묶음마다 테두리를 둘러 영역을 나눈다. 이름(legend)은 테두리 위에 얹힌다(2026-12-16 사용자: 영역이 명확히 구분되게) */
+.lb-filters .lb-group { border: 1px solid #e5e7eb; border-radius: 6px; background: #fff; padding: 2px 10px 6px; }
+.lb-filters .lb-group > legend.lb-label { padding: 0 4px; margin: 0 0 0 -4px; font-weight: 600; color: #4b5563; }
+.lb-filters #decoding-filter, .lb-filters #size-filter { flex: 1 1 auto; }
 /* 검색 문법은 입력칸을 쓰는 동안만 입력칸 아래에 띄운다(줄을 차지하지 않게) */
 .lb-search { position: relative; }
 .lb-search-help { display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 5; margin: 4px 0 0; padding: 6px 8px;
