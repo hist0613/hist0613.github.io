@@ -58,15 +58,18 @@
             Comma separates patterns. <code>*</code> matches anything, <code>/…/</code> is a regular expression, a leading <code>!</code> excludes.
           </p>
         </div>
-        <fieldset class="lb-group" id="settings-filter">
-          <legend class="lb-label">Thinking</legend>
-        </fieldset>
-        <fieldset class="lb-group" id="decoding-filter">
-          <legend class="lb-label">Decoding</legend>
-        </fieldset>
-        <fieldset class="lb-group" id="size-filter">
-          <legend class="lb-label" data-i18n="size">Size</legend>
-        </fieldset>
+        <!-- Thinking 은 한 줄, Decoding·크기는 다음 줄(2026-12-16 사용자: 한 줄로만 늘어서 어색함) -->
+        <div class="lb-filters">
+          <fieldset class="lb-group" id="settings-filter">
+            <legend class="lb-label">Thinking</legend>
+          </fieldset>
+          <fieldset class="lb-group" id="decoding-filter">
+            <legend class="lb-label">Decoding</legend>
+          </fieldset>
+          <fieldset class="lb-group" id="size-filter">
+            <legend class="lb-label" data-i18n="size">Size</legend>
+          </fieldset>
+        </div>
       </div>
     </div>
 
