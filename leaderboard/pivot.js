@@ -272,5 +272,21 @@
     return [lo + i * w, i === bins - 1 ? hi : lo + (i + 1) * w];
   }
 
-  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE, HIST_BINS, binOf, binEdges };
+  // Score vs. cost 에서 모든 점을 같은 benchmark 로 비교할 묶음 고르기(2026-12-16). 끝낸 행이 많은 것부터 하나씩 더하면서
+  // (묶음 크기 × 묶음을 모두 끝낸 행 수)가 가장 큰 앞부분을 쓴다. 고정 기준(보이는 행의 80%)은 thinking·greedy 행과 평가 중인 모델이
+  // 늘어 어느 benchmark 도 넘지 못해 그래프가 비었다(가장 많이 끝낸 GPQA 도 75%).
+  // items: 후보, rows: 보이는 행, done(item, row): 그 행이 그 후보를 끝냈는가. 반환: 고른 후보(원래 순서)
+  function commonSet(items, rows, done) {
+    const scored = rows.filter((r) => items.some((it) => done(it, r)));
+    if (!scored.length) return [];
+    const order = items.map((it, i) => ({ it, i, n: scored.filter((r) => done(it, r)).length })).filter((x) => x.n).sort((a, b) => b.n - a.n || a.i - b.i);
+    let alive = scored, best = 0, bestK = 0;
+    order.forEach((x, k) => {
+      alive = alive.filter((r) => done(x.it, r));
+      if ((k + 1) * alive.length > best) { best = (k + 1) * alive.length; bestK = k + 1; }
+    });
+    return order.slice(0, bestK).sort((a, b) => a.i - b.i).map((x) => x.it);
+  }
+
+  globalThis.LBPivot = { cells, buildTree, nodeValue, average, belowCoverage, isOfficial, benchesOf, standardScores, STANDARD, NONE, HIST_BINS, binOf, binEdges, commonSet };
 })();

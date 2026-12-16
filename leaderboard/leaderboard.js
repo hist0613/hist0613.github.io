@@ -428,10 +428,9 @@
   const median = (a) => (a.length ? quantile([...a].sort((x, y) => x - y), 0.5) : null);
 
   // score and cost of one row for the chosen benchmark; the average only counts rows evaluated on every benchmark
-  // Average 에 쓸 benchmark: 보이는 행의 80% 이상이 점수를 가진 것. benchmark 가 계속 늘어나므로 "전부 끝낸 행만"은 쓰지 않는다
+  // Average 에 쓸 benchmark: 모든 점을 같은 benchmark 로 비교할 묶음(P.commonSet). benchmark 가 계속 늘어나므로 "전부 끝낸 행만"은 쓰지 않는다
   function avgBenchmarks(rows) {
-    const scored = rows.filter((r) => checkedBenchmarks().some((b) => r.runs[b.id]?.score != null));
-    return checkedBenchmarks().filter((b) => scored.length && scored.filter((r) => r.runs[b.id]?.score != null).length >= 0.8 * scored.length);
+    return P.commonSet(checkedBenchmarks(), rows, (b, r) => r.runs[b.id]?.score != null);
   }
 
   // 차트에 고를 수 있는 칸: 지금 표에 보이는 묶음·benchmark·subtask 칸. 이름은 위 묶음부터 ▸ 로 잇는다
@@ -446,15 +445,14 @@
     return out;
   }
 
-  // 묶음 칸을 고르면 Average 처럼 보이는 행의 80% 이상이 끝낸 바로 아래 칸만 쓴다. 칸 하나(benchmark·subtask)면 그 칸 그대로다
+  // 묶음 칸을 고르면 Average 처럼 바로 아래 칸 중 공통으로 비교할 묶음(P.commonSet)만 쓴다. 칸 하나(benchmark·subtask)면 그 칸 그대로다
   function costParts(node, rows) {
     if (node.leaf || P.isOfficial(node)) return { parts: [node], all: 1 };
     const kids = node.calc || node.children;
     const opts = { cannot: state.cannot };
     // 이미지를 못 받는 모델의 0점 채움은 끝낸 것으로 세지 않는다
     const done = (k, r) => { const v = P.nodeValue(k, r, 'score', opts); return v.value != null && !v.partial && !v.cannot; };
-    const scored = rows.filter((r) => kids.some((k) => done(k, r)));
-    return { parts: kids.filter((k) => scored.length && scored.filter((r) => done(k, r)).length >= 0.8 * scored.length), all: kids.length };
+    return { parts: P.commonSet(kids, rows, done), all: kids.length };
   }
 
   // 고른 칸들의 점수 평균과 비용. 칸을 하나라도 못 끝낸 행은 뺀다
@@ -532,7 +530,7 @@
     let lead = '';
     if (benchId === '__avg') {
       lead = t('Plotted: the average of {a} of the {n} benchmarks checked for Average in the table ({list}).', { a: view.avgSet.length, n: state.avgChecked.size, list: view.avgSet.map((b) => b.name).join(', ') });
-      note.push(t("The table's Average uses every checked benchmark and marks missing ones with *. Here only the benchmarks that at least 80% of the rows in view have finished are used, and only rows that have all of them, so every point is compared on the same benchmarks."));
+      note.push(t("The table's Average uses every checked benchmark and marks missing ones with *. Here every point is compared on the same benchmarks: adding benchmarks from the most finished down, the set that maximizes (benchmarks × rows that have all of them) is used, and only those rows are plotted."));
     }
     if (benchId !== '__avg') {
       const o = view.costNodes.get(benchId);
@@ -543,7 +541,7 @@
         const cp = view.costParts;
         lead = t('Plotted: {label} from the table, the macro average of {p} of its {all} columns ({list}{more}).', { label: o.label, p: cp.parts.length, all: cp.all,
           list: cp.parts.slice(0, 8).map((k) => k.label).join(', '), more: cp.parts.length > 8 ? t(' and {n} more', { n: cp.parts.length - 8 }) : '' });
-        note.push(t('As with Average, only the columns that at least 80% of the rows in view have finished are used, and only rows that have all of them.'));
+        note.push(t('As with Average, the columns are chosen to maximize (columns × rows that have all of them), and only those rows are plotted.'));
       }
       if (axis === 'time' && bs.some((b) => !b.whole)) note.push(t('Eval time is measured per whole benchmark, so this group, which holds only part of a benchmark, has no eval time.'));
       if (axis === 'tokens' && !single) note.push(t('Tokens are generated tokens per item, averaged the same way.'));
