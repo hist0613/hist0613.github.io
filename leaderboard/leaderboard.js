@@ -1514,9 +1514,11 @@
     // 누적 GPU 시간(2026-12-16 사용자: 이 leaderboard 를 만드는 데 든 누적 GPU hours)
     const g = P.gpuHours(RES.runs);
     const hours = (h) => Math.round(h).toLocaleString('en-US');
-    const gpuText = g.runs ? ' ' + t('{h} GPU·hours of evaluation ({by}).', { h: hours(g.total), by: g.byGpu.map(([k, h]) => `${k} ${hours(h)}`).join(' · ') }) : '';
     const gpuTip = t('Sum over the {n} runs shown here of eval time × number of GPUs. Retried attempts, weight downloads and runs without a recorded time are not counted, so the actual GPU time is higher.', { n: g.runs.toLocaleString('en-US') });
-    $('#status-line').innerHTML = esc(text) + (gpuText ? `<span class="gpu-hours" title="${esc(gpuTip)}">${esc(gpuText)}</span>` : '');
+    // GPU 이름과 시간이 한 줄에 섞여 읽기 어려워(2026-12-16 사용자) GPU 마다 칩으로 나눈다: 이름은 옅게, 시간은 진하게
+    const chips = g.byGpu.map(([k, h]) => `<span class="gpu-chip"><span class="gpu-name">${esc(k)}</span> <b>${esc(hours(h))} h</b></span>`).join('');
+    const gpuHtml = g.runs ? `<span class="gpu-line"><span class="gpu-hours" title="${esc(gpuTip)}">${esc(t('{h} GPU·hours of evaluation', { h: hours(g.total) }))}</span>${chips}</span>` : '';
+    $('#status-line').innerHTML = esc(text) + gpuHtml;
   }
 
   // 언어 단추: index.html 문구는 i18n.js 가 바꾸고, JS 가 그린 것은 다시 그린다. 고른 언어는 다음 방문에도 쓴다
