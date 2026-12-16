@@ -46,32 +46,31 @@
     <p class="lb-status" id="status-line"></p>
     <p class="lb-sample" id="sample-note" hidden data-i18n="sample_note">These numbers are placeholder data for building the page. They are not evaluation results.</p>
 
-    <!-- 찾기(어떤 행을 볼지)와 보기(칸에 무엇을 보일지)를 줄로 나눈다 -->
-    <div class="lb-toolbar">
-      <div class="lb-row lb-row-search">
-        <label class="lb-search">
-          <span class="lb-label" data-i18n="model">Model</span>
+    <!-- 찾기(어떤 행을 볼지)는 한 상자에 모아 넓은 화면에서 한 줄로, 보기(칸에 무엇을 보일지)는 그 아래 한 줄에 표 사용법과 같이 둔다(2026-12-16) -->
+    <div class="lb-find" role="group" aria-labelledby="find-title">
+      <div class="lb-find-title" id="find-title" data-i18n="find_models">Find models</div>
+      <div class="lb-row">
+        <div class="lb-search">
+          <label class="lb-label" for="q" data-i18n="model">Model</label>
           <input id="q" type="search" autocomplete="off" spellcheck="false" data-i18n-attr="placeholder"
             placeholder="e.g. Qwen/*, *-Instruct, /llama|gemma/, !*-2B">
-        </label>
-        <p class="lb-help lb-search-help" id="search-help" data-i18n="search_help">
-          Comma separates patterns. <code>*</code> matches anything, <code>/…/</code> is a regular expression, a leading <code>!</code> excludes.
-        </p>
-      </div>
-      <div class="lb-row">
-      <fieldset class="lb-group" id="settings-filter">
-        <legend class="lb-label">Thinking</legend>
-      </fieldset>
-      <fieldset class="lb-group" id="decoding-filter">
-        <legend class="lb-label">Decoding</legend>
-      </fieldset>
-      <fieldset class="lb-group" id="size-filter">
-        <legend class="lb-label" data-i18n="size">Size</legend>
-      </fieldset>
+          <p class="lb-help lb-search-help" id="search-help" data-i18n="search_help">
+            Comma separates patterns. <code>*</code> matches anything, <code>/…/</code> is a regular expression, a leading <code>!</code> excludes.
+          </p>
+        </div>
+        <fieldset class="lb-group" id="settings-filter">
+          <legend class="lb-label">Thinking</legend>
+        </fieldset>
+        <fieldset class="lb-group" id="decoding-filter">
+          <legend class="lb-label">Decoding</legend>
+        </fieldset>
+        <fieldset class="lb-group" id="size-filter">
+          <legend class="lb-label" data-i18n="size">Size</legend>
+        </fieldset>
       </div>
     </div>
 
-    <div class="lb-toolbar lb-view">
+    <div class="lb-view">
       <fieldset class="lb-group lb-seg" id="mode">
         <legend class="lb-label" data-i18n="cells_show">Cells show</legend>
         <label><input type="radio" name="mode" value="score" checked><span data-i18n="mode_score">Score</span></label>
@@ -82,9 +81,8 @@
         <legend class="lb-label" data-i18n="rows">Rows</legend>
         <label class="lb-check"><input type="checkbox" id="group-variants" checked><span data-i18n="group_variants">Group settings of the same model</span></label>
       </fieldset>
+      <p class="lb-help lb-table-help" data-i18n="table_help">Click a benchmark name to show its subtasks, a column title to sort, a model name for details.</p>
     </div>
-
-    <p class="lb-help" data-i18n="table_help">Click a benchmark name to show its subtasks, a column title to sort, a model name for details.</p>
 
     <ul class="lb-legend" aria-label="What the cells mean" data-i18n-attr="aria-label">
       <li data-i18n="lg_todo"><span class="lg st-todo"><span class="why">to be added</span></span> not evaluated yet and not in the queue yet</li>
