@@ -303,6 +303,7 @@
     sample_note: '이 숫자는 화면을 만들려고 넣은 가짜 데이터입니다. 평가 결과가 아닙니다.',
     model: '모델',
     search_help: '쉼표로 패턴을 나눕니다. <code>*</code> 는 아무 글자, <code>/…/</code> 는 정규식, 앞에 붙인 <code>!</code> 는 제외입니다.',
+    find_models: '모델 찾기',
     size: '크기',
     cells_show: '칸에 보일 값',
     mode_score: '점수',
