@@ -264,6 +264,15 @@
 .ch .ch-group { display: block; font-size: 10px; color: #9ca3af; }
 .ch.sub .ch-name { max-width: 90px; }
 .ch svg { display: block; margin: 3px 0 0 auto; }
+/* 머리글 히스토그램 칸: 올리면 막대가 밝아지고, 누른 칸은 진하게 */
+.ch svg.hist .hhit { fill: transparent; }
+.ch svg.hist .hbar { opacity: .75; }
+.ch svg.hist .hbin:hover .hhit { fill: rgba(37, 99, 235, .08); }
+.ch svg.hist .hbin:hover .hbar { opacity: .35; }
+.ch svg.hist .hbin.on .hbar { opacity: 1; }
+.ch svg.hist .hbin.on .hhit { fill: rgba(37, 99, 235, .14); }
+.bin-chip { margin-left: 8px; font: inherit; font-size: 12px; padding: 1px 8px; border: 1px solid #bfdbfe; border-radius: 999px; background: #eff6ff; color: #1d4ed8; cursor: pointer; }
+.bin-chip:hover { background: #dbeafe; }
 .ch .arrow { color: #2563eb; }
 .ch:hover .ch-name { color: #111827; }
 .ch-stat { text-align: right !important; cursor: pointer; user-select: none; color: #374151; }
