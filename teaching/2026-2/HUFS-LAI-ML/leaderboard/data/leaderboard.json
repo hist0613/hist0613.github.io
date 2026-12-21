@@ -1,6 +1,6 @@
 {
  "mode": "daily",
- "updated": "2026-12-21 00:19",
+ "updated": "2026-12-22 00:10",
  "schedule": "매일 00:00 (한국시간) 마감",
  "config": {
   "levels": [
@@ -23,7 +23,7 @@
   "slides_url": "https://drive.google.com/file/d/1SIvN81CnWC6S_OlHGLiTpP0jFifiJgQE/view?usp=sharing",
   "notice": "level agent 와 채점 기준은 업데이트될 수 있습니다."
  },
- "total_games": 7742,
+ "total_games": 7977,
  "students": [
   {
    "student_id": "202400837",
@@ -93,6 +93,54 @@
    "ms_per_decision": 8.2,
    "games": [
     {
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2364539",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 94.1,
+     "at": "2026-12-22 00:09:50"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2094950",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.4,
+     "at": "2026-12-22 00:09:38"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2887949",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.8,
+     "at": "2026-12-22 00:09:37"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2609783",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.8,
+     "at": "2026-12-22 00:09:37"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2729424",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 31.9,
+     "at": "2026-12-22 00:09:36"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2554157",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 31.8,
+     "at": "2026-12-22 00:09:34"
+    },
+    {
      "id": "pvp_a9f26185e440_c5d3bed72b0e_s2958695",
      "opp": "Kwon",
      "kind": "pvp",
@@ -115,30 +163,6 @@
      "result": "W",
      "sec": 11.7,
      "at": "2026-12-21 00:17:59"
-    },
-    {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2345970",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 154.2,
-     "at": "2026-12-21 00:14:30"
-    },
-    {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2870780",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 54.2,
-     "at": "2026-12-21 00:14:07"
-    },
-    {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2827980",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 28.3,
-     "at": "2026-12-21 00:14:01"
     },
     {
      "id": "pvp_997c509c34cc_c5d3bed72b0e_s2569492",
@@ -227,30 +251,6 @@
      "result": "W",
      "sec": 9.4,
      "at": "2026-12-19 19:11:06"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_c5d3bed72b0e_s2752155",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 14.6,
-     "at": "2026-12-19 19:11:02"
-    },
-    {
-     "id": "pvp_a9778572609e_c5d3bed72b0e_s2237795",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 184.0,
-     "at": "2026-12-18 19:17:47"
-    },
-    {
-     "id": "pvp_a9778572609e_c5d3bed72b0e_s2555014",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 149.2,
-     "at": "2026-12-18 19:17:25"
     },
     {
      "id": "level_c5d3bed72b0e_level1_s1002",
@@ -348,7 +348,7 @@
   {
    "student_id": "202002112",
    "nickname": "Peacesign",
-   "elo": 2575,
+   "elo": 2577,
    "wins": 63,
    "losses": 6,
    "draws": 0,
@@ -413,6 +413,54 @@
    "ms_per_decision": 0.9,
    "games": [
     {
+     "id": "pvp_a9dbd0080dce_df89b1f75e03_s2199423",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 116.9,
+     "at": "2026-12-22 00:08:54"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_df89b1f75e03_s2430209",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 140.6,
+     "at": "2026-12-22 00:08:51"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_e7ec5dfcab95_s2525760",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 8.5,
+     "at": "2026-12-22 00:08:50"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_e7ec5dfcab95_s2563563",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.8,
+     "at": "2026-12-22 00:08:48"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_e7ec5dfcab95_s2832632",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.9,
+     "at": "2026-12-22 00:08:46"
+    },
+    {
+     "id": "pvp_a9dbd0080dce_df89b1f75e03_s2866045",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 19.4,
+     "at": "2026-12-22 00:08:37"
+    },
+    {
      "id": "pvp_a9dbd0080dce_a9f26185e440_s2980665",
      "opp": "Kwon",
      "kind": "pvp",
@@ -435,30 +483,6 @@
      "result": "W",
      "sec": 50.9,
      "at": "2026-12-21 00:17:09"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9dbd0080dce_s2580800",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 117.7,
-     "at": "2026-12-21 00:13:21"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9dbd0080dce_s2145896",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 47.0,
-     "at": "2026-12-21 00:13:21"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9dbd0080dce_s2129580",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 50.8,
-     "at": "2026-12-21 00:13:15"
     },
     {
      "id": "pvp_997c509c34cc_a9dbd0080dce_s2530125",
@@ -547,30 +571,6 @@
      "result": "W",
      "sec": 21.1,
      "at": "2026-12-19 19:10:46"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_a9dbd0080dce_s2152905",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 12.4,
-     "at": "2026-12-19 19:10:40"
-    },
-    {
-     "id": "pvp_a9778572609e_a9dbd0080dce_s2351773",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 238.9,
-     "at": "2026-12-18 19:15:49"
-    },
-    {
-     "id": "pvp_a9778572609e_a9dbd0080dce_s2762728",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 193.2,
-     "at": "2026-12-18 19:15:41"
     },
     {
      "id": "level_a9dbd0080dce_level1_s1003",
@@ -668,9 +668,9 @@
   {
    "student_id": "202401193",
    "nickname": "RR",
-   "elo": 2539,
-   "wins": 66,
-   "losses": 3,
+   "elo": 2510,
+   "wins": 65,
+   "losses": 4,
    "draws": 0,
    "levels": {
     "level1": {
@@ -733,6 +733,54 @@
    "ms_per_decision": 2.5,
    "games": [
     {
+     "id": "pvp_9256b0c07fd3_e7ec5dfcab95_s2362074",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.5,
+     "at": "2026-12-22 00:07:51"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_e7ec5dfcab95_s2486237",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.5,
+     "at": "2026-12-22 00:07:51"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_df89b1f75e03_s2392787",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 111.7,
+     "at": "2026-12-22 00:07:51"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_df89b1f75e03_s2549399",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 73.5,
+     "at": "2026-12-22 00:07:49"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_e7ec5dfcab95_s2383073",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.5,
+     "at": "2026-12-22 00:07:49"
+    },
+    {
+     "id": "pvp_9256b0c07fd3_df89b1f75e03_s2257791",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 63.4,
+     "at": "2026-12-22 00:07:49"
+    },
+    {
      "id": "pvp_9256b0c07fd3_a9f26185e440_s2969777",
      "opp": "Kwon",
      "kind": "pvp",
@@ -755,30 +803,6 @@
      "result": "W",
      "sec": 11.6,
      "at": "2026-12-21 00:15:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_9256b0c07fd3_s2615264",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 49.1,
-     "at": "2026-12-21 00:12:42"
-    },
-    {
-     "id": "pvp_4f8e99071d26_9256b0c07fd3_s2961884",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 35.7,
-     "at": "2026-12-21 00:12:37"
-    },
-    {
-     "id": "pvp_4f8e99071d26_9256b0c07fd3_s2064539",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 16.1,
-     "at": "2026-12-21 00:12:32"
     },
     {
      "id": "pvp_9256b0c07fd3_997c509c34cc_s2889233",
@@ -867,30 +891,6 @@
      "result": "W",
      "sec": 18.0,
      "at": "2026-12-19 19:10:17"
-    },
-    {
-     "id": "pvp_9256b0c07fd3_99fda6d9bca2_s2175412",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 13.7,
-     "at": "2026-12-19 19:10:16"
-    },
-    {
-     "id": "pvp_9256b0c07fd3_a9778572609e_s2433884",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 175.2,
-     "at": "2026-12-18 19:14:03"
-    },
-    {
-     "id": "pvp_9256b0c07fd3_a9778572609e_s2176176",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 158.5,
-     "at": "2026-12-18 19:13:53"
     },
     {
      "id": "level_9256b0c07fd3_level1_s1005",
@@ -988,7 +988,7 @@
   {
    "student_id": "202303594",
    "nickname": "hs",
-   "elo": 2417,
+   "elo": 2423,
    "wins": 60,
    "losses": 9,
    "draws": 0,
@@ -1053,6 +1053,54 @@
    "ms_per_decision": 11.4,
    "games": [
     {
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2652912",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 130.2,
+     "at": "2026-12-22 00:10:12"
+    },
+    {
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2842620",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.6,
+     "at": "2026-12-22 00:09:58"
+    },
+    {
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2151880",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.7,
+     "at": "2026-12-22 00:09:55"
+    },
+    {
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2740054",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 54.0,
+     "at": "2026-12-22 00:09:53"
+    },
+    {
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2158428",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 8.7,
+     "at": "2026-12-22 00:09:53"
+    },
+    {
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2132062",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 36.2,
+     "at": "2026-12-22 00:09:49"
+    },
+    {
      "id": "pvp_a9f26185e440_de03a28a7dce_s2189533",
      "opp": "Kwon",
      "kind": "pvp",
@@ -1075,30 +1123,6 @@
      "result": "W",
      "sec": 12.4,
      "at": "2026-12-21 00:18:16"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2561336",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 129.0,
-     "at": "2026-12-21 00:14:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2252937",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 102.3,
-     "at": "2026-12-21 00:14:37"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2342107",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 86.3,
-     "at": "2026-12-21 00:14:25"
     },
     {
      "id": "pvp_997c509c34cc_de03a28a7dce_s2901849",
@@ -1187,30 +1211,6 @@
      "result": "W",
      "sec": 45.9,
      "at": "2026-12-20 00:34:01"
-    },
-    {
-     "id": "pvp_c5d3bed72b0e_de03a28a7dce_s2264429",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 45.4,
-     "at": "2026-12-20 00:33:25"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_de03a28a7dce_s2074824",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 35.5,
-     "at": "2026-12-20 00:33:03"
-    },
-    {
-     "id": "pvp_bfd90fa7341a_de03a28a7dce_s2332709",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 42.7,
-     "at": "2026-12-20 00:32:59"
     },
     {
      "id": "level_de03a28a7dce_level1_s1003",
@@ -1308,7 +1308,7 @@
   {
    "student_id": "202401743",
    "nickname": "TETRIS___________________",
-   "elo": 2292,
+   "elo": 2301,
    "wins": 57,
    "losses": 12,
    "draws": 0,
@@ -1370,8 +1370,56 @@
    "model_id": "a9778572609e",
    "link": "https://huggingface.co/popododo1/tetris-battle/tree/a9778572609e40d58e9167b8d515c168358eeda2",
    "onnx_url": "https://huggingface.co/popododo1/tetris-battle/resolve/a9778572609e40d58e9167b8d515c168358eeda2/model.onnx",
-   "ms_per_decision": 14.0,
+   "ms_per_decision": 13.9,
    "games": [
+    {
+     "id": "pvp_a9778572609e_df89b1f75e03_s2189952",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 150.6,
+     "at": "2026-12-22 00:09:04"
+    },
+    {
+     "id": "pvp_a9778572609e_df89b1f75e03_s2777318",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 72.2,
+     "at": "2026-12-22 00:08:43"
+    },
+    {
+     "id": "pvp_a9778572609e_df89b1f75e03_s2326440",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 65.7,
+     "at": "2026-12-22 00:08:42"
+    },
+    {
+     "id": "pvp_a9778572609e_e7ec5dfcab95_s2056808",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.4,
+     "at": "2026-12-22 00:08:35"
+    },
+    {
+     "id": "pvp_a9778572609e_e7ec5dfcab95_s2151876",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 12.2,
+     "at": "2026-12-22 00:08:33"
+    },
+    {
+     "id": "pvp_a9778572609e_e7ec5dfcab95_s2578587",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.1,
+     "at": "2026-12-22 00:08:27"
+    },
     {
      "id": "pvp_a9778572609e_a9f26185e440_s2710813",
      "opp": "Kwon",
@@ -1395,30 +1443,6 @@
      "result": "W",
      "sec": 49.5,
      "at": "2026-12-21 00:17:10"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9778572609e_s2326968",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 165.8,
-     "at": "2026-12-21 00:13:54"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9778572609e_s2376888",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 168.8,
-     "at": "2026-12-21 00:13:51"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9778572609e_s2148429",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 31.4,
-     "at": "2026-12-21 00:13:07"
     },
     {
      "id": "pvp_997c509c34cc_a9778572609e_s2769534",
@@ -1507,30 +1531,6 @@
      "result": "W",
      "sec": 24.0,
      "at": "2026-12-19 19:10:44"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_a9778572609e_s2807638",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.8,
-     "at": "2026-12-19 19:10:42"
-    },
-    {
-     "id": "pvp_a9778572609e_fd46655d9d3f_s2154219",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 98.2,
-     "at": "2026-12-18 19:18:59"
-    },
-    {
-     "id": "pvp_a9778572609e_fd46655d9d3f_s2564237",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 126.8,
-     "at": "2026-12-18 19:18:50"
     },
     {
      "id": "level_a9778572609e_level1_s1002",
@@ -1628,7 +1628,7 @@
   {
    "student_id": "202200865",
    "nickname": "justink03",
-   "elo": 2106,
+   "elo": 2115,
    "wins": 50,
    "losses": 19,
    "draws": 0,
@@ -1693,6 +1693,54 @@
    "ms_per_decision": 1.8,
    "games": [
     {
+     "id": "pvp_997c509c34cc_df89b1f75e03_s2250724",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 103.4,
+     "at": "2026-12-22 00:08:01"
+    },
+    {
+     "id": "pvp_997c509c34cc_e7ec5dfcab95_s2169600",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 12.7,
+     "at": "2026-12-22 00:07:58"
+    },
+    {
+     "id": "pvp_997c509c34cc_df89b1f75e03_s2008554",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 70.0,
+     "at": "2026-12-22 00:07:57"
+    },
+    {
+     "id": "pvp_997c509c34cc_e7ec5dfcab95_s2552571",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.1,
+     "at": "2026-12-22 00:07:56"
+    },
+    {
+     "id": "pvp_997c509c34cc_e7ec5dfcab95_s2630451",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.8,
+     "at": "2026-12-22 00:07:55"
+    },
+    {
+     "id": "pvp_997c509c34cc_df89b1f75e03_s2782218",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 17.0,
+     "at": "2026-12-22 00:07:53"
+    },
+    {
      "id": "pvp_997c509c34cc_a9f26185e440_s2142956",
      "opp": "Kwon",
      "kind": "pvp",
@@ -1715,30 +1763,6 @@
      "result": "W",
      "sec": 26.6,
      "at": "2026-12-21 00:15:55"
-    },
-    {
-     "id": "pvp_4f8e99071d26_997c509c34cc_s2816317",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 116.4,
-     "at": "2026-12-21 00:12:49"
-    },
-    {
-     "id": "pvp_4f8e99071d26_997c509c34cc_s2839002",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 54.8,
-     "at": "2026-12-21 00:12:44"
-    },
-    {
-     "id": "pvp_4f8e99071d26_997c509c34cc_s2005736",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 40.5,
-     "at": "2026-12-21 00:12:41"
     },
     {
      "id": "pvp_997c509c34cc_fd46655d9d3f_s2394132",
@@ -1827,30 +1851,6 @@
      "result": "L",
      "sec": 35.1,
      "at": "2026-12-20 19:06:54"
-    },
-    {
-     "id": "pvp_997c509c34cc_bfd90fa7341a_s2512879",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 56.3,
-     "at": "2026-12-20 19:06:53"
-    },
-    {
-     "id": "pvp_997c509c34cc_c5d3bed72b0e_s2845359",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 22.1,
-     "at": "2026-12-20 19:06:47"
-    },
-    {
-     "id": "pvp_997c509c34cc_a9778572609e_s2769534",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 201.7,
-     "at": "2026-12-20 19:06:47"
     },
     {
      "id": "level_997c509c34cc_level1_s1002",
@@ -1948,9 +1948,9 @@
   {
    "student_id": "202101390",
    "nickname": "나는 차은우보단 최승택이 잘생겼더라",
-   "elo": 2030,
-   "wins": 50,
-   "losses": 19,
+   "elo": 2058,
+   "wins": 53,
+   "losses": 16,
    "draws": 0,
    "levels": {
     "level1": {
@@ -1984,14 +1984,14 @@
      "cleared": true
     },
     "level7": {
-     "wins": 4,
+     "wins": 5,
      "games": 5,
      "cleared": true
     },
     "level8": {
-     "wins": 4,
+     "wins": 2,
      "games": 5,
-     "cleared": true
+     "cleared": false
     },
     "level9": {
      "wins": 1,
@@ -1999,268 +1999,268 @@
      "cleared": false
     },
     "level10": {
-     "wins": 1,
+     "wins": 0,
      "games": 5,
      "cleared": false
     }
    },
-   "levels_cleared": 8,
-   "submissions": 8,
+   "levels_cleared": 7,
+   "submissions": 9,
    "model": "hf:Cherricco/tetris-battle-v2",
-   "model_id": "4f8e99071d26",
-   "link": "https://huggingface.co/Cherricco/tetris-battle-v2/tree/4f8e99071d263baff46a66010f8083fd77e98aa4",
-   "onnx_url": "https://huggingface.co/Cherricco/tetris-battle-v2/resolve/4f8e99071d263baff46a66010f8083fd77e98aa4/model.onnx",
+   "model_id": "df89b1f75e03",
+   "link": "https://huggingface.co/Cherricco/tetris-battle-v2/tree/df89b1f75e036e5f4321b35af65d866d42e767db",
+   "onnx_url": "https://huggingface.co/Cherricco/tetris-battle-v2/resolve/df89b1f75e036e5f4321b35af65d866d42e767db/model.onnx",
    "ms_per_decision": 1.0,
    "games": [
     {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2645199",
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2731469",
      "opp": "tksqhsxhqkrdl",
      "kind": "pvp",
      "result": "W",
-     "sec": 38.0,
-     "at": "2026-12-21 00:14:42"
+     "sec": 63.6,
+     "at": "2026-12-22 00:10:17"
     },
     {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2561336",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 129.0,
-     "at": "2026-12-21 00:14:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2990496",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 27.2,
-     "at": "2026-12-21 00:14:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2514788",
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2002650",
      "opp": "tksqhsxhqkrdl",
      "kind": "pvp",
      "result": "W",
-     "sec": 22.8,
-     "at": "2026-12-21 00:14:39"
+     "sec": 56.4,
+     "at": "2026-12-22 00:10:14"
     },
     {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2958250",
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2850315",
      "opp": "tksqhsxhqkrdl",
      "kind": "pvp",
      "result": "W",
-     "sec": 17.9,
-     "at": "2026-12-21 00:14:38"
+     "sec": 37.4,
+     "at": "2026-12-22 00:10:13"
     },
     {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2252937",
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2652912",
      "opp": "hs",
      "kind": "pvp",
      "result": "L",
-     "sec": 102.3,
-     "at": "2026-12-21 00:14:37"
+     "sec": 130.2,
+     "at": "2026-12-22 00:10:12"
     },
     {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2888337",
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2813454",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.7,
+     "at": "2026-12-22 00:10:10"
+    },
+    {
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2069225",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.0,
+     "at": "2026-12-22 00:10:08"
+    },
+    {
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2236445",
      "opp": "wow",
      "kind": "pvp",
      "result": "W",
-     "sec": 26.7,
-     "at": "2026-12-21 00:14:37"
+     "sec": 53.2,
+     "at": "2026-12-22 00:10:08"
     },
     {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2400607",
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2730777",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 3.9,
+     "at": "2026-12-22 00:10:07"
+    },
+    {
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2967069",
      "opp": "wow",
      "kind": "pvp",
      "result": "W",
-     "sec": 26.0,
-     "at": "2026-12-21 00:14:32"
+     "sec": 18.5,
+     "at": "2026-12-22 00:10:03"
     },
     {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2345970",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2898794",
+     "opp": "wow",
      "kind": "pvp",
-     "result": "L",
-     "sec": 154.2,
-     "at": "2026-12-21 00:14:30"
+     "result": "W",
+     "sec": 24.6,
+     "at": "2026-12-22 00:10:00"
     },
     {
-     "id": "pvp_4f8e99071d26_de03a28a7dce_s2342107",
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2740054",
      "opp": "hs",
      "kind": "pvp",
      "result": "L",
-     "sec": 86.3,
-     "at": "2026-12-21 00:14:25"
+     "sec": 54.0,
+     "at": "2026-12-22 00:09:53"
     },
     {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2870780",
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2364539",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 54.2,
-     "at": "2026-12-21 00:14:07"
+     "sec": 94.1,
+     "at": "2026-12-22 00:09:50"
     },
     {
-     "id": "pvp_4f8e99071d26_c5d3bed72b0e_s2827980",
+     "id": "pvp_de03a28a7dce_df89b1f75e03_s2132062",
+     "opp": "hs",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 36.2,
+     "at": "2026-12-22 00:09:49"
+    },
+    {
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2729424",
      "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 28.3,
-     "at": "2026-12-21 00:14:01"
+     "sec": 31.9,
+     "at": "2026-12-22 00:09:36"
     },
     {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2758478",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 36.4,
-     "at": "2026-12-21 00:13:59"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a9778572609e_s2326968",
-     "opp": "TETRIS___________________",
+     "id": "pvp_c5d3bed72b0e_df89b1f75e03_s2554157",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 165.8,
-     "at": "2026-12-21 00:13:54"
+     "sec": 31.8,
+     "at": "2026-12-22 00:09:34"
     },
     {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2585393",
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2853633",
      "opp": "0623",
      "kind": "pvp",
      "result": "W",
-     "sec": 15.5,
-     "at": "2026-12-21 00:13:54"
+     "sec": 31.7,
+     "at": "2026-12-22 00:09:29"
     },
     {
-     "id": "pvp_4f8e99071d26_a9778572609e_s2376888",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 168.8,
-     "at": "2026-12-21 00:13:51"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2384965",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 50.5,
-     "at": "2026-12-21 00:13:50"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2226833",
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2797458",
      "opp": "0623",
      "kind": "pvp",
      "result": "W",
-     "sec": 23.7,
-     "at": "2026-12-21 00:13:49"
+     "sec": 28.8,
+     "at": "2026-12-22 00:09:27"
     },
     {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2540476",
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2152652",
+     "opp": "0623",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 27.9,
+     "at": "2026-12-22 00:09:27"
+    },
+    {
+     "id": "pvp_a9f26185e440_df89b1f75e03_s2481351",
+     "opp": "Kwon",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 108.7,
+     "at": "2026-12-22 00:09:21"
+    },
+    {
+     "id": "pvp_bc669f41d721_df89b1f75e03_s2917369",
      "opp": "나는야테트리스꿈나무",
      "kind": "pvp",
      "result": "W",
-     "sec": 17.4,
-     "at": "2026-12-21 00:13:42"
+     "sec": 56.9,
+     "at": "2026-12-22 00:09:20"
     },
     {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2975609",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 28.5,
-     "at": "2026-12-21 00:13:38"
-    },
-    {
-     "id": "level_4f8e99071d26_level1_s1003",
+     "id": "level_df89b1f75e03_level1_s1003",
      "opp": "level1",
      "kind": "level",
      "result": "W",
-     "sec": 27.6,
-     "at": "2026-12-21 00:02:35",
+     "sec": 23.6,
+     "at": "2026-12-22 00:03:55",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level2_s1003",
+     "id": "level_df89b1f75e03_level2_s1003",
      "opp": "level2",
      "kind": "level",
      "result": "W",
-     "sec": 22.4,
-     "at": "2026-12-21 00:02:36",
+     "sec": 21.8,
+     "at": "2026-12-22 00:03:57",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level3_s1003",
+     "id": "level_df89b1f75e03_level3_s1003",
      "opp": "level3",
      "kind": "level",
      "result": "W",
-     "sec": 23.6,
-     "at": "2026-12-21 00:02:39",
+     "sec": 23.9,
+     "at": "2026-12-22 00:03:59",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level4_s1003",
+     "id": "level_df89b1f75e03_level4_s1003",
      "opp": "level4",
      "kind": "level",
      "result": "W",
-     "sec": 24.8,
-     "at": "2026-12-21 00:02:41",
+     "sec": 21.3,
+     "at": "2026-12-22 00:04:02",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level5_s1002",
+     "id": "level_df89b1f75e03_level5_s1002",
      "opp": "level5",
      "kind": "level",
      "result": "W",
      "sec": 23.4,
-     "at": "2026-12-21 00:02:42",
+     "at": "2026-12-22 00:04:03",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level6_s1001",
+     "id": "level_df89b1f75e03_level6_s1001",
      "opp": "level6",
      "kind": "level",
      "result": "W",
-     "sec": 15.8,
-     "at": "2026-12-21 00:02:46",
+     "sec": 26.1,
+     "at": "2026-12-22 00:04:09",
      "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level7_s1001",
+     "id": "level_df89b1f75e03_level7_s1005",
      "opp": "level7",
      "kind": "level",
      "result": "W",
-     "sec": 20.6,
-     "at": "2026-12-21 00:02:55",
-     "of": "4/5"
+     "sec": 26.1,
+     "at": "2026-12-22 00:04:19",
+     "of": "5/5"
     },
     {
-     "id": "level_4f8e99071d26_level8_s1004",
+     "id": "level_df89b1f75e03_level8_s1001",
      "opp": "level8",
      "kind": "level",
      "result": "W",
-     "sec": 75.2,
-     "at": "2026-12-21 00:03:26",
-     "of": "4/5"
+     "sec": 76.9,
+     "at": "2026-12-22 00:04:37",
+     "of": "2/5"
     },
     {
-     "id": "level_4f8e99071d26_level9_s1001",
+     "id": "level_df89b1f75e03_level9_s1002",
      "opp": "level9",
      "kind": "level",
      "result": "W",
      "sec": 300.0,
-     "at": "2026-12-21 00:04:32",
+     "at": "2026-12-22 00:06:09",
      "of": "1/5"
     },
     {
-     "id": "level_4f8e99071d26_level10_s1001",
+     "id": "level_df89b1f75e03_level10_s1004",
      "opp": "level10",
      "kind": "level",
-     "result": "W",
-     "sec": 269.9,
-     "at": "2026-12-21 00:05:17",
-     "of": "1/5"
+     "result": "L",
+     "sec": 214.3,
+     "at": "2026-12-22 00:06:50",
+     "of": "0/5"
     }
    ],
    "rank": 7
@@ -2268,9 +2268,9 @@
   {
    "student_id": "202202956",
    "nickname": "ISB",
-   "elo": 1994,
-   "wins": 49,
-   "losses": 20,
+   "elo": 1984,
+   "wins": 48,
+   "losses": 21,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2333,6 +2333,54 @@
    "ms_per_decision": 1.6,
    "games": [
     {
+     "id": "pvp_a975091cee01_df89b1f75e03_s2532815",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 97.7,
+     "at": "2026-12-22 00:08:25"
+    },
+    {
+     "id": "pvp_a975091cee01_df89b1f75e03_s2943718",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 79.2,
+     "at": "2026-12-22 00:08:23"
+    },
+    {
+     "id": "pvp_a975091cee01_df89b1f75e03_s2916174",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 72.5,
+     "at": "2026-12-22 00:08:23"
+    },
+    {
+     "id": "pvp_a975091cee01_e7ec5dfcab95_s2838204",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.5,
+     "at": "2026-12-22 00:08:22"
+    },
+    {
+     "id": "pvp_a975091cee01_e7ec5dfcab95_s2092989",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.7,
+     "at": "2026-12-22 00:08:21"
+    },
+    {
+     "id": "pvp_a975091cee01_e7ec5dfcab95_s2972357",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.8,
+     "at": "2026-12-22 00:08:19"
+    },
+    {
      "id": "pvp_a975091cee01_a9f26185e440_s2639808",
      "opp": "Kwon",
      "kind": "pvp",
@@ -2355,30 +2403,6 @@
      "result": "W",
      "sec": 40.2,
      "at": "2026-12-21 00:16:36"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a975091cee01_s2913288",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 103.3,
-     "at": "2026-12-21 00:13:09"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a975091cee01_s2645537",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 91.9,
-     "at": "2026-12-21 00:13:02"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a975091cee01_s2234066",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 55.8,
-     "at": "2026-12-21 00:12:56"
     },
     {
      "id": "pvp_997c509c34cc_a975091cee01_s2526429",
@@ -2467,30 +2491,6 @@
      "result": "W",
      "sec": 15.1,
      "at": "2026-12-19 19:10:33"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_a975091cee01_s2339994",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 21.7,
-     "at": "2026-12-19 19:10:32"
-    },
-    {
-     "id": "pvp_a975091cee01_a9778572609e_s2666075",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 211.8,
-     "at": "2026-12-18 19:15:14"
-    },
-    {
-     "id": "pvp_a975091cee01_a9778572609e_s2600832",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 104.0,
-     "at": "2026-12-18 19:14:38"
     },
     {
      "id": "level_a975091cee01_level1_s1003",
@@ -2588,9 +2588,9 @@
   {
    "student_id": "202501572",
    "nickname": "GAMECHANGER",
-   "elo": 1772,
-   "wins": 42,
-   "losses": 27,
+   "elo": 1759,
+   "wins": 41,
+   "losses": 28,
    "draws": 0,
    "levels": {
     "level1": {
@@ -2653,6 +2653,54 @@
    "ms_per_decision": 10.9,
    "games": [
     {
+     "id": "pvp_0585cfb1f9a9_df89b1f75e03_s2658372",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 39.8,
+     "at": "2026-12-22 00:06:56"
+    },
+    {
+     "id": "pvp_0585cfb1f9a9_e7ec5dfcab95_s2008269",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.3,
+     "at": "2026-12-22 00:06:55"
+    },
+    {
+     "id": "pvp_0585cfb1f9a9_e7ec5dfcab95_s2073873",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.2,
+     "at": "2026-12-22 00:06:54"
+    },
+    {
+     "id": "pvp_0585cfb1f9a9_e7ec5dfcab95_s2411106",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 11.9,
+     "at": "2026-12-22 00:06:54"
+    },
+    {
+     "id": "pvp_0585cfb1f9a9_df89b1f75e03_s2521321",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 40.2,
+     "at": "2026-12-22 00:06:49"
+    },
+    {
+     "id": "pvp_0585cfb1f9a9_df89b1f75e03_s2462765",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 127.9,
+     "at": "2026-12-22 00:06:47"
+    },
+    {
      "id": "pvp_0585cfb1f9a9_a9f26185e440_s2692602",
      "opp": "Kwon",
      "kind": "pvp",
@@ -2675,30 +2723,6 @@
      "result": "L",
      "sec": 56.0,
      "at": "2026-12-21 00:11:17"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_4f8e99071d26_s2800336",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 46.9,
-     "at": "2026-12-21 00:11:02"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_4f8e99071d26_s2559245",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 50.6,
-     "at": "2026-12-21 00:10:56"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_4f8e99071d26_s2843380",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 35.4,
-     "at": "2026-12-21 00:10:53"
     },
     {
      "id": "pvp_0585cfb1f9a9_997c509c34cc_s2125067",
@@ -2787,30 +2811,6 @@
      "result": "L",
      "sec": 36.5,
      "at": "2026-12-20 00:23:02"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_de03a28a7dce_s2181030",
-     "opp": "hs",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 21.7,
-     "at": "2026-12-20 00:22:57"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_c5d3bed72b0e_s2812089",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 23.4,
-     "at": "2026-12-20 00:22:53"
-    },
-    {
-     "id": "pvp_0585cfb1f9a9_c5d3bed72b0e_s2478882",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.2,
-     "at": "2026-12-20 00:22:52"
     },
     {
      "id": "level_0585cfb1f9a9_level1_s1002",
@@ -2908,7 +2908,7 @@
   {
    "student_id": "202401274",
    "nickname": "GTO",
-   "elo": 1678,
+   "elo": 1679,
    "wins": 37,
    "losses": 32,
    "draws": 0,
@@ -2973,6 +2973,54 @@
    "ms_per_decision": 1.3,
    "games": [
     {
+     "id": "pvp_67a7b4ff6246_df89b1f75e03_s2310069",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 69.0,
+     "at": "2026-12-22 00:07:37"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_e7ec5dfcab95_s2425360",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.5,
+     "at": "2026-12-22 00:07:33"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_e7ec5dfcab95_s2575875",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.1,
+     "at": "2026-12-22 00:07:33"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_df89b1f75e03_s2039744",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 57.2,
+     "at": "2026-12-22 00:07:33"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_e7ec5dfcab95_s2467823",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.3,
+     "at": "2026-12-22 00:07:32"
+    },
+    {
+     "id": "pvp_67a7b4ff6246_df89b1f75e03_s2328801",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 19.2,
+     "at": "2026-12-22 00:07:30"
+    },
+    {
      "id": "pvp_67a7b4ff6246_a9f26185e440_s2667261",
      "opp": "Kwon",
      "kind": "pvp",
@@ -2995,30 +3043,6 @@
      "result": "W",
      "sec": 73.8,
      "at": "2026-12-21 00:15:10"
-    },
-    {
-     "id": "pvp_4f8e99071d26_67a7b4ff6246_s2096994",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 41.2,
-     "at": "2026-12-21 00:12:30"
-    },
-    {
-     "id": "pvp_4f8e99071d26_67a7b4ff6246_s2124717",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 14.6,
-     "at": "2026-12-21 00:12:28"
-    },
-    {
-     "id": "pvp_4f8e99071d26_67a7b4ff6246_s2680605",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 22.4,
-     "at": "2026-12-21 00:12:27"
     },
     {
      "id": "pvp_67a7b4ff6246_997c509c34cc_s2771317",
@@ -3107,30 +3131,6 @@
      "result": "W",
      "sec": 34.2,
      "at": "2026-12-19 19:10:08"
-    },
-    {
-     "id": "pvp_67a7b4ff6246_99fda6d9bca2_s2963679",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 21.2,
-     "at": "2026-12-19 19:10:05"
-    },
-    {
-     "id": "pvp_67a7b4ff6246_a9778572609e_s2729961",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 100.5,
-     "at": "2026-12-18 19:12:58"
-    },
-    {
-     "id": "pvp_67a7b4ff6246_a9778572609e_s2035988",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.8,
-     "at": "2026-12-18 19:12:49"
     },
     {
      "id": "level_67a7b4ff6246_level1_s1001",
@@ -3228,7 +3228,7 @@
   {
    "student_id": "202503826",
    "nickname": "Kwon",
-   "elo": 1655,
+   "elo": 1657,
    "wins": 35,
    "losses": 34,
    "draws": 0,
@@ -3290,8 +3290,56 @@
    "model_id": "a9f26185e440",
    "link": "https://huggingface.co/hw0163/my-tetris-v1/tree/a9f26185e4409d6d7dbd0e0ae3b04cc66a4e04af",
    "onnx_url": "https://huggingface.co/hw0163/my-tetris-v1/resolve/a9f26185e4409d6d7dbd0e0ae3b04cc66a4e04af/model.onnx",
-   "ms_per_decision": 13.6,
+   "ms_per_decision": 13.5,
    "games": [
+    {
+     "id": "pvp_a9f26185e440_df89b1f75e03_s2481351",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 108.7,
+     "at": "2026-12-22 00:09:21"
+    },
+    {
+     "id": "pvp_a9f26185e440_e7ec5dfcab95_s2233451",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 7.0,
+     "at": "2026-12-22 00:09:07"
+    },
+    {
+     "id": "pvp_a9f26185e440_e7ec5dfcab95_s2196899",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.5,
+     "at": "2026-12-22 00:09:06"
+    },
+    {
+     "id": "pvp_a9f26185e440_df89b1f75e03_s2975055",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 42.7,
+     "at": "2026-12-22 00:09:05"
+    },
+    {
+     "id": "pvp_a9f26185e440_e7ec5dfcab95_s2832070",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 12.2,
+     "at": "2026-12-22 00:09:04"
+    },
+    {
+     "id": "pvp_a9f26185e440_df89b1f75e03_s2077903",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 31.8,
+     "at": "2026-12-22 00:08:59"
+    },
     {
      "id": "pvp_a9f26185e440_fd46655d9d3f_s2883363",
      "opp": "tksqhsxhqkrdl",
@@ -3405,54 +3453,6 @@
      "at": "2026-12-21 00:18:04"
     },
     {
-     "id": "pvp_a9f26185e440_c5d3bed72b0e_s2179079",
-     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.7,
-     "at": "2026-12-21 00:17:59"
-    },
-    {
-     "id": "pvp_a9f26185e440_bfd90fa7341a_s2458584",
-     "opp": "0623",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 76.5,
-     "at": "2026-12-21 00:17:54"
-    },
-    {
-     "id": "pvp_a9f26185e440_bc669f41d721_s2860522",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 54.7,
-     "at": "2026-12-21 00:17:45"
-    },
-    {
-     "id": "pvp_a9f26185e440_bc669f41d721_s2499101",
-     "opp": "나는야테트리스꿈나무",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 58.3,
-     "at": "2026-12-21 00:17:39"
-    },
-    {
-     "id": "pvp_a9dbd0080dce_a9f26185e440_s2980665",
-     "opp": "Peacesign",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 48.2,
-     "at": "2026-12-21 00:17:23"
-    },
-    {
-     "id": "pvp_a9dbd0080dce_a9f26185e440_s2957624",
-     "opp": "Peacesign",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 45.2,
-     "at": "2026-12-21 00:17:23"
-    },
-    {
      "id": "level_a9f26185e440_level1_s1004",
      "opp": "level1",
      "kind": "level",
@@ -3548,7 +3548,7 @@
   {
    "student_id": "202500555",
    "nickname": "tksqhsxhqkrdl",
-   "elo": 1648,
+   "elo": 1649,
    "wins": 33,
    "losses": 36,
    "draws": 0,
@@ -3613,6 +3613,54 @@
    "ms_per_decision": 0.3,
    "games": [
     {
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2802530",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 21.9,
+     "at": "2026-12-22 00:10:17"
+    },
+    {
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2731469",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 63.6,
+     "at": "2026-12-22 00:10:17"
+    },
+    {
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2756019",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.9,
+     "at": "2026-12-22 00:10:16"
+    },
+    {
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2002650",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 56.4,
+     "at": "2026-12-22 00:10:14"
+    },
+    {
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2209781",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.5,
+     "at": "2026-12-22 00:10:14"
+    },
+    {
+     "id": "pvp_df89b1f75e03_fd46655d9d3f_s2850315",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 37.4,
+     "at": "2026-12-22 00:10:13"
+    },
+    {
      "id": "pvp_a9f26185e440_fd46655d9d3f_s2883363",
      "opp": "Kwon",
      "kind": "pvp",
@@ -3635,30 +3683,6 @@
      "result": "L",
      "sec": 14.9,
      "at": "2026-12-21 00:18:43"
-    },
-    {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2645199",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 38.0,
-     "at": "2026-12-21 00:14:42"
-    },
-    {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2514788",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 22.8,
-     "at": "2026-12-21 00:14:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_fd46655d9d3f_s2958250",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.9,
-     "at": "2026-12-21 00:14:38"
     },
     {
      "id": "pvp_997c509c34cc_fd46655d9d3f_s2394132",
@@ -3747,30 +3771,6 @@
      "result": "W",
      "sec": 37.8,
      "at": "2026-12-19 19:11:49"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_fd46655d9d3f_s2044450",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 21.9,
-     "at": "2026-12-19 19:11:40"
-    },
-    {
-     "id": "pvp_a9778572609e_fd46655d9d3f_s2154219",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 98.2,
-     "at": "2026-12-18 19:18:59"
-    },
-    {
-     "id": "pvp_a9778572609e_fd46655d9d3f_s2564237",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 126.8,
-     "at": "2026-12-18 19:18:50"
     },
     {
      "id": "level_fd46655d9d3f_level1_s1005",
@@ -3933,6 +3933,54 @@
    "ms_per_decision": 10.1,
    "games": [
     {
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2782637",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 20.3,
+     "at": "2026-12-22 00:09:34"
+    },
+    {
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2853633",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 31.7,
+     "at": "2026-12-22 00:09:29"
+    },
+    {
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2138921",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.8,
+     "at": "2026-12-22 00:09:27"
+    },
+    {
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2797458",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 28.8,
+     "at": "2026-12-22 00:09:27"
+    },
+    {
+     "id": "pvp_bfd90fa7341a_df89b1f75e03_s2152652",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 27.9,
+     "at": "2026-12-22 00:09:27"
+    },
+    {
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2895662",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.0,
+     "at": "2026-12-22 00:09:24"
+    },
+    {
      "id": "pvp_a9f26185e440_bfd90fa7341a_s2964059",
      "opp": "Kwon",
      "kind": "pvp",
@@ -3955,30 +4003,6 @@
      "result": "L",
      "sec": 76.5,
      "at": "2026-12-21 00:17:54"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2758478",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 36.4,
-     "at": "2026-12-21 00:13:59"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2585393",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 15.5,
-     "at": "2026-12-21 00:13:54"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bfd90fa7341a_s2226833",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 23.7,
-     "at": "2026-12-21 00:13:49"
     },
     {
      "id": "pvp_997c509c34cc_bfd90fa7341a_s2512879",
@@ -4067,30 +4091,6 @@
      "result": "L",
      "sec": 24.3,
      "at": "2026-12-19 19:11:03"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_bfd90fa7341a_s2049963",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 42.9,
-     "at": "2026-12-19 19:11:03"
-    },
-    {
-     "id": "pvp_a9778572609e_bfd90fa7341a_s2645340",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 64.5,
-     "at": "2026-12-18 19:16:43"
-    },
-    {
-     "id": "pvp_a9778572609e_bfd90fa7341a_s2789026",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 18.0,
-     "at": "2026-12-18 19:16:23"
     },
     {
      "id": "level_bfd90fa7341a_level1_s1001",
@@ -4250,8 +4250,56 @@
    "model_id": "bc669f41d721",
    "link": "https://huggingface.co/HYUKKKK/tetris-battle/tree/bc669f41d7219a20308dfa4a59767a7edde0d58f",
    "onnx_url": "https://huggingface.co/HYUKKKK/tetris-battle/resolve/bc669f41d7219a20308dfa4a59767a7edde0d58f/model.onnx",
-   "ms_per_decision": 10.9,
+   "ms_per_decision": 10.8,
    "games": [
+    {
+     "id": "pvp_bc669f41d721_e7ec5dfcab95_s2128149",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.8,
+     "at": "2026-12-22 00:09:22"
+    },
+    {
+     "id": "pvp_bc669f41d721_e7ec5dfcab95_s2249847",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 16.8,
+     "at": "2026-12-22 00:09:21"
+    },
+    {
+     "id": "pvp_bc669f41d721_df89b1f75e03_s2917369",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 56.9,
+     "at": "2026-12-22 00:09:20"
+    },
+    {
+     "id": "pvp_bc669f41d721_df89b1f75e03_s2446518",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 49.8,
+     "at": "2026-12-22 00:09:17"
+    },
+    {
+     "id": "pvp_bc669f41d721_e7ec5dfcab95_s2365113",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.1,
+     "at": "2026-12-22 00:09:15"
+    },
+    {
+     "id": "pvp_bc669f41d721_df89b1f75e03_s2522884",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 28.9,
+     "at": "2026-12-22 00:09:13"
+    },
     {
      "id": "pvp_a9f26185e440_bc669f41d721_s2450463",
      "opp": "Kwon",
@@ -4275,30 +4323,6 @@
      "result": "L",
      "sec": 58.3,
      "at": "2026-12-21 00:17:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2384965",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 50.5,
-     "at": "2026-12-21 00:13:50"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2540476",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.4,
-     "at": "2026-12-21 00:13:42"
-    },
-    {
-     "id": "pvp_4f8e99071d26_bc669f41d721_s2975609",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 28.5,
-     "at": "2026-12-21 00:13:38"
     },
     {
      "id": "pvp_997c509c34cc_bc669f41d721_s2903727",
@@ -4387,30 +4411,6 @@
      "result": "W",
      "sec": 23.6,
      "at": "2026-12-19 19:10:53"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_bc669f41d721_s2189286",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 23.2,
-     "at": "2026-12-19 19:10:53"
-    },
-    {
-     "id": "pvp_a9778572609e_bc669f41d721_s2396984",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 27.4,
-     "at": "2026-12-18 19:16:16"
-    },
-    {
-     "id": "pvp_a9778572609e_bc669f41d721_s2929467",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 27.4,
-     "at": "2026-12-18 19:16:12"
     },
     {
      "id": "level_bc669f41d721_level1_s1001",
@@ -4573,6 +4573,54 @@
    "ms_per_decision": 10.6,
    "games": [
     {
+     "id": "pvp_a8ebb1bbee15_df89b1f75e03_s2470137",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 49.5,
+     "at": "2026-12-22 00:08:18"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_df89b1f75e03_s2267019",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 46.3,
+     "at": "2026-12-22 00:08:16"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_df89b1f75e03_s2144459",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 33.5,
+     "at": "2026-12-22 00:08:15"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_e7ec5dfcab95_s2280092",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 4.1,
+     "at": "2026-12-22 00:08:15"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_e7ec5dfcab95_s2076001",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.3,
+     "at": "2026-12-22 00:08:13"
+    },
+    {
+     "id": "pvp_a8ebb1bbee15_e7ec5dfcab95_s2291264",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.0,
+     "at": "2026-12-22 00:08:11"
+    },
+    {
      "id": "pvp_a8ebb1bbee15_a9f26185e440_s2329612",
      "opp": "Kwon",
      "kind": "pvp",
@@ -4595,30 +4643,6 @@
      "result": "W",
      "sec": 44.2,
      "at": "2026-12-21 00:16:24"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a8ebb1bbee15_s2003154",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 39.3,
-     "at": "2026-12-21 00:12:59"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a8ebb1bbee15_s2585643",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 31.2,
-     "at": "2026-12-21 00:12:57"
-    },
-    {
-     "id": "pvp_4f8e99071d26_a8ebb1bbee15_s2159455",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 10.6,
-     "at": "2026-12-21 00:12:51"
     },
     {
      "id": "pvp_997c509c34cc_a8ebb1bbee15_s2907389",
@@ -4707,30 +4731,6 @@
      "result": "L",
      "sec": 31.4,
      "at": "2026-12-19 19:10:29"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_a8ebb1bbee15_s2691566",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 26.7,
-     "at": "2026-12-19 19:10:26"
-    },
-    {
-     "id": "pvp_a8ebb1bbee15_a9778572609e_s2652685",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 38.2,
-     "at": "2026-12-18 19:14:12"
-    },
-    {
-     "id": "pvp_a8ebb1bbee15_a9778572609e_s2881433",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.4,
-     "at": "2026-12-18 19:14:06"
     },
     {
      "id": "level_a8ebb1bbee15_level1_s1002",
@@ -4893,6 +4893,54 @@
    "ms_per_decision": 10.3,
    "games": [
     {
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2842720",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 25.2,
+     "at": "2026-12-22 00:10:12"
+    },
+    {
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2236445",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 53.2,
+     "at": "2026-12-22 00:10:08"
+    },
+    {
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2638586",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.5,
+     "at": "2026-12-22 00:10:06"
+    },
+    {
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2967069",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 18.5,
+     "at": "2026-12-22 00:10:03"
+    },
+    {
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2107123",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.5,
+     "at": "2026-12-22 00:10:02"
+    },
+    {
+     "id": "pvp_de3ad3c57701_df89b1f75e03_s2898794",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 24.6,
+     "at": "2026-12-22 00:10:00"
+    },
+    {
      "id": "pvp_a9f26185e440_de3ad3c57701_s2300464",
      "opp": "Kwon",
      "kind": "pvp",
@@ -4915,30 +4963,6 @@
      "result": "L",
      "sec": 9.7,
      "at": "2026-12-21 00:18:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2990496",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 27.2,
-     "at": "2026-12-21 00:14:39"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2888337",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.7,
-     "at": "2026-12-21 00:14:37"
-    },
-    {
-     "id": "pvp_4f8e99071d26_de3ad3c57701_s2400607",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.0,
-     "at": "2026-12-21 00:14:32"
     },
     {
      "id": "pvp_997c509c34cc_de3ad3c57701_s2190388",
@@ -5027,30 +5051,6 @@
      "result": "W",
      "sec": 29.5,
      "at": "2026-12-19 19:11:17"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_de3ad3c57701_s2152928",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 35.1,
-     "at": "2026-12-19 19:11:16"
-    },
-    {
-     "id": "pvp_a9778572609e_de3ad3c57701_s2534949",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 62.8,
-     "at": "2026-12-18 19:17:24"
-    },
-    {
-     "id": "pvp_a9778572609e_de3ad3c57701_s2678281",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 29.0,
-     "at": "2026-12-18 19:17:04"
     },
     {
      "id": "level_de3ad3c57701_level1_s1001",
@@ -5213,6 +5213,54 @@
    "ms_per_decision": 10.5,
    "games": [
     {
+     "id": "pvp_4b5dd3ac1cf6_df89b1f75e03_s2334290",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 50.7,
+     "at": "2026-12-22 00:07:25"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_e7ec5dfcab95_s2501198",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.3,
+     "at": "2026-12-22 00:07:23"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_e7ec5dfcab95_s2219662",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 17.4,
+     "at": "2026-12-22 00:07:20"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_df89b1f75e03_s2493941",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 42.6,
+     "at": "2026-12-22 00:07:19"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_e7ec5dfcab95_s2592495",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.0,
+     "at": "2026-12-22 00:07:18"
+    },
+    {
+     "id": "pvp_4b5dd3ac1cf6_df89b1f75e03_s2173797",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 25.1,
+     "at": "2026-12-22 00:07:15"
+    },
+    {
      "id": "pvp_4b5dd3ac1cf6_a9f26185e440_s2649023",
      "opp": "Kwon",
      "kind": "pvp",
@@ -5235,30 +5283,6 @@
      "result": "L",
      "sec": 44.3,
      "at": "2026-12-21 00:12:15"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_4f8e99071d26_s2862551",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 48.3,
-     "at": "2026-12-21 00:12:05"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_4f8e99071d26_s2171306",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.2,
-     "at": "2026-12-21 00:12:01"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_4f8e99071d26_s2493404",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.8,
-     "at": "2026-12-21 00:11:53"
     },
     {
      "id": "pvp_4b5dd3ac1cf6_997c509c34cc_s2224736",
@@ -5347,30 +5371,6 @@
      "result": "W",
      "sec": 15.5,
      "at": "2026-12-19 19:09:52"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_99fda6d9bca2_s2934234",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 19.6,
-     "at": "2026-12-19 19:09:52"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a9778572609e_s2086863",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 24.8,
-     "at": "2026-12-18 19:12:13"
-    },
-    {
-     "id": "pvp_4b5dd3ac1cf6_a9778572609e_s2382962",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 20.1,
-     "at": "2026-12-18 19:12:00"
     },
     {
      "id": "level_4b5dd3ac1cf6_level1_s1002",
@@ -5530,8 +5530,56 @@
    "model_id": "6713a384d7d0",
    "link": "https://huggingface.co/azallis/tetris-battle/tree/6713a384d7d053ac0ca9fdf210de726b41492436",
    "onnx_url": "https://huggingface.co/azallis/tetris-battle/resolve/6713a384d7d053ac0ca9fdf210de726b41492436/model.onnx",
-   "ms_per_decision": 10.7,
+   "ms_per_decision": 10.6,
    "games": [
+    {
+     "id": "pvp_6713a384d7d0_e7ec5dfcab95_s2972767",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 15.5,
+     "at": "2026-12-22 00:07:32"
+    },
+    {
+     "id": "pvp_6713a384d7d0_e7ec5dfcab95_s2026652",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 14.1,
+     "at": "2026-12-22 00:07:31"
+    },
+    {
+     "id": "pvp_6713a384d7d0_df89b1f75e03_s2673817",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 24.1,
+     "at": "2026-12-22 00:07:29"
+    },
+    {
+     "id": "pvp_6713a384d7d0_e7ec5dfcab95_s2674914",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.2,
+     "at": "2026-12-22 00:07:28"
+    },
+    {
+     "id": "pvp_6713a384d7d0_df89b1f75e03_s2463174",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 26.6,
+     "at": "2026-12-22 00:07:26"
+    },
+    {
+     "id": "pvp_6713a384d7d0_df89b1f75e03_s2727610",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 26.7,
+     "at": "2026-12-22 00:07:25"
+    },
     {
      "id": "pvp_6713a384d7d0_a9f26185e440_s2545972",
      "opp": "Kwon",
@@ -5555,30 +5603,6 @@
      "result": "L",
      "sec": 38.1,
      "at": "2026-12-21 00:15:00"
-    },
-    {
-     "id": "pvp_4f8e99071d26_6713a384d7d0_s2070873",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 34.0,
-     "at": "2026-12-21 00:12:30"
-    },
-    {
-     "id": "pvp_4f8e99071d26_6713a384d7d0_s2479130",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 51.5,
-     "at": "2026-12-21 00:12:28"
-    },
-    {
-     "id": "pvp_4f8e99071d26_6713a384d7d0_s2458892",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 29.7,
-     "at": "2026-12-21 00:12:21"
     },
     {
      "id": "pvp_6713a384d7d0_997c509c34cc_s2155633",
@@ -5667,30 +5691,6 @@
      "result": "W",
      "sec": 18.0,
      "at": "2026-12-19 19:10:00"
-    },
-    {
-     "id": "pvp_6713a384d7d0_99fda6d9bca2_s2142243",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 9.4,
-     "at": "2026-12-19 19:09:59"
-    },
-    {
-     "id": "pvp_6713a384d7d0_a9778572609e_s2095931",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 59.0,
-     "at": "2026-12-18 19:12:41"
-    },
-    {
-     "id": "pvp_6713a384d7d0_a9778572609e_s2334568",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 40.4,
-     "at": "2026-12-18 19:12:40"
     },
     {
      "id": "level_6713a384d7d0_level1_s1001",
@@ -5850,8 +5850,56 @@
    "model_id": "16332edebb37",
    "link": "https://huggingface.co/emmashin/tetris_battle_ver1/tree/16332edebb3786d3f7a2210b877b91c59c1b4245",
    "onnx_url": "https://huggingface.co/emmashin/tetris_battle_ver1/resolve/16332edebb3786d3f7a2210b877b91c59c1b4245/model.onnx",
-   "ms_per_decision": 10.5,
+   "ms_per_decision": 10.4,
    "games": [
+    {
+     "id": "pvp_16332edebb37_e7ec5dfcab95_s2741072",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 14.5,
+     "at": "2026-12-22 00:07:06"
+    },
+    {
+     "id": "pvp_16332edebb37_e7ec5dfcab95_s2567552",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.8,
+     "at": "2026-12-22 00:07:04"
+    },
+    {
+     "id": "pvp_16332edebb37_df89b1f75e03_s2331530",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 24.5,
+     "at": "2026-12-22 00:07:01"
+    },
+    {
+     "id": "pvp_16332edebb37_e7ec5dfcab95_s2366506",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.7,
+     "at": "2026-12-22 00:07:00"
+    },
+    {
+     "id": "pvp_16332edebb37_df89b1f75e03_s2205789",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 20.6,
+     "at": "2026-12-22 00:07:00"
+    },
+    {
+     "id": "pvp_16332edebb37_df89b1f75e03_s2028300",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 17.8,
+     "at": "2026-12-22 00:06:59"
+    },
     {
      "id": "pvp_16332edebb37_a9f26185e440_s2042745",
      "opp": "Kwon",
@@ -5875,30 +5923,6 @@
      "result": "L",
      "sec": 23.4,
      "at": "2026-12-21 00:11:34"
-    },
-    {
-     "id": "pvp_16332edebb37_4f8e99071d26_s2762309",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 39.6,
-     "at": "2026-12-21 00:11:29"
-    },
-    {
-     "id": "pvp_16332edebb37_4f8e99071d26_s2773281",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 22.8,
-     "at": "2026-12-21 00:11:27"
-    },
-    {
-     "id": "pvp_16332edebb37_4f8e99071d26_s2074959",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 29.6,
-     "at": "2026-12-21 00:11:24"
     },
     {
      "id": "pvp_16332edebb37_997c509c34cc_s2021390",
@@ -5987,30 +6011,6 @@
      "result": "W",
      "sec": 20.1,
      "at": "2026-12-19 19:06:30"
-    },
-    {
-     "id": "pvp_16332edebb37_99fda6d9bca2_s2158422",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "W",
-     "sec": 18.8,
-     "at": "2026-12-19 19:06:27"
-    },
-    {
-     "id": "pvp_16332edebb37_a9778572609e_s2299032",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 71.6,
-     "at": "2026-12-18 19:10:43"
-    },
-    {
-     "id": "pvp_16332edebb37_a9778572609e_s2756796",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 46.3,
-     "at": "2026-12-18 19:10:36"
     },
     {
      "id": "level_16332edebb37_level1_s1004",
@@ -6173,6 +6173,54 @@
    "ms_per_decision": 10.9,
    "games": [
     {
+     "id": "pvp_99fda6d9bca2_df89b1f75e03_s2576362",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 44.7,
+     "at": "2026-12-22 00:08:09"
+    },
+    {
+     "id": "pvp_99fda6d9bca2_e7ec5dfcab95_s2698468",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 13.7,
+     "at": "2026-12-22 00:08:07"
+    },
+    {
+     "id": "pvp_99fda6d9bca2_e7ec5dfcab95_s2988441",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 14.8,
+     "at": "2026-12-22 00:08:07"
+    },
+    {
+     "id": "pvp_99fda6d9bca2_e7ec5dfcab95_s2932845",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 7.7,
+     "at": "2026-12-22 00:08:05"
+    },
+    {
+     "id": "pvp_99fda6d9bca2_df89b1f75e03_s2407049",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.5,
+     "at": "2026-12-22 00:08:02"
+    },
+    {
+     "id": "pvp_99fda6d9bca2_df89b1f75e03_s2147831",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.3,
+     "at": "2026-12-22 00:08:01"
+    },
+    {
      "id": "pvp_99fda6d9bca2_a9f26185e440_s2717970",
      "opp": "Kwon",
      "kind": "pvp",
@@ -6195,30 +6243,6 @@
      "result": "L",
      "sec": 23.9,
      "at": "2026-12-21 00:16:05"
-    },
-    {
-     "id": "pvp_4f8e99071d26_99fda6d9bca2_s2032704",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 20.2,
-     "at": "2026-12-21 00:12:48"
-    },
-    {
-     "id": "pvp_4f8e99071d26_99fda6d9bca2_s2041891",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.5,
-     "at": "2026-12-21 00:12:48"
-    },
-    {
-     "id": "pvp_4f8e99071d26_99fda6d9bca2_s2127157",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 16.1,
-     "at": "2026-12-21 00:12:48"
     },
     {
      "id": "pvp_997c509c34cc_99fda6d9bca2_s2513115",
@@ -6307,30 +6331,6 @@
      "result": "L",
      "sec": 37.8,
      "at": "2026-12-19 19:11:49"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_fd46655d9d3f_s2044450",
-     "opp": "tksqhsxhqkrdl",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 21.9,
-     "at": "2026-12-19 19:11:40"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_de3ad3c57701_s2998854",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 39.4,
-     "at": "2026-12-19 19:11:22"
-    },
-    {
-     "id": "pvp_99fda6d9bca2_de3ad3c57701_s2809821",
-     "opp": "wow",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 29.5,
-     "at": "2026-12-19 19:11:17"
     },
     {
      "id": "level_99fda6d9bca2_level1_s1003",
@@ -6493,6 +6493,54 @@
    "ms_per_decision": 10.5,
    "games": [
     {
+     "id": "pvp_85b3bc19edb4_e7ec5dfcab95_s2969053",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 31.9,
+     "at": "2026-12-22 00:07:48"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_e7ec5dfcab95_s2496483",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 10.1,
+     "at": "2026-12-22 00:07:42"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_e7ec5dfcab95_s2306887",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 6.3,
+     "at": "2026-12-22 00:07:41"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_df89b1f75e03_s2905837",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 22.2,
+     "at": "2026-12-22 00:07:39"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_df89b1f75e03_s2453920",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 25.4,
+     "at": "2026-12-22 00:07:39"
+    },
+    {
+     "id": "pvp_85b3bc19edb4_df89b1f75e03_s2718696",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 23.8,
+     "at": "2026-12-22 00:07:38"
+    },
+    {
      "id": "pvp_85b3bc19edb4_a9f26185e440_s2889907",
      "opp": "Kwon",
      "kind": "pvp",
@@ -6515,30 +6563,6 @@
      "result": "L",
      "sec": 53.6,
      "at": "2026-12-21 00:15:33"
-    },
-    {
-     "id": "pvp_4f8e99071d26_85b3bc19edb4_s2204759",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 28.6,
-     "at": "2026-12-21 00:12:36"
-    },
-    {
-     "id": "pvp_4f8e99071d26_85b3bc19edb4_s2573447",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 30.6,
-     "at": "2026-12-21 00:12:36"
-    },
-    {
-     "id": "pvp_4f8e99071d26_85b3bc19edb4_s2704325",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 22.7,
-     "at": "2026-12-21 00:12:35"
     },
     {
      "id": "pvp_85b3bc19edb4_997c509c34cc_s2435313",
@@ -6627,30 +6651,6 @@
      "result": "W",
      "sec": 16.4,
      "at": "2026-12-19 19:10:12"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_99fda6d9bca2_s2935892",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 21.7,
-     "at": "2026-12-19 19:10:11"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_a9778572609e_s2856332",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 26.7,
-     "at": "2026-12-18 19:13:02"
-    },
-    {
-     "id": "pvp_85b3bc19edb4_a9778572609e_s2086638",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 44.1,
-     "at": "2026-12-18 19:13:02"
     },
     {
      "id": "level_85b3bc19edb4_level1_s1003",
@@ -6748,7 +6748,7 @@
   {
    "student_id": "202500639",
    "nickname": "mori",
-   "elo": 571,
+   "elo": 572,
    "wins": 7,
    "losses": 62,
    "draws": 0,
@@ -6813,6 +6813,54 @@
    "ms_per_decision": 10.1,
    "games": [
     {
+     "id": "pvp_462501368fdc_e7ec5dfcab95_s2971885",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 15.6,
+     "at": "2026-12-22 00:07:14"
+    },
+    {
+     "id": "pvp_462501368fdc_e7ec5dfcab95_s2408077",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 20.0,
+     "at": "2026-12-22 00:07:13"
+    },
+    {
+     "id": "pvp_462501368fdc_df89b1f75e03_s2407080",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.6,
+     "at": "2026-12-22 00:07:09"
+    },
+    {
+     "id": "pvp_462501368fdc_e7ec5dfcab95_s2556038",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 9.2,
+     "at": "2026-12-22 00:07:09"
+    },
+    {
+     "id": "pvp_462501368fdc_df89b1f75e03_s2574923",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 16.2,
+     "at": "2026-12-22 00:07:08"
+    },
+    {
+     "id": "pvp_462501368fdc_df89b1f75e03_s2164874",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 11.7,
+     "at": "2026-12-22 00:07:06"
+    },
+    {
      "id": "pvp_462501368fdc_a9f26185e440_s2783249",
      "opp": "Kwon",
      "kind": "pvp",
@@ -6835,30 +6883,6 @@
      "result": "L",
      "sec": 13.4,
      "at": "2026-12-21 00:11:50"
-    },
-    {
-     "id": "pvp_462501368fdc_4f8e99071d26_s2545254",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 17.7,
-     "at": "2026-12-21 00:11:48"
-    },
-    {
-     "id": "pvp_462501368fdc_4f8e99071d26_s2677656",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 12.7,
-     "at": "2026-12-21 00:11:44"
-    },
-    {
-     "id": "pvp_462501368fdc_4f8e99071d26_s2414161",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.7,
-     "at": "2026-12-21 00:11:44"
     },
     {
      "id": "pvp_462501368fdc_997c509c34cc_s2871208",
@@ -6947,30 +6971,6 @@
      "result": "L",
      "sec": 17.2,
      "at": "2026-12-19 19:09:46"
-    },
-    {
-     "id": "pvp_462501368fdc_99fda6d9bca2_s2203015",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.6,
-     "at": "2026-12-19 19:09:45"
-    },
-    {
-     "id": "pvp_462501368fdc_a9778572609e_s2084896",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 8.7,
-     "at": "2026-12-18 19:11:33"
-    },
-    {
-     "id": "pvp_462501368fdc_a9778572609e_s2877416",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 20.9,
-     "at": "2026-12-18 19:11:29"
     },
     {
      "id": "level_462501368fdc_level1_s1002",
@@ -7068,9 +7068,9 @@
   {
    "student_id": "202302469",
    "nickname": "alistair93",
-   "elo": 278,
-   "wins": 3,
-   "losses": 66,
+   "elo": 216,
+   "wins": 2,
+   "losses": 67,
    "draws": 0,
    "levels": {
     "level1": {
@@ -7125,261 +7125,261 @@
     }
    },
    "levels_cleared": 0,
-   "submissions": 2,
+   "submissions": 3,
    "model": "hf:alistair93/asd1",
-   "model_id": "6376d45672c8",
-   "link": "https://huggingface.co/alistair93/asd1/tree/6376d45672c8338ae7c6ac73837b8d54b9f60ac7",
-   "onnx_url": "https://huggingface.co/alistair93/asd1/resolve/6376d45672c8338ae7c6ac73837b8d54b9f60ac7/model.onnx",
-   "ms_per_decision": 10.4,
+   "model_id": "e7ec5dfcab95",
+   "link": "https://huggingface.co/alistair93/asd1/tree/e7ec5dfcab95fbf1e19a7f10a359971e6c779ae5",
+   "onnx_url": "https://huggingface.co/alistair93/asd1/resolve/e7ec5dfcab95fbf1e19a7f10a359971e6c779ae5/model.onnx",
+   "ms_per_decision": 10.3,
    "games": [
     {
-     "id": "pvp_6376d45672c8_a9f26185e440_s2175332",
-     "opp": "Kwon",
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2802530",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 21.9,
+     "at": "2026-12-22 00:10:17"
+    },
+    {
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2756019",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 9.9,
+     "at": "2026-12-22 00:10:16"
+    },
+    {
+     "id": "pvp_e7ec5dfcab95_fd46655d9d3f_s2209781",
+     "opp": "tksqhsxhqkrdl",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 4.5,
+     "at": "2026-12-22 00:10:14"
+    },
+    {
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2842720",
+     "opp": "wow",
      "kind": "pvp",
      "result": "L",
      "sec": 25.2,
-     "at": "2026-12-21 00:14:50"
+     "at": "2026-12-22 00:10:12"
     },
     {
-     "id": "pvp_6376d45672c8_a9f26185e440_s2019846",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 13.4,
-     "at": "2026-12-21 00:14:45"
-    },
-    {
-     "id": "pvp_6376d45672c8_a9f26185e440_s2409347",
-     "opp": "Kwon",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 11.7,
-     "at": "2026-12-21 00:14:44"
-    },
-    {
-     "id": "pvp_4f8e99071d26_6376d45672c8_s2655753",
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2813454",
      "opp": "나는 차은우보단 최승택이 잘생겼더라",
      "kind": "pvp",
      "result": "L",
-     "sec": 7.0,
-     "at": "2026-12-21 00:12:14"
+     "sec": 5.7,
+     "at": "2026-12-22 00:10:10"
     },
     {
-     "id": "pvp_4f8e99071d26_6376d45672c8_s2851537",
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2069225",
      "opp": "나는 차은우보단 최승택이 잘생겼더라",
      "kind": "pvp",
      "result": "L",
-     "sec": 9.5,
-     "at": "2026-12-21 00:12:12"
+     "sec": 5.0,
+     "at": "2026-12-22 00:10:08"
     },
     {
-     "id": "pvp_4f8e99071d26_6376d45672c8_s2713065",
+     "id": "pvp_df89b1f75e03_e7ec5dfcab95_s2730777",
      "opp": "나는 차은우보단 최승택이 잘생겼더라",
      "kind": "pvp",
      "result": "L",
-     "sec": 8.8,
-     "at": "2026-12-21 00:12:10"
+     "sec": 3.9,
+     "at": "2026-12-22 00:10:07"
     },
     {
-     "id": "pvp_6376d45672c8_997c509c34cc_s2704842",
-     "opp": "justink03",
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2638586",
+     "opp": "wow",
      "kind": "pvp",
      "result": "L",
-     "sec": 12.9,
-     "at": "2026-12-20 19:05:01"
+     "sec": 6.5,
+     "at": "2026-12-22 00:10:06"
     },
     {
-     "id": "pvp_6376d45672c8_997c509c34cc_s2985353",
-     "opp": "justink03",
+     "id": "pvp_de3ad3c57701_e7ec5dfcab95_s2107123",
+     "opp": "wow",
      "kind": "pvp",
      "result": "L",
-     "sec": 11.5,
-     "at": "2026-12-20 19:04:58"
+     "sec": 5.5,
+     "at": "2026-12-22 00:10:02"
     },
     {
-     "id": "pvp_6376d45672c8_997c509c34cc_s2087739",
-     "opp": "justink03",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 9.0,
-     "at": "2026-12-20 19:04:55"
-    },
-    {
-     "id": "pvp_6376d45672c8_de03a28a7dce_s2728882",
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2842620",
      "opp": "hs",
      "kind": "pvp",
      "result": "L",
-     "sec": 15.1,
-     "at": "2026-12-20 00:25:45"
+     "sec": 13.6,
+     "at": "2026-12-22 00:09:58"
     },
     {
-     "id": "pvp_6376d45672c8_de03a28a7dce_s2547100",
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2151880",
      "opp": "hs",
      "kind": "pvp",
      "result": "L",
-     "sec": 11.2,
-     "at": "2026-12-20 00:25:43"
+     "sec": 10.7,
+     "at": "2026-12-22 00:09:55"
     },
     {
-     "id": "pvp_6376d45672c8_de03a28a7dce_s2115363",
+     "id": "pvp_de03a28a7dce_e7ec5dfcab95_s2158428",
      "opp": "hs",
      "kind": "pvp",
      "result": "L",
-     "sec": 7.5,
-     "at": "2026-12-20 00:25:38"
+     "sec": 8.7,
+     "at": "2026-12-22 00:09:53"
     },
     {
-     "id": "pvp_0585cfb1f9a9_6376d45672c8_s2652627",
-     "opp": "GAMECHANGER",
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2094950",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 16.3,
-     "at": "2026-12-20 00:20:56"
+     "sec": 4.4,
+     "at": "2026-12-22 00:09:38"
     },
     {
-     "id": "pvp_0585cfb1f9a9_6376d45672c8_s2538871",
-     "opp": "GAMECHANGER",
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2887949",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 12.0,
-     "at": "2026-12-20 00:20:49"
+     "sec": 5.8,
+     "at": "2026-12-22 00:09:37"
     },
     {
-     "id": "pvp_0585cfb1f9a9_6376d45672c8_s2363543",
-     "opp": "GAMECHANGER",
+     "id": "pvp_c5d3bed72b0e_e7ec5dfcab95_s2609783",
+     "opp": "#신체침해강요없는성별정정 🏳️‍⚧️",
      "kind": "pvp",
      "result": "L",
-     "sec": 8.6,
-     "at": "2026-12-20 00:20:45"
+     "sec": 5.8,
+     "at": "2026-12-22 00:09:37"
     },
     {
-     "id": "pvp_6376d45672c8_99fda6d9bca2_s2974948",
-     "opp": "koko",
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2782637",
+     "opp": "0623",
      "kind": "pvp",
      "result": "L",
-     "sec": 12.8,
-     "at": "2026-12-19 19:09:57"
+     "sec": 20.3,
+     "at": "2026-12-22 00:09:34"
     },
     {
-     "id": "pvp_6376d45672c8_99fda6d9bca2_s2517696",
-     "opp": "koko",
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2138921",
+     "opp": "0623",
      "kind": "pvp",
      "result": "L",
-     "sec": 11.4,
-     "at": "2026-12-19 19:09:55"
+     "sec": 6.8,
+     "at": "2026-12-22 00:09:27"
     },
     {
-     "id": "pvp_6376d45672c8_99fda6d9bca2_s2067399",
-     "opp": "koko",
+     "id": "pvp_bfd90fa7341a_e7ec5dfcab95_s2895662",
+     "opp": "0623",
      "kind": "pvp",
      "result": "L",
-     "sec": 10.8,
-     "at": "2026-12-19 19:09:51"
+     "sec": 6.0,
+     "at": "2026-12-22 00:09:24"
     },
     {
-     "id": "pvp_6376d45672c8_a9778572609e_s2465607",
-     "opp": "TETRIS___________________",
+     "id": "pvp_bc669f41d721_e7ec5dfcab95_s2128149",
+     "opp": "나는야테트리스꿈나무",
      "kind": "pvp",
      "result": "L",
-     "sec": 19.8,
-     "at": "2026-12-18 19:12:21"
+     "sec": 13.8,
+     "at": "2026-12-22 00:09:22"
     },
     {
-     "id": "pvp_6376d45672c8_a9778572609e_s2777435",
-     "opp": "TETRIS___________________",
+     "id": "pvp_bc669f41d721_e7ec5dfcab95_s2249847",
+     "opp": "나는야테트리스꿈나무",
      "kind": "pvp",
      "result": "L",
-     "sec": 13.2,
-     "at": "2026-12-18 19:12:15"
+     "sec": 16.8,
+     "at": "2026-12-22 00:09:21"
     },
     {
-     "id": "level_6376d45672c8_level1_s1004",
+     "id": "level_e7ec5dfcab95_level1_s1005",
      "opp": "level1",
      "kind": "level",
      "result": "L",
-     "sec": 23.2,
-     "at": "2026-12-05 19:03:51",
+     "sec": 44.4,
+     "at": "2026-12-22 00:03:20",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level2_s1004",
+     "id": "level_e7ec5dfcab95_level2_s1005",
      "opp": "level2",
      "kind": "level",
      "result": "L",
-     "sec": 25.2,
-     "at": "2026-12-05 19:04:07",
+     "sec": 44.4,
+     "at": "2026-12-22 00:03:23",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level3_s1004",
+     "id": "level_e7ec5dfcab95_level3_s1005",
      "opp": "level3",
      "kind": "level",
      "result": "L",
-     "sec": 18.7,
-     "at": "2026-12-05 19:04:21",
+     "sec": 44.4,
+     "at": "2026-12-22 00:03:26",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level4_s1004",
+     "id": "level_e7ec5dfcab95_level4_s1005",
      "opp": "level4",
      "kind": "level",
      "result": "L",
-     "sec": 23.1,
-     "at": "2026-12-05 19:04:30",
+     "sec": 44.4,
+     "at": "2026-12-22 00:03:31",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level5_s1004",
+     "id": "level_e7ec5dfcab95_level5_s1005",
      "opp": "level5",
      "kind": "level",
      "result": "L",
-     "sec": 23.9,
-     "at": "2026-12-05 19:04:36",
+     "sec": 42.1,
+     "at": "2026-12-22 00:03:34",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level6_s1002",
+     "id": "level_e7ec5dfcab95_level6_s1002",
      "opp": "level6",
      "kind": "level",
      "result": "L",
-     "sec": 25.4,
-     "at": "2026-12-05 19:04:45",
+     "sec": 19.1,
+     "at": "2026-12-22 00:03:33",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level7_s1005",
+     "id": "level_e7ec5dfcab95_level7_s1002",
      "opp": "level7",
      "kind": "level",
      "result": "L",
      "sec": 20.0,
-     "at": "2026-12-05 19:04:52",
+     "at": "2026-12-22 00:03:38",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level8_s1005",
+     "id": "level_e7ec5dfcab95_level8_s1005",
      "opp": "level8",
      "kind": "level",
      "result": "L",
-     "sec": 27.5,
-     "at": "2026-12-05 19:05:03",
+     "sec": 20.5,
+     "at": "2026-12-22 00:03:48",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level9_s1005",
+     "id": "level_e7ec5dfcab95_level9_s1005",
      "opp": "level9",
      "kind": "level",
      "result": "L",
-     "sec": 22.4,
-     "at": "2026-12-05 19:05:10",
+     "sec": 17.2,
+     "at": "2026-12-22 00:03:53",
      "of": "0/5"
     },
     {
-     "id": "level_6376d45672c8_level10_s1005",
+     "id": "level_e7ec5dfcab95_level10_s1002",
      "opp": "level10",
      "kind": "level",
      "result": "L",
-     "sec": 21.1,
-     "at": "2026-12-05 19:05:18",
+     "sec": 13.8,
+     "at": "2026-12-22 00:03:54",
      "of": "0/5"
     }
    ],
@@ -7388,9 +7388,9 @@
   {
    "student_id": "2025122",
    "nickname": "Prof. Choi",
-   "elo": -63,
-   "wins": 0,
-   "losses": 69,
+   "elo": 126,
+   "wins": 1,
+   "losses": 68,
    "draws": 0,
    "levels": {
     "level1": {
@@ -7453,6 +7453,54 @@
    "ms_per_decision": 0.2,
    "games": [
     {
+     "id": "pvp_2f924cc178da_e7ec5dfcab95_s2748389",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.7,
+     "at": "2026-12-22 00:07:04"
+    },
+    {
+     "id": "pvp_2f924cc178da_e7ec5dfcab95_s2524375",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 6.0,
+     "at": "2026-12-22 00:07:03"
+    },
+    {
+     "id": "pvp_2f924cc178da_e7ec5dfcab95_s2627584",
+     "opp": "alistair93",
+     "kind": "pvp",
+     "result": "W",
+     "sec": 5.0,
+     "at": "2026-12-22 00:07:02"
+    },
+    {
+     "id": "pvp_2f924cc178da_df89b1f75e03_s2680871",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 4.5,
+     "at": "2026-12-22 00:07:01"
+    },
+    {
+     "id": "pvp_2f924cc178da_df89b1f75e03_s2511123",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.5,
+     "at": "2026-12-22 00:07:01"
+    },
+    {
+     "id": "pvp_2f924cc178da_df89b1f75e03_s2584193",
+     "opp": "나는 차은우보단 최승택이 잘생겼더라",
+     "kind": "pvp",
+     "result": "L",
+     "sec": 5.8,
+     "at": "2026-12-22 00:07:01"
+    },
+    {
      "id": "pvp_2f924cc178da_a9f26185e440_s2495539",
      "opp": "Kwon",
      "kind": "pvp",
@@ -7475,30 +7523,6 @@
      "result": "L",
      "sec": 6.5,
      "at": "2026-12-21 00:11:38"
-    },
-    {
-     "id": "pvp_2f924cc178da_4f8e99071d26_s2278573",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 4.6,
-     "at": "2026-12-21 00:11:36"
-    },
-    {
-     "id": "pvp_2f924cc178da_4f8e99071d26_s2754075",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.6,
-     "at": "2026-12-21 00:11:35"
-    },
-    {
-     "id": "pvp_2f924cc178da_4f8e99071d26_s2975583",
-     "opp": "나는 차은우보단 최승택이 잘생겼더라",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 5.0,
-     "at": "2026-12-21 00:11:35"
     },
     {
      "id": "pvp_2f924cc178da_997c509c34cc_s2435015",
@@ -7587,30 +7611,6 @@
      "result": "L",
      "sec": 6.8,
      "at": "2026-12-19 19:09:40"
-    },
-    {
-     "id": "pvp_2f924cc178da_99fda6d9bca2_s2555586",
-     "opp": "koko",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 6.5,
-     "at": "2026-12-19 19:09:38"
-    },
-    {
-     "id": "pvp_2f924cc178da_a9778572609e_s2772261",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 9.9,
-     "at": "2026-12-18 19:11:11"
-    },
-    {
-     "id": "pvp_2f924cc178da_a9778572609e_s2560453",
-     "opp": "TETRIS___________________",
-     "kind": "pvp",
-     "result": "L",
-     "sec": 9.3,
-     "at": "2026-12-18 19:11:07"
     },
     {
      "id": "level_2f924cc178da_level1_s1002",
@@ -7733,19 +7733,19 @@
   },
   {
    "name": "level7",
-   "elo": 1736
+   "elo": 1724
   },
   {
    "name": "level8",
-   "elo": 1967
+   "elo": 2004
   },
   {
    "name": "level9",
-   "elo": 2191
+   "elo": 2197
   },
   {
    "name": "level10",
-   "elo": 2200
+   "elo": 2225
   }
  ],
  "featured": [
@@ -7782,8 +7782,31 @@
    "sec": 300.0
   }
  ],
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "hall": [
+  {
+   "date": "2026-12-21",
+   "top": [
+    {
+     "rank": 1,
+     "nickname": "#신체침해강요없는성별정정 🏳️‍⚧️",
+     "elo": 2755,
+     "levels_cleared": 10
+    },
+    {
+     "rank": 2,
+     "nickname": "Peacesign",
+     "elo": 2577,
+     "levels_cleared": 10
+    },
+    {
+     "rank": 3,
+     "nickname": "RR",
+     "elo": 2510,
+     "levels_cleared": 9
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "top": [
@@ -8324,6 +8347,7 @@
   }
  ],
  "archive": [
+  "2026-12-21",
   "2026-12-20",
   "2026-12-19",
   "2026-12-18",
@@ -8352,8 +8376,8 @@
   "2026-11-23"
  ],
  "replay_dates": [
+  "2026-12-21",
   "2026-12-20",
-  "2026-12-19",
-  "2026-12-18"
+  "2026-12-19"
  ]
 }
