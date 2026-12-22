@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>멀티모달개론 - 한국외국어대학교</title>
+  <meta name="description" content="한국외국어대학교 멀티모달개론 강의 페이지">
+  <meta name="robots" content="noindex, nofollow">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link href="../../css/github-light.css" rel="stylesheet">
+  <link href="../../css/style.css" rel="stylesheet">
+
+  <style>
+    .tbu { background:#fff7ed; color:#9a3412; border:1px solid #fdba74; padding:1px 8px; border-radius:12px; font-size:0.75rem; font-weight:600; display:inline-block; vertical-align:middle; }
+    .phase-label { background:#e2e8f0; color:#4a5568; padding:3px 8px; border-radius:12px; font-size:0.75rem; font-weight:500; display:inline-block; vertical-align:middle; }
+    .phase-intro { background:#e2e8f0; color:#4a5568; }
+    .phase-1    { background:#dbeafe; color:#1e40af; }
+    .phase-2    { background:#fef3c7; color:#b45309; }
+    .phase-3    { background:#ccfbf1; color:#0f766e; }
+    .phase-4    { background:#ede9fe; color:#6d28d9; }
+    .phase-talk { background:#fee2e2; color:#b91c1c; }
+
+    body { font-size: 1rem; font-weight: 400; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.6; color:#2c3e50; background-color:#f8f9fa; }
+
+    .header-section { background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:white; padding:40px 0; text-align:center; border-bottom:3px solid #5a67d8; }
+    .header-section h1 { font-size:2.8rem; font-weight:700; margin-bottom:8px; letter-spacing:-0.5px; color:white; }
+    .header-section h2 { font-size:1.2rem; font-weight:400; margin-bottom:15px; color:#e2e8f0; }
+    .header-section .university { font-size:1rem; opacity:0.9; }
+
+    .nav-pills .nav-link { color:#495057; border-radius:25px; margin:0 5px; padding:10px 20px; transition:all 0.3s; }
+    .nav-pills .nav-link.active { background-color:#667eea; border-color:#667eea; }
+    .nav-pills .nav-link:hover { background-color:#f8f9fa; }
+
+    .course-card { background:white; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); padding:30px; margin-bottom:30px; border-left:4px solid #667eea; }
+    .course-objectives { background:#f8f9fa; border-radius:8px; padding:20px; margin:20px 0; border:1px solid #e9ecef; }
+    .course-objectives h4 { color:#495057; margin-bottom:15px; }
+    .course-objectives ul li { margin-bottom:8px; padding-left:10px; }
+
+    .schedule-table { table-layout:fixed; background:white; border-radius:10px; overflow:hidden; box-shadow:0 4px 6px rgba(0,0,0,0.1); border:1px solid #dee2e6; }
+    .schedule-table th { background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:white; padding:15px; font-weight:600; text-align:left; border-bottom:2px solid #5a67d8; }
+    .schedule-table td { padding:18px 15px; border-bottom:1px solid #e9ecef; vertical-align:middle; line-height:1.5; }
+    #schedule tr.row-talk > td { background:#f8f9fa; }
+    @media (min-width:768px) { #schedule td:first-child { white-space:nowrap; } }
+    @media (max-width:576px) { #schedule th:nth-child(3), #schedule td:nth-child(3) { display:none; } }
+    .week-number { color:#2d3748; font-weight:600; font-size:0.95rem; display:inline-block; margin-right:6px; vertical-align:middle; }
+
+    .resource-link { display:inline-block; margin:3px; padding:6px 12px; background:#667eea; color:white; border-radius:15px; text-decoration:none; font-size:0.85rem; transition:all 0.3s; }
+    .resource-link:hover { background:#5a67d8; color:white; text-decoration:none; transform:translateY(-1px); }
+    .resource-link.disabled { background:#cbd5e0; color:#a0aec0; cursor:not-allowed; pointer-events:none; }
+
+    .evaluation-section { background:white; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); padding:30px; margin:30px 0; }
+    .evaluation-percentage { background:#667eea; color:white; padding:4px 8px; border-radius:3px; font-weight:500; font-size:0.85rem; }
+
+    .announcement-box { background:linear-gradient(135deg, #c3cffb 0%, #eef1ff 99%); border-radius:10px; padding:25px; margin:30px 0; color:#555; }
+    .announcement-box h4 { color:#5a67d8; }
+    .announcement-box li i { color:#5a67d8; }
+
+    .section-title { color:#2c3e50; font-weight:600; margin-bottom:20px; padding-bottom:8px; border-bottom:2px solid #667eea; font-size:1.4rem; }
+
+    .quick-links { display:flex; justify-content:center; flex-wrap:wrap; gap:15px; margin:30px 0; }
+    .quick-link { background:#667eea; color:white; padding:10px 18px; border-radius:25px; text-decoration:none; font-weight:500; font-size:0.9rem; transition:all 0.3s; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    .quick-link:hover { background:#5a67d8; color:white; text-decoration:none; transform:translateY(-2px); box-shadow:0 4px 8px rgba(0,0,0,0.15); }
+
+    .footer-section { background:#2c3e50; color:white; padding:40px 0; text-align:center; margin-top:60px; }
+    .footer-section a { color:#A3BFFA; text-decoration:none; }
+    .footer-section a:hover { color:#C3DAFE; }
+  </style>
+</head>
+
+<body>
+  <div class="header-section">
+    <div class="container">
+      <h1>멀티모달개론</h1>
+      <h2>Introduction to Multimodal AI</h2>
+      <p class="university"><strong>한국외국어대학교 Language &amp; AI 융합학부</strong></p>
+      <p class="university">Hankuk University of Foreign Studies &middot; 2027학년도 1학기</p>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <div class="quick-links">
+      <a href="#overview" class="quick-link"><i class="fas fa-graduation-cap"></i> 강의 개요</a>
+      <a href="#instructor" class="quick-link"><i class="fas fa-info-circle"></i> 과목 정보</a>
+      <a href="#schedule" class="quick-link"><i class="fas fa-calendar-alt"></i> 강의 계획</a>
+      <a href="#evaluation" class="quick-link"><i class="fas fa-chart-pie"></i> 평가 체계</a>
+    </div>
+
+    <div id="overview" class="course-card">
+      <h3 class="section-title"><i class="fas fa-graduation-cap"></i> 강의 개요</h3>
+      <p class="lead">
+        텍스트, 이미지, 오디오 등 다양한 모달리티를 결합하여 처리하는 멀티모달 인공지능의 기초 이론과 응용을 학습합니다.
+      </p>
+
+      <div class="course-objectives">
+        <h4><i class="fas fa-bullseye"></i> 학습 목표</h4>
+        <ul class="list-unstyled">
+          <li><i class="fas fa-check text-success me-2"></i>멀티모달 데이터의 특성 이해</li>
+          <li><i class="fas fa-check text-success me-2"></i>Vision-Language 모델의 구조 학습</li>
+          <li><i class="fas fa-check text-success me-2"></i>생성 모델과 멀티모달 에이전트의 원리 이해</li>
+        </ul>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <h5><i class="fas fa-info-circle text-primary"></i> 강의 정보</h5>
+          <ul class="list-unstyled">
+            <li><strong>강의 시간:</strong> 목요일 4, 5, 6교시 (12:00&ndash;15:00)</li>
+            <li><strong>강의실:</strong> <span class="tbu">TBU</span></li>
+            <li><strong>학점:</strong> 3학점 (전공, 3학년)</li>
+            <li><strong>수강권장 사전지식:</strong> 기계학습</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h5><i class="fas fa-tools text-primary"></i> 사용 도구</h5>
+          <ul class="list-unstyled">
+            <li><strong>언어:</strong> Python</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="instructor" class="course-card">
+      <h3 class="section-title"><i class="fas fa-info-circle"></i> 과목 정보</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <h5><i class="fas fa-id-card text-primary"></i> 과목 기본정보</h5>
+          <ul class="list-unstyled">
+            <li><strong>과목명:</strong> 멀티모달개론</li>
+            <li><strong>개설학과:</strong> Language &amp; AI 융합학부</li>
+            <li><strong>담당교수:</strong> 최승택</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h5><i class="fas fa-envelope text-primary"></i> 연락</h5>
+          <ul class="list-unstyled">
+            <li><strong>연구실:</strong> 교수회관 435호</li>
+            <li><strong>이메일:</strong> seungtaek.choi@hufs.ac.kr</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="schedule" class="course-card">
+      <h3 class="section-title"><i class="fas fa-calendar-alt"></i> 강의 계획 <span class="tbu">TBU</span></h3>
+      <h5><i class="fas fa-layer-group text-primary"></i> Unimodal Models</h5>
+      <table class="schedule-table table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">순서</th>
+            <th style="width: 42%;">주제</th>
+            <th style="width: 32%;">세부 내용</th>
+            <th style="width: 12%;">자료</th>
+          </tr>
+        </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="week-number">(1)</span>
+          </td>
+          <td>Introduction</td>
+          <td>Course Overview</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(2)</span>
+          </td>
+          <td>Unimodal Models (1)</td>
+          <td>Text, Image, Audio Features</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(3)</span>
+          </td>
+          <td>Unimodal Models (2)</td>
+          <td>Language Models</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(4)</span>
+          </td>
+          <td>Unimodal Models (3)</td>
+          <td>Vision Models</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(5)</span>
+          </td>
+          <td>Unimodal Models (4)</td>
+          <td>Audio Models</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+      </tbody>
+      </table>
+      <h5 class="mt-4"><i class="fas fa-eye text-primary"></i> Vision-Language Models</h5>
+      <table class="schedule-table table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">순서</th>
+            <th style="width: 42%;">주제</th>
+            <th style="width: 32%;">세부 내용</th>
+            <th style="width: 12%;">자료</th>
+          </tr>
+        </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="week-number">(1)</span>
+          </td>
+          <td>Vision-Language Models (1)</td>
+          <td>CLIP</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(2)</span>
+          </td>
+          <td>Vision-Language Models (2)</td>
+          <td>Beyond CLIP</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(3)</span>
+          </td>
+          <td>Vision-Language Models (3)</td>
+          <td>Multimodal LLMs</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+      </tbody>
+      </table>
+      <h5 class="mt-4"><i class="fas fa-paint-brush text-primary"></i> Generative Models and Agents</h5>
+      <table class="schedule-table table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">순서</th>
+            <th style="width: 42%;">주제</th>
+            <th style="width: 32%;">세부 내용</th>
+            <th style="width: 12%;">자료</th>
+          </tr>
+        </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="week-number">(1)</span>
+          </td>
+          <td>Generative Models (1)</td>
+          <td>VAE, GAN</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(2)</span>
+          </td>
+          <td>Generative Models (2)</td>
+          <td>Diffusion</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(3)</span>
+          </td>
+          <td>Multimodal Agents (1)</td>
+          <td>GUI Agents</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(4)</span>
+          </td>
+          <td>Multimodal Agents (2)</td>
+          <td>Physical Agents (VLA)</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(5)</span>
+          </td>
+          <td>Multimodal Agents (3)</td>
+          <td>World Models</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+      </tbody>
+      </table>
+      <h5 class="mt-4"><i class="fas fa-microphone text-primary"></i> 프로젝트 발표</h5>
+      <table class="schedule-table table">
+        <thead>
+          <tr>
+            <th style="width: 14%;">순서</th>
+            <th style="width: 42%;">주제</th>
+            <th style="width: 32%;">세부 내용</th>
+            <th style="width: 12%;">자료</th>
+          </tr>
+        </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="week-number">(1)</span>
+          </td>
+          <td>Project Proposal</td>
+          <td>제안 발표</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+        <tr>
+          <td>
+            <span class="week-number">(2)</span>
+          </td>
+          <td>Project Final Presentation</td>
+          <td>최종 발표</td>
+          <td><span class="tbu">TBU</span></td>
+        </tr>
+      </tbody>
+      </table>
+    </div>
+
+    <div id="evaluation" class="evaluation-section">
+      <h3 class="section-title"><i class="fas fa-chart-pie"></i> 평가 체계</h3>
+
+      <div class="row">
+        <div class="col-md-6">
+          <table class="table table-sm">
+            <tbody>
+              <tr>
+                <td><i class="fas fa-microphone text-primary me-2"></i>프로젝트</td>
+                <td class="text-end"><span class="evaluation-percentage">60%</span></td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-laptop-code text-primary me-2"></i>과제</td>
+                <td class="text-end"><span class="evaluation-percentage">30%</span></td>
+              </tr>
+              <tr>
+                <td><i class="fas fa-comments text-primary me-2"></i>참여</td>
+                <td class="text-end"><span class="evaluation-percentage">10%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="announcement-box">
+      <h4><i class="fas fa-bullhorn"></i> 공지사항</h4>
+      <ul class="mb-0">
+        <li><i class="fas fa-clock me-2"></i>목요일 4, 5, 6교시 수업입니다.</li>
+        <li><i class="fas fa-microphone me-2"></i>프로젝트 제안 발표와 최종 발표가 있습니다. 지필시험은 없습니다.</li>
+        <li><i class="fas fa-calendar-alt me-2"></i><span class="tbu">TBU</span> (To Be Updated) 표시가 있는 항목은 아직 확정되지 않았습니다. 정해지는 대로 갱신합니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-section">
+    <div class="container">
+      <p>&copy; 2027 한국외국어대학교 Language &amp; AI 융합학부 멀티모달개론 강의</p>
+      <p><a href="/teaching/"><i class="fas fa-home"></i> 목록으로 돌아가기</a></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script data-goatcounter="https://hist0613.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+
+</html>
