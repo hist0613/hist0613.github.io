@@ -210,6 +210,19 @@
    ]
   },
   {
+   "id": "Eas00000n/RepressedMouse",
+   "added": "2026-12-25",
+   "source": "trending https://huggingface.co/Eas00000n/RepressedMouse",
+   "settings": [
+    "think-off"
+   ],
+   "kind": "finetune",
+   "parents": [
+    "google/gemma-4-12B-it"
+   ],
+   "method": "SFT(bf16 LoRA r=64) + multimodal DPO(bf16 LoRA r=32)"
+  },
+  {
    "id": "google/gemma-3-12b-it",
    "added": "2026-11-01",
    "source": "https://openrouter.ai/google/gemma-3-12b-it",
@@ -292,6 +305,21 @@
     "Qwen/Qwen3-14B"
    ],
    "method": "vocab 확장 + mid-training 302B tokens + SFT + GRPO"
+  },
+  {
+   "id": "HuggingFaceSwarms/SmolSwarm-9B",
+   "added": "2026-12-25",
+   "source": "trending https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-9B"
+   ],
+   "method": "full-parameter SFT on self-generated agent transcripts (self-distillation)"
   },
   {
    "id": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
