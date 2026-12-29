@@ -526,3 +526,26 @@ footer {
   height: 2px;
   background-color: #2563eb;
 }
+
+/* Teaching 목록: 과목별 학기 링크 */
+.course-list li {
+  margin-bottom: 12px;
+}
+
+.course-list .term {
+  display: inline-block;
+  margin: 5px 2px 0 0;
+  padding: 2px 9px;
+  border-radius: 5px;
+  background: #eef4f8;
+  color: #035384;
+  font-size: 12.5px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  transition: background-color .15s, color .15s;
+}
+
+.course-list .term:hover {
+  background: #035384;
+  color: #fff;
+}
