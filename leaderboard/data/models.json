@@ -294,6 +294,21 @@
    "method": "vocab 확장 + mid-training 302B tokens + SFT + GRPO"
   },
   {
+   "id": "HuggingFaceSwarms/SmolSwarm-9B",
+   "added": "2026-12-25",
+   "source": "trending https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-9B"
+   ],
+   "method": "full-parameter SFT on self-generated agent transcripts (self-distillation)"
+  },
+  {
    "id": "HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
    "added": "2026-11-19",
    "source": "trending https://huggingface.co/HuggingFaceTB/SmolVLM2-256M-Video-Instruct",
