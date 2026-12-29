@@ -210,19 +210,6 @@
    ]
   },
   {
-   "id": "Eas00000n/RepressedMouse",
-   "added": "2026-12-25",
-   "source": "trending https://huggingface.co/Eas00000n/RepressedMouse",
-   "settings": [
-    "think-off"
-   ],
-   "kind": "finetune",
-   "parents": [
-    "google/gemma-4-12B-it"
-   ],
-   "method": "SFT(bf16 LoRA r=64) + multimodal DPO(bf16 LoRA r=32)"
-  },
-  {
    "id": "google/gemma-3-12b-it",
    "added": "2026-11-01",
    "source": "https://openrouter.ai/google/gemma-3-12b-it",
