@@ -641,6 +641,21 @@
    "method": "pruning + Llama 3.1 8B/70B logit distillation, SFT + rejection sampling + DPO"
   },
   {
+   "id": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+   "added": "2026-12-30",
+   "source": "https://github.com/hist0613/hist0613.github.io/issues/139",
+   "settings": [
+    "think-medium"
+   ],
+   "think_end_token": "to=user<|message|>",
+   "think_gen_kwargs": "skip_special_tokens=False",
+   "kind": "official",
+   "parents": [
+    "meta-models/Muse-Glimmer-1.5-30B"
+   ],
+   "method": "NVFP4 양자화 (BF16 모델에서 quantization-aware distillation), 이미지 encoder 일부는 MXFP8"
+  },
+  {
    "id": "microsoft/Aion-1.0-Instruct-2.3B",
    "added": "2026-11-19",
    "source": "trending https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
