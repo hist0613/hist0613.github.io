@@ -858,6 +858,21 @@
    "method": "Heretic v2.1.0.dev0 (config.terse.toml, Arbitrary-Rank Ablation)"
   },
   {
+   "id": "pewdsiepie/Ajax-9B",
+   "added": "2027-01-02",
+   "source": "trending https://huggingface.co/pewdsiepie/Ajax-9B",
+   "settings": [
+    "think-off",
+    "think-on"
+   ],
+   "think_end_token": "</think>",
+   "kind": "finetune",
+   "parents": [
+    "Qwen/Qwen3.5-9B"
+   ],
+   "method": "Ablation(Heretic ARA) + LoRA 3 rounds + GRPO"
+  },
+  {
    "id": "qvac/BotPsy-0.8B",
    "added": "2026-11-17",
    "source": "trending https://huggingface.co/qvac/BotPsy-0.8B",
